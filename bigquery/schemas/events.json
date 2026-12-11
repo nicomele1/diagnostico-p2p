@@ -1,0 +1,37 @@
+[
+  {
+    "name": "case_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "event_index",
+    "type": "INT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "activity",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "timestamp",
+    "type": "TIMESTAMP",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "resource",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "user",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "net_worth_eur",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  }
+]

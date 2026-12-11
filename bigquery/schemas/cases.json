@@ -1,0 +1,82 @@
+[
+  {
+    "name": "case_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "purchasing_document",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "item",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "item_type",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "gr_based_iv",
+    "type": "BOOL",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "goods_receipt",
+    "type": "BOOL",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "source",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "doc_category",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "company",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "spend_classification",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "spend_area",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "sub_spend_area",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vendor",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "vendor_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "document_type",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "item_category",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "kpi_id",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "kpi_name",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "dimension",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "direction",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "target",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "yellow_band",
+    "type": "FLOAT64",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "unit",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "owner",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  },
+  {
+    "name": "frequency",
+    "type": "STRING",
+    "mode": "NULLABLE"
+  }
+]

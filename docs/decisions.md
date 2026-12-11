@@ -174,3 +174,18 @@ Las demás metas no cambian.
   INDEX/MATCH, elige mayo de 2018 y el flujo principal, recalcula con LibreOffice y compara contra
   las tablas: semáforos del Resumen, valores del selector e impacto de las oportunidades. Se salta
   si no hay LibreOffice (como en CI).
+
+## 2026-12-11 — BigQuery y Looker Studio
+- **Se cargan los datos base y se reconstruyen las vistas en la nube** con el mismo SQL (`sql/`,
+  dialecto BigQuery), en lugar de subir las tablas ya calculadas: así BigQuery es una segunda
+  implementación del modelo, no una copia. Se suben `events`, `cases`, `kpi_targets` y
+  `opportunities` (esta última no sale de SQL).
+- **Archivos de menos de 100 MB** (límite de carga local de la consola); `write_parts` divide una
+  tabla si hiciera falta. Hoy el más grande pesa 8 MB.
+- **Verificación sin BigQuery:** `sqlglot` (dependencia de desarrollo) analiza el SQL de BigQuery y
+  lo traduce a DuckDB; la prueba lo corre sobre la muestra y exige los mismos KPIs y semáforos que el
+  modelo nativo. La mediana de BigQuery (`APPROX_QUANTILES`) es aproximada: se acepta un 2 % de
+  diferencia en K03.
+- **Looker Studio no es código**: `looker/BUILD.md` es la especificación para reconstruir el tablero
+  (fuentes, campos calculados, gráficos y colores). Las razones se re-agregan como
+  `SUM(numerador) / SUM(denominador)` para que los filtros den el valor correcto.
