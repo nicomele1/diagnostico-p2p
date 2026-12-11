@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+# Raw and processed data stay out of git (see data/raw/SOURCES.md); data/sample is versioned.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/SOURCES.md
+data/processed/*
+!data/processed/.gitkeep
+bigquery/export/
