@@ -1,0 +1,55 @@
+flow,deviation,items,share_sample
+"3-way match, invoice before GR",Incompleto: no llega al final esperado,237,0.0948
+"3-way match, invoice before GR",Actividad fuera del modelo: Cambiar cantidad,190,0.076
+"3-way match, invoice before GR",Actividad fuera del modelo: Cambiar precio,105,0.042
+"3-way match, invoice before GR",Actividad fuera del modelo: Borrar ítem de OC,99,0.0396
+"3-way match, invoice before GR",Actividad fuera del modelo: Cancelar factura,92,0.0368
+"3-way match, invoice before GR",Fuera de orden: Pagar factura,44,0.0176
+"3-way match, invoice before GR",Actividad fuera del modelo: Cambiar aprobación de OC,35,0.014
+"3-way match, invoice before GR",Actividad fuera del modelo: Cambiar indicador de entrega,30,0.012
+"3-way match, invoice before GR",Fuera de orden: Quitar bloqueo de pago,25,0.01
+"3-way match, invoice before GR",Actividad fuera del modelo: Cancelar recepción,22,0.0088
+"3-way match, invoice before GR",Fuera de orden: Registrar factura,9,0.0036
+"3-way match, invoice before GR",Actividad fuera del modelo: Liberar OC,9,0.0036
+"3-way match, invoice before GR",Actividad fuera del modelo: Cancelar factura posterior,9,0.0036
+"3-way match, invoice before GR",Actividad fuera del modelo: Bloquear ítem de OC,7,0.0028
+"3-way match, invoice before GR",Fuera de orden: Recepción de mercancía,6,0.0024
+"3-way match, invoice before GR",Actividad fuera del modelo: Reactivar ítem de OC,4,0.0016
+"3-way match, invoice before GR",Actividad fuera del modelo: Bloquear pago,1,0.0004
+"3-way match, invoice before GR",Actividad fuera del modelo: Registrar factura posterior,1,0.0004
+"3-way match, invoice before GR",Fuera de orden: Confirmación del pedido,1,0.0004
+"3-way match, invoice before GR",Actividad fuera del modelo: Cambiar moneda,1,0.0004
+"3-way match, invoice before GR",Actividad fuera del modelo: Cambiar almacén,1,0.0004
+"3-way match, invoice before GR",Actividad fuera del modelo: Actualizar confirmación,1,0.0004
+"3-way match, invoice after GR",Incompleto: no llega al final esperado,619,0.2476
+"3-way match, invoice after GR",Actividad fuera del modelo: Cambiar precio,184,0.0736
+"3-way match, invoice after GR",Actividad fuera del modelo: Cambiar cantidad,166,0.0664
+"3-way match, invoice after GR",Actividad fuera del modelo: Cancelar factura,122,0.0488
+"3-way match, invoice after GR",Fuera de orden: Registrar factura,117,0.0468
+"3-way match, invoice after GR",Fuera de orden: Recepción de mercancía,56,0.0224
+"3-way match, invoice after GR",Actividad fuera del modelo: Cancelar recepción,52,0.0208
+"3-way match, invoice after GR",Actividad fuera del modelo: Borrar ítem de OC,44,0.0176
+"3-way match, invoice after GR",Actividad fuera del modelo: Cambiar indicador de entrega,40,0.016
+"3-way match, invoice after GR",Fuera de orden: Hoja de entrada de servicio,37,0.0148
+"3-way match, invoice after GR",Fuera de orden: Quitar bloqueo de pago,34,0.0136
+"3-way match, invoice after GR",Actividad fuera del modelo: Bloquear pago,13,0.0052
+"3-way match, invoice after GR",Actividad fuera del modelo: Cancelar factura posterior,4,0.0016
+"3-way match, invoice after GR",Fuera de orden: Pagar factura,3,0.0012
+"3-way match, invoice after GR",Actividad fuera del modelo: Cambiar aprobación de OC,3,0.0012
+"3-way match, invoice after GR",Actividad fuera del modelo: Cambiar almacén,2,0.0008
+"3-way match, invoice after GR",Actividad fuera del modelo: Reactivar ítem de OC,1,0.0004
+"3-way match, invoice after GR",Actividad fuera del modelo: Registrar factura posterior,1,0.0004
+2-way match,Incompleto: no llega al final esperado,193,0.4595238095238095
+2-way match,Fuera de orden: Cambiar aprobación de OC,191,0.45476190476190476
+2-way match,Actividad fuera del modelo: Cancelar factura,10,0.023809523809523808
+2-way match,Actividad fuera del modelo: Cambiar precio,8,0.01904761904761905
+2-way match,Actividad fuera del modelo: Bloquear pago,5,0.011904761904761904
+2-way match,Actividad fuera del modelo: Borrar ítem de OC,3,0.007142857142857143
+2-way match,Actividad fuera del modelo: Quitar bloqueo de pago,1,0.002380952380952381
+Consignment,Actividad fuera del modelo: Cambiar cantidad,217,0.0868
+Consignment,Actividad fuera del modelo: Cambiar indicador de entrega,72,0.0288
+Consignment,Incompleto: no llega al final esperado,71,0.0284
+Consignment,Actividad fuera del modelo: Borrar ítem de OC,64,0.0256
+Consignment,Actividad fuera del modelo: Cancelar recepción,47,0.0188
+Consignment,Actividad fuera del modelo: Cambiar precio,9,0.0036
+Consignment,Actividad fuera del modelo: Cambiar almacén,5,0.002

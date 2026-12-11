@@ -81,3 +81,50 @@ vencimiento). Se deja explícito como límite del análisis.
 En el flujo 2-way hay 695 registros de factura y solo 307 pagos (`Clear Invoice`) en el log. Las
 facturas sin pago dominan su Pareto ("Pendiente de pago"). No se corrige: es lo que muestra el log y
 el flujo tiene solo 1.044 ítems (0,4 %).
+
+## 2026-12-11 — Minería de procesos: qué corre en DuckDB y qué en pm4py
+Para respetar la memoria del equipo, pm4py no carga el log completo.
+- **Log completo, en DuckDB (exacto):** variantes (con su peso en volumen y en tiempo), grafo de
+  seguimiento directo (DFG) del flujo principal con frecuencias y tiempos, cuellos de botella
+  (espera acumulada por transición) y retrabajo. Son conteos y medianas; no requieren pm4py.
+- **Muestras, en pm4py:** conformidad por *token-based replay* contra el flujo esperado de cada tipo
+  de conciliación, sobre hasta 2.500 ítems maduros por flujo (estratos = flujo; 2-way completo: 420).
+  Ítem maduro: creado al menos 100 días antes del fin del log, para que haya tenido tiempo de
+  terminar. Selección reproducible: los primeros por un hash fijo del id. Se informa el intervalo
+  de confianza del 95 % (Wilson) del % de ítems conformes.
+- **Validación cruzada:** el DFG que pm4py descubre sobre 20.000 ítems del flujo principal coincide
+  con el DFG exacto de DuckDB: la mayor diferencia en la participación de un arco es 0,36 puntos.
+
+La corrida completa (`make mining`) toma unos 50 s con un pico de unos 1,6 GB de RAM, casi todo del
+modelo de KPIs en DuckDB.
+
+## 2026-12-11 — Eventos que no entran en la minería
+- Fechas del proveedor (`Vendor creates invoice`, `Vendor creates debit memo`): son la fecha del
+  documento que digita el proveedor, no un paso del proceso. Si se incluyen, la misma secuencia del
+  CSC se parte en variantes distintas según la fecha que puso el proveedor (por ejemplo, las dos
+  variantes más frecuentes del log original difieren solo en eso) y las esperas se miden contra una
+  fecha externa. Su efecto se mide aparte en el KPI K10 (regla R1).
+- Eventos `SRM:*`: vienen del catálogo de compras SRM (4 % del flujo 3-way con factura después de la
+  recepción) y describen la aprobación de la solicitud fuera del alcance del CSC.
+- Eventos con fecha anómala, como en el resto del análisis.
+
+## 2026-12-11 — Flujos esperados (modelos de conformidad)
+Se escribieron a mano como árboles de proceso de pm4py (`EXPECTED_MODELS` en `src/p2p/mining.py`),
+a partir de la descripción oficial de cada tipo de conciliación:
+- Todos empiezan en "Crear ítem de OC", con solicitud previa y confirmación del pedido opcionales.
+- 3-way, factura antes de la recepción: recepción y registro de factura en cualquier orden, desbloqueo
+  de pago opcional y pago. Las entregas parciales repiten el bloque.
+- 3-way, factura después de la recepción: igual, pero la factura va después de la recepción. En
+  servicios la hoja de entrada de servicio puede ir antes o después de la recepción (al aceptar la
+  hoja se contabiliza la recepción); la primera versión del modelo exigía "después" y marcaba como
+  desviación un comportamiento normal de SAP.
+- 2-way: crear la OC, aprobarla, registrar factura y pagar.
+- Consignación: crear la OC y recibir; la factura se liquida fuera de este log.
+
+pm4py ignora en el *replay* las actividades que no están en el modelo, así que se marcan aparte
+("Fuera del modelo"): un ítem es conforme solo si el *replay* encaja y todas sus actividades están
+en el modelo. "Incompleto" es un ítem maduro que no llegó al final esperado (sin factura o sin pago).
+
+## 2026-12-11 — Licencia de pm4py
+pm4py es AGPL v3. Se usa como herramienta de análisis local en el extra opcional `mining` (no se
+distribuye ni se ofrece como servicio), y el repositorio es público, así que no hay conflicto.

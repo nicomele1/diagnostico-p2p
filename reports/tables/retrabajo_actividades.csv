@@ -1,0 +1,35 @@
+flow,activity,items,share_items,events,human_events
+2-way match,Set Payment Block,11,0.01053639846743295,11,11.0
+2-way match,Change Price,10,0.009578544061302681,11,11.0
+2-way match,Cancel Invoice Receipt,10,0.009578544061302681,10,10.0
+2-way match,Delete Purchase Order Item,9,0.008620689655172414,9,9.0
+"3-way match, invoice after GR",Change Price,1093,0.07199314978263734,1231,1231.0
+"3-way match, invoice after GR",Change Quantity,858,0.0565142932419971,992,992.0
+"3-way match, invoice after GR",Cancel Invoice Receipt,564,0.037149255697536555,825,797.0
+"3-way match, invoice after GR",Cancel Goods Receipt,440,0.028981688842049796,949,935.0
+"3-way match, invoice after GR",Delete Purchase Order Item,329,0.021670399156896326,330,330.0
+"3-way match, invoice after GR",Change Delivery Indicator,183,0.012053747859307073,205,205.0
+"3-way match, invoice after GR",Set Payment Block,61,0.004017915953102358,61,61.0
+"3-way match, invoice after GR",Cancel Subsequent Invoice,20,0.0013173494928204453,23,23.0
+"3-way match, invoice after GR",Reactivate Purchase Order Item,9,0.0005928072717692003,9,9.0
+"3-way match, invoice after GR",Change payment term,1,6.586747464102226e-05,1,1.0
+"3-way match, invoice before GR",Change Quantity,15596,0.07056694267227727,19114,19112.0
+"3-way match, invoice before GR",Change Price,10080,0.045608795982082256,11139,11139.0
+"3-way match, invoice before GR",Delete Purchase Order Item,8079,0.036554907017782,8111,8111.0
+"3-way match, invoice before GR",Cancel Invoice Receipt,5897,0.02668205058594634,6261,5566.0
+"3-way match, invoice before GR",Change Delivery Indicator,2337,0.010574182163703,2578,2578.0
+"3-way match, invoice before GR",Cancel Goods Receipt,1824,0.00825302022532917,1928,1450.0
+"3-way match, invoice before GR",Reactivate Purchase Order Item,510,0.0023075878919505905,523,523.0
+"3-way match, invoice before GR",Block Purchase Order Item,499,0.002257816388398715,514,514.0
+"3-way match, invoice before GR",Cancel Subsequent Invoice,456,0.0020632550563322925,468,468.0
+"3-way match, invoice before GR",Set Payment Block,50,0.00022623410705397947,52,52.0
+"3-way match, invoice before GR",Change Currency,34,0.00015383919279670602,34,34.0
+"3-way match, invoice before GR",Change payment term,5,2.2623410705397947e-05,5,5.0
+Consignment,Change Quantity,1136,0.07835563526003586,1343,1343.0
+Consignment,Change Delivery Indicator,455,0.031383639122637606,506,506.0
+Consignment,Delete Purchase Order Item,422,0.029107463098358394,425,425.0
+Consignment,Cancel Goods Receipt,206,0.014208856393985378,219,219.0
+Consignment,Change Price,41,0.0028279762725893225,42,42.0
+Consignment,Reactivate Purchase Order Item,10,0.0006897503103876397,11,11.0
+Consignment,Change payment term,1,6.897503103876396e-05,1,1.0
+Consignment,Change Currency,1,6.897503103876396e-05,1,1.0
