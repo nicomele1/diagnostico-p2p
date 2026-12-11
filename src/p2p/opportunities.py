@@ -291,8 +291,8 @@ def estimate(ev: dict[str, float]) -> pd.DataFrame:
         "O5": {
             "evidence": (
                 f"{num(ev['items_r1'])} ítems con la factura del proveedor fechada antes de la "
-                "orden (regla R1 de K10); en 2-way es el 88 % de los ítems y solo el 7 % sigue el "
-                "flujo esperado."
+                "orden (regla R1 de K10). En 2-way son el 88 % de los ítems con factura (58 % del "
+                "total) y solo el 7 % sigue el flujo esperado."
             ),
             "volume": ev["items_r1"],
             "volume_unit": "órdenes a posteriori",

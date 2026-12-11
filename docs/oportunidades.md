@@ -95,8 +95,9 @@ software). Es criterio del analista; la justificación de cada puntaje está aba
 ## O5 · Sin orden no hay pago
 
 - **Evidencia.** 3.529 ítems tienen la factura del proveedor fechada antes de crear la orden (regla
-  R1 de K10). En el flujo 2-way es el 88 % de los ítems, y solo el 7 % de los ítems maduros de ese
-  flujo sigue el proceso esperado (la aprobación de la orden llega después).
+  R1 de K10). En el flujo 2-way son el 88 % de los ítems con factura (58 % de todos los ítems del
+  flujo, K10), y solo el 7 % de los ítems maduros de ese flujo sigue el proceso esperado (la
+  aprobación de la orden llega después).
 - **Qué hacer.** Política "sin orden no hay pago" comunicada a proveedores y a las áreas que compran,
   con devolución de las facturas sin orden previa y una excepción documentada para urgencias.
 - **Cálculo.** Se evita el 80 % de los cambios de aprobación de órdenes creadas a posteriori

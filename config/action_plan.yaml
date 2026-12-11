@@ -1,0 +1,66 @@
+# Plan de acción: 3 iniciativas que salen de las oportunidades priorizadas (docs/oportunidades.md).
+# Lo usan el libro de seguimiento (hoja "Plan de acción") y docs/action_plan.md. Los meses son
+# relativos al inicio del plan; los responsables son roles, no personas.
+
+initiatives:
+  - id: I1
+    name: Liberación automática del bloqueo de pago
+    opportunities: [O1]
+    owner: Líder de Cuentas por Pagar, con TI (ERP)
+    kpis:
+      - {kpi: K07, from: "16,1 %", to: "≤ 5 %"}
+      - {kpi: K02, from: "64,2 %", to: "≥ 90 %"}
+    milestones:
+      - name: Clasificar los motivos de bloqueo de los desbloqueos manuales y acordar tolerancias con Compras
+        start_month: 1
+        end_month: 2
+      - name: Configurar la liberación automática en el ERP y probarla en una compañía piloto
+        start_month: 2
+        end_month: 4
+      - name: Extender a todas las compañías y seguir K07 y K02 cada mes
+        start_month: 5
+        end_month: 6
+
+  - id: I2
+    name: Calendario de pagos y plazos alineados con el ADS
+    opportunities: [O2]
+    owner: Tesorería, con el Gerente del CSC
+    kpis:
+      - {kpi: K02, from: "64,2 %", to: "≥ 90 %"}
+      - {kpi: K03, from: "38 días", to: "informativo"}
+    milestones:
+      - name: Cruzar las facturas tardías sin actividad con los plazos del maestro de proveedores
+        start_month: 1
+        end_month: 1
+      - name: Acordar con Tesorería pagar al vencimiento con dos corridas por semana y medir el costo de caja
+        start_month: 2
+        end_month: 3
+      - name: Formalizar o renegociar los plazos de más de 60 días con los proveedores principales
+        start_month: 3
+        end_month: 9
+
+  - id: I3
+    name: Orden de compra correcta a la primera y sin orden no hay pago
+    opportunities: [O3, O5]
+    owner: Jefe de Compras, con Datos Maestros
+    kpis:
+      - {kpi: K06, from: "10,5 %", to: "≤ 5 %"}
+      - {kpi: K10 (2-way), from: "58,0 %", to: "≤ 2 %"}
+      - {kpi: K09, from: "83,0 %", to: "≥ 90 %"}
+    milestones:
+      - name: Tablero de cambios de precio y cantidad por comprador y proveedor
+        start_month: 1
+        end_month: 2
+      - name: Publicar la política "sin orden no hay pago" con una excepción documentada para urgencias
+        start_month: 2
+        end_month: 4
+      - name: Cargar precios de contrato y catálogos de los proveedores con más cambios
+        start_month: 3
+        end_month: 6
+
+# Fuera del plan de 12 meses, en paralelo: caso de negocio de O4 (registro sin intervención).
+parallel:
+  - name: Caso de negocio del registro de facturas sin intervención (O4)
+    owner: Analista de Transformación
+    start_month: 4
+    end_month: 6
