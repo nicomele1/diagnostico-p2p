@@ -156,3 +156,21 @@ Las demás metas no cambian.
 - **Cuadrantes de la matriz.** Esfuerzo ≤ 3 e impacto ≥ 150 mil EUR/año: umbrales de presentación,
   no metas. Con la mitad del eje como umbral, la primera oportunidad quedaba como "impacto bajo" por
   la escala que fija la más grande.
+
+## 2026-12-11 — Libro de seguimiento en Excel
+- **Se construye desde `reports/tables` y `config/`**, no desde el log: se puede regenerar sin los
+  datos crudos (`make excel`) y en CI.
+- **Fórmulas reales.** El selector suma numeradores y denominadores con SUMIFS sobre la hoja
+  `Datos` (un renglón por KPI, mes y flujo) y divide: así cualquier combinación de mes y flujo da el
+  mismo valor que el SQL. Los KPIs que no son una razón (K03 mediana, K11, K12) no son sumables y
+  solo aparecen en el Resumen. Nombre, meta y dirección se traen con XLOOKUP desde `Catálogo`.
+- **Semáforo con fórmula y formato condicional**, con la misma regla que `sql/11_kpi_status.sql`;
+  el estado siempre se escribe como palabra, no solo como color. Los KPIs sin meta tienen el texto
+  "sin meta" en el catálogo: un XLOOKUP sobre una celda vacía devuelve 0, que Excel tomaría como meta.
+- **Impacto vivo.** En `Oportunidades`, mano de obra = horas × `costo_hora` (nombre definido que
+  apunta a `Supuestos`), así el lector puede probar otro costo por hora.
+- **Verificación.** LibreOffice 7.4 (el instalado) no tiene XLOOKUP. La prueba
+  `test_values_after_recalculation` copia el libro, reemplaza cada XLOOKUP por su equivalente
+  INDEX/MATCH, elige mayo de 2018 y el flujo principal, recalcula con LibreOffice y compara contra
+  las tablas: semáforos del Resumen, valores del selector e impacto de las oportunidades. Se salta
+  si no hay LibreOffice (como en CI).
