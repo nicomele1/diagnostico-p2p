@@ -3,8 +3,9 @@
 # que se miden por factura. Las metas viven en config/assumptions.yaml (target_ref).
 #
 # Convenciones comunes a todos los KPIs:
-# - Humano: user LIKE 'user_%'. Batch (automático): user LIKE 'batch_%'. NONE: sin usuario (proveedor
-#   o sistema).
+# - Humano: user LIKE 'user_%', salvo las actividades de scheduled_program (corrida de pagos), que
+#   son automáticas aunque las lance una persona. Batch (automático): user LIKE 'batch_%' o
+#   scheduled_program. NONE: sin usuario (proveedor o sistema).
 # - Eventos con timestamp anómalo (antes de log.min_plausible_timestamp o después de log.end_of_log)
 #   se excluyen de los cálculos de tiempo.
 # - Cohorte madura: para los KPIs de plazo solo cuentan los ítems o facturas que se observan al menos
@@ -17,6 +18,10 @@ activity_sets:
   creation: [Create Purchase Order Item]
   invoice_registration: [Record Invoice Receipt]
   payment: [Clear Invoice]
+  # Actividades que ejecuta un programa programado aunque el log muestre a una persona como usuario
+  # (la corrida de pagos de SAP: 86 % de los pagos los contabiliza un solo usuario, casi todos los
+  # jueves). Cuentan como automáticas, no como toque humano. Ver docs/decisions.md.
+  scheduled_program: [Clear Invoice]
   goods_receipt: [Record Goods Receipt]
   accounts_payable:
     - Record Invoice Receipt

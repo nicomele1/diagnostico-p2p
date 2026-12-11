@@ -74,7 +74,7 @@ el dueño del proceso. Cada una tiene un ancla explícita:
   ítems lo cumpla convierte la cola actual en un compromiso alcanzable. El ciclo completo incluye el
   plazo de entrega del proveedor, que el CSC no controla, así que K01 se gestiona junto con Compras.
 - **Calidad y eficiencia.** Las metas recortan la línea base observada a la mitad o la llevan a un
-  nivel de transformación (K04: de menos del 1 % a 20 %). Son metas de mejora, no estándares externos.
+  nivel de transformación (K04: de 3 % a 20 %). Son metas de mejora, no estándares externos.
 - **Cumplimiento.** Tolerancia baja (2 %), porque cada caso es un riesgo de control.
 
 ## Reglas de política (K10)
@@ -99,3 +99,7 @@ el dueño del proceso. Cada una tiene un ancla explícita:
 - **Consignación** queda fuera de K01, K02 y K04: por diseño no tiene facturas a nivel de orden.
 - **Desbloqueos batch** no son retrabajo: en el flujo de factura antes de la recepción, el bloqueo y
   su liberación automática son parte del diseño. Solo el desbloqueo humano cuenta en K07.
+- **La corrida de pagos es automática.** `Clear Invoice` aparece con usuario humano, pero el 86 % lo
+  contabiliza un solo usuario, casi siempre los jueves y con una sola marca de tiempo por día: es el
+  programa de pagos que una persona lanza. No cuenta como toque humano (K04, K05) ni como carga de
+  trabajo (K11, K12). Si se contara, el *touchless* sería 0,9 % y la concentración de la carga 80 %.

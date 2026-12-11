@@ -43,11 +43,13 @@ sla:
   touchless_target:
     value: 0.20
     unit: fracción de ítems facturados sin ninguna acción humana en cuentas por pagar
-    source: propuesto como meta de transformación a 12 meses (línea base < 1 %); a validar con el piloto
+    source: propuesto como meta de transformación a 12 meses (línea base ≈ 3 %); a validar con el piloto
   touchless_post_registration_target:
-    value: 0.50
+    value: 0.80
     unit: fracción de ítems facturados sin acción humana después de registrar la factura
-    source: propuesto (línea base ≈ 13 %)
+    source: >-
+      propuesto (línea base ≈ 71 %, con la corrida de pagos contada como automática): reducir en un
+      tercio los ítems que alguien toca después del registro
   price_quantity_change_max:
     value: 0.05
     unit: fracción de ítems con al menos un cambio de precio o cantidad
@@ -71,7 +73,7 @@ sla:
   workload_top10_share_max:
     value: 0.50
     unit: participación del 10 % de usuarios humanos con más eventos en el total de eventos humanos
-    source: propuesto como umbral de alerta de concentración (línea base ≈ 80 %)
+    source: propuesto como umbral de alerta de concentración (línea base ≈ 76 %)
   yellow_band:
     value: 0.10
     unit: margen relativo del semáforo amarillo alrededor de la meta

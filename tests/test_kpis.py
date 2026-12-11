@@ -3,7 +3,8 @@
 The log ends on 2019-01-18 (``log.end_of_log``). Cycle targets: 100 days for 3-way flows and 30
 for 2-way; the invoice service level is 60 days. Six items:
 
-- A (3-way before GR): GR, invoice registered by a person, paid 30 days later by batch. Cycle 44 d.
+- A (3-way before GR): GR, invoice registered by a person, paid 30 days later by a payment run that
+  a person launched (still automatic). Cycle 44 d.
 - B (3-way before GR): no GR (R3), payment block set and removed by a person, paid 81 days after
   registration. Cycle 90 d.
 - C (3-way after GR): nothing happens between registration and payment, 104 days later.
@@ -41,7 +42,8 @@ EVENTS = [
     ("A", "Vendor creates invoice", "2018-01-05", "NONE"),
     ("A", "Record Goods Receipt", "2018-01-10", "user_a"),
     ("A", "Record Invoice Receipt", "2018-01-15", "user_b"),
-    ("A", "Clear Invoice", "2018-02-14", "batch_1"),
+    # Payment run launched by a person: automatic, not a human touch (scheduled_program).
+    ("A", "Clear Invoice", "2018-02-14", "user_pay"),
     ("B", "Create Purchase Order Item", "2018-01-01", "user_a"),
     ("B", "Record Invoice Receipt", "2018-01-10", "batch_1"),
     ("B", "Set Payment Block", "2018-01-11", "user_b"),
@@ -111,7 +113,7 @@ EXPECTED_TOTAL = {
     "K01": (2 / 4, 4, "rojo"),  # A, B within cycle; C 109 d; D unpaid. E, F out of cohort.
     "K02": (1 / 4, 4, "rojo"),  # only A within 60 days; F registered too late for the cohort.
     "K04": (2 / 5, 5, "verde"),  # invoiced items C and F have no human AP event.
-    "K05": (3 / 5, 5, "verde"),  # A's only human AP event is the registration.
+    "K05": (3 / 5, 5, "rojo"),  # A's only human AP event is the registration; target 80 %.
     "K06": (1 / 6, 6, "rojo"),  # D
     "K07": (1 / 6, 6, "rojo"),  # B
     "K08": (1 / 6, 6, "rojo"),  # E

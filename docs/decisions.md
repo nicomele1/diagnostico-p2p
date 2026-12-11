@@ -128,3 +128,13 @@ en el modelo. "Incompleto" es un ítem maduro que no llegó al final esperado (s
 ## 2026-12-11 — Licencia de pm4py
 pm4py es AGPL v3. Se usa como herramienta de análisis local en el extra opcional `mining` (no se
 distribuye ni se ofrece como servicio), y el repositorio es público, así que no hay conflicto.
+
+## 2026-12-11 — La corrida de pagos no es un toque humano
+Al preparar las oportunidades apareció que el 100 % de los `Clear Invoice` tiene un usuario
+`user_*`. El 86 % lo contabiliza un solo usuario (`user_002`), el 75 % ocurre un jueves y la mediana
+es una sola marca de tiempo por usuario y día: es la corrida de pagos de SAP que una persona lanza
+cada semana. Se creó el conjunto `scheduled_program` en `config/kpis.yaml`; sus actividades cuentan
+como automáticas aunque el usuario sea humano. Efecto en la línea base: K04 pasa de 0,9 % a 3,0 %,
+K05 de 12,9 % a 71,4 %, K11 de 80 % a 76 % y K12 se calcula sobre 600 usuarios (antes 607). La meta
+de K05 (50 %) estaba anclada en la línea base equivocada y quedaba trivial; se re-ancló en 80 %.
+Las demás metas no cambian.

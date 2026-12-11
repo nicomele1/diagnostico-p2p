@@ -1,48 +1,48 @@
 kpi_id,cut,cut_value,month,flow,numerator,denominator,value,kpi_name,dimension,direction,target,status
-K01,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",6872.0,12031.0,0.5711910896849804,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
 K01,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",110780.0,176607.0,0.6272684548177592,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
 K01,flow,2-way match,,2-way match,200.0,694.0,0.2881844380403458,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
+K01,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",6872.0,12031.0,0.5711910896849804,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
 K01,total,Total,,,117852.0,189332.0,0.6224621300150001,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
 K02,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",109724.0,175820.0,0.624070071664202,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",13163.0,15421.0,0.8535762920692562,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
 K02,flow,2-way match,,2-way match,195.0,465.0,0.41935483870967744,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
+K02,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",13163.0,15421.0,0.8535762920692562,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
 K02,total,Total,,,123082.0,191706.0,0.6420351997329243,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K03,flow,2-way match,,2-way match,,307.0,5.214583333333334,Días de registro a pago (mediana),oportunidad,lower_better,,
 K03,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",,181735.0,42.05972222222222,Días de registro a pago (mediana),oportunidad,lower_better,,
+K03,flow,2-way match,,2-way match,,307.0,5.214583333333334,Días de registro a pago (mediana),oportunidad,lower_better,,
 K03,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",,17082.0,18.765972222222224,Días de registro a pago (mediana),oportunidad,lower_better,,
 K03,total,Total,,,,199124.0,38.20104166666667,Días de registro a pago (mediana),oportunidad,lower_better,,
-K04,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",1482.0,199564.0,0.007426189092221042,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",388.0,11128.0,0.03486700215672178,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,flow,2-way match,,2-way match,14.0,687.0,0.020378457059679767,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,total,Total,,,1884.0,211379.0,0.008912900524650037,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K05,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",1376.0,11128.0,0.12365204888569374,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,flow,2-way match,,2-way match,369.0,687.0,0.537117903930131,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
-K05,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",25628.0,199564.0,0.12841995550299654,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,total,Total,,,27373.0,211379.0,0.12949725374800714,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K06,flow,2-way match,,2-way match,10.0,1044.0,0.009578544061302681,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",1883.0,15182.0,0.12402845474904492,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",23429.0,221010.0,0.1060087778833537,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
+K04,flow,2-way match,,2-way match,21.0,687.0,0.03056768558951965,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",5856.0,199564.0,0.029343969854282337,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",542.0,11128.0,0.04870596693026599,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,total,Total,,,6419.0,211379.0,0.03036725502533364,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K05,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",7566.0,11128.0,0.6799065420560748,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",142651.0,199564.0,0.7148132929786936,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,flow,2-way match,,2-way match,657.0,687.0,0.9563318777292577,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,total,Total,,,150874.0,211379.0,0.7137605911656314,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
 K06,flow,Consignment,,Consignment,1167.0,14498.0,0.08049386122223755,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
+K06,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",1883.0,15182.0,0.12402845474904492,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
+K06,flow,2-way match,,2-way match,10.0,1044.0,0.009578544061302681,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
+K06,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",23429.0,221010.0,0.1060087778833537,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
 K06,total,Total,,,26489.0,251734.0,0.10522615141379392,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
+K07,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",2025.0,15182.0,0.13338163614807008,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
 K07,flow,2-way match,,2-way match,1.0,1044.0,0.0009578544061302681,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
 K07,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",38589.0,221010.0,0.17460295914212026,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
 K07,flow,Consignment,,Consignment,0.0,14498.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",2025.0,15182.0,0.13338163614807008,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
 K07,total,Total,,,40615.0,251734.0,0.16134093924539394,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K08,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",15172.0,221010.0,0.06864847744445952,Cancelaciones,calidad,lower_better,0.04,rojo
 K08,flow,Consignment,,Consignment,622.0,14498.0,0.04290246930611119,Cancelaciones,calidad,lower_better,0.04,amarillo
+K08,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",15172.0,221010.0,0.06864847744445952,Cancelaciones,calidad,lower_better,0.04,rojo
 K08,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",1273.0,15182.0,0.08384929521802134,Cancelaciones,calidad,lower_better,0.04,rojo
 K08,flow,2-way match,,2-way match,17.0,1044.0,0.016283524904214558,Cancelaciones,calidad,lower_better,0.04,verde
 K08,total,Total,,,17084.0,251734.0,0.06786528637371193,Cancelaciones,calidad,lower_better,0.04,rojo
-K09,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",183178.0,221010.0,0.828822225238677,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,flow,Consignment,,Consignment,12567.0,14498.0,0.8668092150641468,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,flow,2-way match,,2-way match,1008.0,1044.0,0.9655172413793104,Primera vez correcta,calidad,higher_better,0.9,verde
 K09,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",12124.0,15182.0,0.798577262547754,Primera vez correcta,calidad,higher_better,0.9,rojo
+K09,flow,2-way match,,2-way match,1008.0,1044.0,0.9655172413793104,Primera vez correcta,calidad,higher_better,0.9,verde
+K09,flow,Consignment,,Consignment,12567.0,14498.0,0.8668092150641468,Primera vez correcta,calidad,higher_better,0.9,amarillo
+K09,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",183178.0,221010.0,0.828822225238677,Primera vez correcta,calidad,higher_better,0.9,amarillo
 K09,total,Total,,,208877.0,251734.0,0.8297528343410108,Primera vez correcta,calidad,higher_better,0.9,amarillo
 K10,flow,2-way match,,2-way match,605.0,1044.0,0.5795019157088123,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",348.0,15182.0,0.022921881175075747,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,flow,Consignment,,Consignment,0.0,14498.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
 K10,flow,"3-way match, invoice before GR",,"3-way match, invoice before GR",3197.0,221010.0,0.014465408805031447,Casos fuera de política,cumplimiento,lower_better,0.02,verde
+K10,flow,Consignment,,Consignment,0.0,14498.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
+K10,flow,"3-way match, invoice after GR",,"3-way match, invoice after GR",348.0,15182.0,0.022921881175075747,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
 K10,total,Total,,,4150.0,251734.0,0.016485655493497103,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K11,total,Total,,,835331.0,1040646.0,0.8027042817634431,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K12,total,Total,,,,607.0,36.0,Productividad por usuario,eficiencia,higher_better,,
+K11,total,Total,,,653041.0,854194.0,0.7645113405151523,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K12,total,Total,,,,600.0,36.0,Productividad por usuario,eficiencia,higher_better,,

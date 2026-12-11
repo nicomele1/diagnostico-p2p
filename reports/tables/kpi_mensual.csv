@@ -88,109 +88,109 @@ K02,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way ma
 K02,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",5117.0,8752.0,0.5846663619744058,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
 K02,month,2018-11-01,2018-11-01,,5799.0,9563.0,0.6063996653769738,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
 K04,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.0,8.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",0.0,197.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",0.0,6013.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-01-01,2018-01-01,,0.0,6218.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",40.0,197.0,0.20304568527918782,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,verde
+K04,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",666.0,6013.0,0.11076001995676035,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-01-01,2018-01-01,,706.0,6218.0,0.11354133161788356,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.0,11.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",0.0,668.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",0.0,12846.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-02-01,2018-02-01,,0.0,13525.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,2.0,66.0,0.030303030303030304,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",0.0,1181.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",0.0,20479.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-03-01,2018-03-01,,2.0,21726.0,9.205560158335634e-05,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",50.0,668.0,0.0748502994011976,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",1755.0,12846.0,0.13661840261560018,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-02-01,2018-02-01,,1805.0,13525.0,0.133456561922366,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,3.0,66.0,0.045454545454545456,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",14.0,1181.0,0.011854360711261643,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",629.0,20479.0,0.030714390351091362,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-03-01,2018-03-01,,646.0,21726.0,0.0297339593114241,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,6.0,142.0,0.04225352112676056,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",0.0,836.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",0.0,14493.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-04-01,2018-04-01,,6.0,15471.0,0.00038782237735117316,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",5.0,836.0,0.005980861244019139,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",67.0,14493.0,0.004622921410336024,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-04-01,2018-04-01,,78.0,15471.0,0.005041690905565251,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,0.0,21.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",0.0,1013.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",0.0,17621.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-05-01,2018-05-01,,0.0,18655.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,2.0,30.0,0.06666666666666667,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",0.0,747.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",0.0,17073.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-06-01,2018-06-01,,2.0,17850.0,0.00011204481792717087,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,0.0,35.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",37.0,1145.0,0.032314410480349345,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",130.0,18046.0,0.007203812479219772,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-07-01,2018-07-01,,167.0,19226.0,0.008686154166233227,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",13.0,1013.0,0.012833168805528134,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",119.0,17621.0,0.006753305714772147,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-05-01,2018-05-01,,132.0,18655.0,0.007075850978290003,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,6.0,30.0,0.2,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,verde
+K04,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",2.0,747.0,0.002677376171352075,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",338.0,17073.0,0.019797340830551163,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-06-01,2018-06-01,,346.0,17850.0,0.01938375350140056,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,2.0,35.0,0.05714285714285714,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",40.0,1145.0,0.034934497816593885,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",398.0,18046.0,0.02205474897484207,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-07-01,2018-07-01,,440.0,19226.0,0.022885675647560597,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,4.0,37.0,0.10810810810810811,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",88.0,1072.0,0.08208955223880597,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",122.0,18711.0,0.006520228742450965,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-08-01,2018-08-01,,214.0,19820.0,0.010797174571140263,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",93.0,1072.0,0.08675373134328358,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",229.0,18711.0,0.012238790016567795,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-08-01,2018-08-01,,326.0,19820.0,0.01644803229061554,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,0.0,32.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",71.0,1234.0,0.05753646677471637,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",113.0,18442.0,0.006127318078299534,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-09-01,2018-09-01,,184.0,19708.0,0.009336310127866856,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",73.0,1234.0,0.05915721231766612,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",241.0,18442.0,0.013067996963452988,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-09-01,2018-09-01,,314.0,19708.0,0.01593261619646844,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.0,37.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",52.0,874.0,0.059496567505720827,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",106.0,16130.0,0.006571605703657781,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-10-01,2018-10-01,,158.0,17041.0,0.009271756352326741,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",60.0,874.0,0.06864988558352403,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",289.0,16130.0,0.01791692498450093,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-10-01,2018-10-01,,349.0,17041.0,0.020480018778240714,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,0.0,89.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",63.0,635.0,0.09921259842519685,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",351.0,15457.0,0.022708158116063918,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-11-01,2018-11-01,,414.0,16181.0,0.025585563314999074,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",67.0,635.0,0.10551181102362205,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",453.0,15457.0,0.029307110047227792,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-11-01,2018-11-01,,520.0,16181.0,0.032136456337679996,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,0.0,80.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",35.0,947.0,0.03695881731784583,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",368.0,15395.0,0.023903864891198442,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-12-01,2018-12-01,,403.0,16422.0,0.02454025088296188,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",43.0,947.0,0.0454065469904963,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",379.0,15395.0,0.02461838259175057,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2018-12-01,2018-12-01,,422.0,16422.0,0.025697235415905493,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,0.0,99.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
 K04,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",42.0,579.0,0.07253886010362694,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",292.0,8858.0,0.032964551817566044,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2019-01-01,2019-01-01,,334.0,9536.0,0.0350251677852349,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K05,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.0,8.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",0.0,197.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",0.0,6013.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-01-01,2018-01-01,,0.0,6218.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,3.0,11.0,0.2727272727272727,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",0.0,668.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",1.0,12846.0,7.784524365561264e-05,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-02-01,2018-02-01,,4.0,13525.0,0.0002957486136783734,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,51.0,66.0,0.7727272727272727,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
-K05,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",0.0,1181.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",6.0,20479.0,0.00029298305581327216,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-03-01,2018-03-01,,57.0,21726.0,0.002623584645125656,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,129.0,142.0,0.9084507042253521,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
-K05,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",0.0,836.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",3.0,14493.0,0.00020699648105982198,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-04-01,2018-04-01,,132.0,15471.0,0.008532092301725809,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,7.0,21.0,0.3333333333333333,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",0.0,1013.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",4.0,17621.0,0.00022700187276545033,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-05-01,2018-05-01,,11.0,18655.0,0.0005896542481908336,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,8.0,30.0,0.26666666666666666,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",0.0,747.0,0.0,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",5.0,17073.0,0.0002928600714578574,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-06-01,2018-06-01,,13.0,17850.0,0.0007282913165266106,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,10.0,35.0,0.2857142857142857,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",37.0,1145.0,0.032314410480349345,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",133.0,18046.0,0.007370054305663305,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-07-01,2018-07-01,,180.0,19226.0,0.009362321855820243,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,12.0,37.0,0.32432432432432434,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",88.0,1072.0,0.08208955223880597,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",146.0,18711.0,0.00780289669178558,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-08-01,2018-08-01,,246.0,19820.0,0.012411705348133198,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,8.0,32.0,0.25,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",76.0,1234.0,0.06158833063209076,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",1190.0,18442.0,0.06452662401041102,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-09-01,2018-09-01,,1274.0,19708.0,0.06464379947229551,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,6.0,37.0,0.16216216216216217,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",160.0,874.0,0.18306636155606407,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",3379.0,16130.0,0.20948543087414756,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-10-01,2018-10-01,,3545.0,17041.0,0.20802769790505252,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,34.0,89.0,0.38202247191011235,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",209.0,635.0,0.3291338582677165,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",5398.0,15457.0,0.3492268874943391,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month,2018-11-01,2018-11-01,,5641.0,16181.0,0.3486187503862555,Touchless después del registro de la factura,eficiencia,higher_better,0.5,rojo
-K05,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,56.0,80.0,0.7,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
-K05,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",437.0,947.0,0.4614572333685322,Touchless después del registro de la factura,eficiencia,higher_better,0.5,amarillo
-K05,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",8094.0,15395.0,0.5257551152971744,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
-K05,month,2018-12-01,2018-12-01,,8587.0,16422.0,0.5228961149677263,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
-K05,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,45.0,99.0,0.45454545454545453,Touchless después del registro de la factura,eficiencia,higher_better,0.5,amarillo
-K05,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",369.0,579.0,0.6373056994818653,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
-K05,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",7269.0,8858.0,0.8206141341160533,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
-K05,month,2019-01-01,2019-01-01,,7683.0,9536.0,0.8056837248322147,Touchless después del registro de la factura,eficiencia,higher_better,0.5,verde
+K04,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",293.0,8858.0,0.03307744411831113,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K04,month,2019-01-01,2019-01-01,,335.0,9536.0,0.03513003355704698,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
+K05,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,6.0,8.0,0.75,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",153.0,197.0,0.7766497461928934,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",4253.0,6013.0,0.707300848162315,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-01-01,2018-01-01,,4412.0,6218.0,0.7095529109038275,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,11.0,11.0,1.0,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",383.0,668.0,0.5733532934131736,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",9231.0,12846.0,0.7185894441849603,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-02-01,2018-02-01,,9625.0,13525.0,0.711645101663586,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,64.0,66.0,0.9696969696969697,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",759.0,1181.0,0.642675698560542,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",14556.0,20479.0,0.7107768934029982,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-03-01,2018-03-01,,15379.0,21726.0,0.7078615483752186,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,138.0,142.0,0.971830985915493,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",579.0,836.0,0.6925837320574163,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",10261.0,14493.0,0.7079969640516112,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-04-01,2018-04-01,,10978.0,15471.0,0.7095856764268632,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,19.0,21.0,0.9047619047619048,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",679.0,1013.0,0.6702862783810464,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",12347.0,17621.0,0.7006980307587538,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-05-01,2018-05-01,,13045.0,18655.0,0.6992763334226749,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,29.0,30.0,0.9666666666666667,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",467.0,747.0,0.6251673360107095,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",12955.0,17073.0,0.7588004451473086,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month,2018-06-01,2018-06-01,,13451.0,17850.0,0.7535574229691877,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,34.0,35.0,0.9714285714285714,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",767.0,1145.0,0.6698689956331878,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",12611.0,18046.0,0.6988252244264657,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-07-01,2018-07-01,,13412.0,19226.0,0.6975970040570061,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,36.0,37.0,0.972972972972973,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",801.0,1072.0,0.7472014925373134,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",12409.0,18711.0,0.6631927743038855,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-08-01,2018-08-01,,13246.0,19820.0,0.6683148335015137,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,26.0,32.0,0.8125,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",832.0,1234.0,0.6742301458670988,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",12571.0,18442.0,0.6816505801973756,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-09-01,2018-09-01,,13429.0,19708.0,0.6813984168865436,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,33.0,37.0,0.8918918918918919,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",604.0,874.0,0.6910755148741419,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",11986.0,16130.0,0.7430874147551146,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month,2018-10-01,2018-10-01,,12623.0,17041.0,0.7407429141482308,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,85.0,89.0,0.9550561797752809,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",421.0,635.0,0.662992125984252,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",10535.0,15457.0,0.681568221517759,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month,2018-11-01,2018-11-01,,11041.0,16181.0,0.6823434892775477,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,79.0,80.0,0.9875,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",678.0,947.0,0.7159450897571278,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
+K05,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",11441.0,15395.0,0.7431633647288081,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month,2018-12-01,2018-12-01,,12198.0,16422.0,0.7427840701497991,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,97.0,99.0,0.9797979797979798,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",443.0,579.0,0.7651122625215889,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
+K05,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",7495.0,8858.0,0.8461277940844435,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
+K05,month,2019-01-01,2019-01-01,,8035.0,9536.0,0.8425964765100671,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
 K06,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.0,30.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
 K06,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",400.0,1571.0,0.2546148949713558,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
 K06,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",2012.0,18325.0,0.10979536152796726,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
@@ -518,31 +518,31 @@ K10,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,0.0,3.0,0.0,Casos
 K10,month,2019-01-01,2019-01-01,,92.0,382.0,0.24083769633507854,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
 K11,month,2017-02-01,2017-02-01,,2.0,2.0,1.0,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
 K11,month,2017-12-01,2017-12-01,,4.0,5.0,0.8,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-01-01,2018-01-01,,23637.0,41628.0,0.5678149322571346,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-02-01,2018-02-01,,36957.0,61128.0,0.6045838241067923,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-03-01,2018-03-01,,58736.0,89686.0,0.6549071203978324,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-04-01,2018-04-01,,58242.0,83688.0,0.6959420705477488,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-05-01,2018-05-01,,68076.0,93037.0,0.7317088900115007,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-06-01,2018-06-01,,64102.0,90435.0,0.7088184884170952,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-07-01,2018-07-01,,65968.0,92289.0,0.714798079944522,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-08-01,2018-08-01,,68369.0,92410.0,0.7398441727085813,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-09-01,2018-09-01,,74438.0,95436.0,0.7799782052894086,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-10-01,2018-10-01,,74689.0,100529.0,0.742959742959743,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-11-01,2018-11-01,,73203.0,97835.0,0.7482291613430776,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-12-01,2018-12-01,,54470.0,70423.0,0.7734688951052923,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2019-01-01,2019-01-01,,25940.0,32115.0,0.8077222481706368,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-01-01,2018-01-01,,23565.0,41370.0,0.5696156635242929,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-02-01,2018-02-01,,34680.0,58264.0,0.5952217492791432,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-03-01,2018-03-01,,50061.0,79695.0,0.6281573498964803,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-04-01,2018-04-01,,43654.0,68444.0,0.6378060896499328,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-05-01,2018-05-01,,49560.0,73841.0,0.671171842201487,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-06-01,2018-06-01,,44698.0,70521.0,0.6338253853462089,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-07-01,2018-07-01,,46456.0,72036.0,0.6448997723360542,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-08-01,2018-08-01,,47330.0,70532.0,0.6710429308682584,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-09-01,2018-09-01,,55497.0,76205.0,0.7282593005708287,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-10-01,2018-10-01,,55952.0,81121.0,0.6897350870921216,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-11-01,2018-11-01,,54623.0,78562.0,0.6952852524121076,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2018-12-01,2018-12-01,,45668.0,61178.0,0.7464774919088562,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
+K11,month,2019-01-01,2019-01-01,,16904.0,22418.0,0.7540369346061201,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
 K12,month,2017-02-01,2017-02-01,,,1.0,2.0,Productividad por usuario,eficiencia,higher_better,,
 K12,month,2017-12-01,2017-12-01,,,2.0,2.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-01-01,2018-01-01,,,246.0,36.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-02-01,2018-02-01,,,258.0,57.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-03-01,2018-03-01,,,269.0,58.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-04-01,2018-04-01,,,269.0,58.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-05-01,2018-05-01,,,287.0,48.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-06-01,2018-06-01,,,264.0,55.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-07-01,2018-07-01,,,289.0,47.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-08-01,2018-08-01,,,269.0,45.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-09-01,2018-09-01,,,401.0,22.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-10-01,2018-10-01,,,397.0,31.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-11-01,2018-11-01,,,369.0,25.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-12-01,2018-12-01,,,356.0,18.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2019-01-01,2019-01-01,,,178.0,15.5,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-01-01,2018-01-01,,,243.0,37.0,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-02-01,2018-02-01,,,255.0,57.0,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-03-01,2018-03-01,,,265.0,58.0,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-04-01,2018-04-01,,,266.0,57.5,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-05-01,2018-05-01,,,282.0,49.5,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-06-01,2018-06-01,,,260.0,55.5,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-07-01,2018-07-01,,,285.0,47.0,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-08-01,2018-08-01,,,264.0,44.5,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-09-01,2018-09-01,,,395.0,22.0,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-10-01,2018-10-01,,,390.0,31.5,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-11-01,2018-11-01,,,364.0,25.0,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-12-01,2018-12-01,,,352.0,18.5,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2019-01-01,2019-01-01,,,174.0,14.0,Productividad por usuario,eficiencia,higher_better,,
