@@ -80,3 +80,73 @@ sla:
     source: >-
       propuesto: verde si cumple la meta; amarillo si está a menos del 10 % relativo de la meta;
       rojo en otro caso
+
+# --- Costos (fase 5) --------------------------------------------------------------------------
+costs:
+  analyst_hour_eur:
+    value: 35.9
+    unit: EUR por hora de trabajo (costo laboral total, incluye cargas)
+    source: >-
+      Eurostat, comunicado 62/2019 (11-04-2019): costo laboral medio por hora en los Países Bajos en
+      2018, toda la economía salvo agricultura y administración pública. Se usa como costo de una hora
+      de analista del CSC; si el CSC opera en otro país, reemplazar.
+      https://ec.europa.eu/eurostat/documents/2995521/9720156/3-11042019-BP-EN
+  late_interest_rate_annual:
+    value: 0.08
+    unit: tasa anual sobre el monto de la factura, por cada día de atraso
+    source: >-
+      Directiva 2011/7/UE, art. 2(6): interés legal de demora = tipo de referencia del BCE + 8 puntos.
+      El tipo de las operaciones principales de financiación del BCE fue 0 % durante todo 2018.
+      Se aplica a los días después de los 60 del ADS (no se conocen los plazos pactados): es una
+      exposición, no un costo observado.
+  late_fixed_compensation_eur:
+    value: 40
+    unit: EUR por factura pagada tarde
+    source: >-
+      Directiva 2011/7/UE, art. 6: compensación fija mínima por costos de cobro. Se informa como
+      exposición máxima; no entra en el impacto porque rara vez se reclama.
+  minutes_manual_unblock:
+    value: 5
+    unit: minutos de analista por desbloqueo manual de pago (revisar y liberar)
+    source: ilustrativo
+  minutes_price_quantity_change:
+    value: 15
+    unit: minutos por cambio de precio o cantidad (incluye coordinar con Compras y el proveedor)
+    source: ilustrativo
+  minutes_manual_invoice_registration:
+    value: 6
+    unit: minutos por registro manual de una factura
+    source: ilustrativo
+  minutes_approval_change:
+    value: 10
+    unit: minutos por cambio de aprobación de una orden creada a posteriori
+    source: ilustrativo
+
+# --- Alcance de cada oportunidad (fase 5) -----------------------------------------------------
+# Qué parte del volumen afectado se logra cambiar. Todos ilustrativos: sirven para ordenar las
+# oportunidades, no como compromiso. Ver docs/oportunidades.md.
+opportunities:
+  capture_auto_unblock:
+    value: 0.70
+    unit: fracción de desbloqueos manuales que pasan a liberación automática
+    source: ilustrativo (el resto son bloqueos por discrepancias reales que requieren revisión)
+  capture_payment_calendar:
+    value: 0.50
+    unit: fracción de los días de atraso sin actividad que se eliminan
+    source: ilustrativo (parte de los atrasos responde a plazos pactados mayores a 60 días)
+  capture_po_quality:
+    value: 0.50
+    unit: fracción de ítems con cambio de precio o cantidad que se evitan
+    source: ilustrativo; coincide con la meta de K06 (de 10,5 % a 5 %)
+  capture_touchless_registration:
+    value: 0.50
+    unit: fracción de facturas registradas a mano que pasan a registro automático
+    source: ilustrativo
+  target_registration_lag_days:
+    value: 2
+    unit: días entre la fecha de la factura del proveedor y su registro, con registro automático
+    source: ilustrativo
+  capture_no_po_no_pay:
+    value: 0.80
+    unit: fracción de órdenes creadas a posteriori que se evitan con la política "sin orden no hay pago"
+    source: ilustrativo

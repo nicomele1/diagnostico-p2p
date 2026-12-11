@@ -1,7 +1,7 @@
 PY ?= .venv/bin/python
 PIP ?= .venv/bin/pip
 
-.PHONY: setup data sample kpis mining excel bq-export report test lint format clean
+.PHONY: setup data sample kpis mining opportunities excel bq-export report test lint format clean
 
 setup:
 	python3 -m venv .venv
@@ -21,6 +21,9 @@ kpis:
 
 mining:
 	$(PY) -m p2p.mining
+
+opportunities:
+	$(PY) -m p2p.opportunities
 
 excel:
 	$(PY) -m p2p.excel

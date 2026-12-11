@@ -138,3 +138,21 @@ como automáticas aunque el usuario sea humano. Efecto en la línea base: K04 pa
 K05 de 12,9 % a 71,4 %, K11 de 80 % a 76 % y K12 se calcula sobre 600 usuarios (antes 607). La meta
 de K05 (50 %) estaba anclada en la línea base equivocada y quedaba trivial; se re-ancló en 80 %.
 Las demás metas no cambian.
+
+## 2026-12-11 — Cómo se dimensionan las oportunidades
+- **Año base 2018.** Es el único año completo del log (251.352 de los 251.734 ítems se crearon en
+  2018), así que los volúmenes se leen como anuales.
+- **Efecto unitario medido cuando se puede.** Los días ahorrados salen de diferencias de medianas
+  observadas (pago con desbloqueo manual frente a automático; ciclo con y sin cambios de precio o
+  cantidad). Son asociaciones, no efectos causales: se usan para ordenar, y el piloto debe medirlos.
+- **Supuestos explícitos.** El costo por hora (Eurostat) y el interés de demora (Directiva
+  2011/7/UE) tienen fuente; los minutos por tarea y las tasas de captura son ilustrativos y están
+  marcados así en `config/assumptions.yaml`.
+- **Impacto en EUR = horas × costo + interés de demora evitado.** La compensación fija de 40 EUR por
+  factura tardía queda fuera del impacto (se informa como exposición máxima) porque rara vez se
+  reclama y, sumada, dominaría la priorización.
+- **Prioridad = impacto / esfuerzo.** El esfuerzo (1 a 5) es criterio del analista, con su
+  justificación escrita junto a cada oportunidad en `src/p2p/opportunities.py`.
+- **Cuadrantes de la matriz.** Esfuerzo ≤ 3 e impacto ≥ 150 mil EUR/año: umbrales de presentación,
+  no metas. Con la mitad del eje como umbral, la primera oportunidad quedaba como "impacto bajo" por
+  la escala que fija la más grande.

@@ -36,7 +36,7 @@ target-version = "py311"
 select = ["E", "F", "W", "I", "N", "UP", "B", "SIM", "NPY", "PD", "RUF"]
 ignore = ["N803", "N806", "PD010"]
 # Typographic dashes and minus signs are intended in Spanish labels.
-allowed-confusables = ["−", "–"]
+allowed-confusables = ["−", "–", "×"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
