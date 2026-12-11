@@ -1,1 +1,237 @@
-# Definición formal de cada KPI (se completa en la fase 2).
+# Definición formal de los KPIs del CSC purchase-to-pay (BPI Challenge 2019).
+# Unidad de análisis: el ítem de la orden de compra (case_id = documento + ítem), salvo K02 y K03,
+# que se miden por factura. Las metas viven en config/assumptions.yaml (target_ref).
+#
+# Convenciones comunes a todos los KPIs:
+# - Humano: user LIKE 'user_%'. Batch (automático): user LIKE 'batch_%'. NONE: sin usuario (proveedor
+#   o sistema).
+# - Eventos con timestamp anómalo (antes de log.min_plausible_timestamp o después de log.end_of_log)
+#   se excluyen de los cálculos de tiempo.
+# - Cohorte madura: para los KPIs de plazo solo cuentan los ítems o facturas que se observan al menos
+#   tantos días como el plazo, antes del fin del log (evita el sesgo por censura a la derecha). Un
+#   ítem o factura de la cohorte que no se pagó dentro del plazo cuenta como incumplimiento.
+# - Mes: el del evento que inicia la medición (creación del ítem o registro de la factura).
+# - Cortes: mes, flujo de conciliación (item_category), tipo de ítem (item_type), compañía, proveedor.
+
+activity_sets:
+  creation: [Create Purchase Order Item]
+  invoice_registration: [Record Invoice Receipt]
+  payment: [Clear Invoice]
+  goods_receipt: [Record Goods Receipt]
+  accounts_payable:
+    - Record Invoice Receipt
+    - Remove Payment Block
+    - Set Payment Block
+    - Clear Invoice
+    - Change Price
+    - Change Quantity
+    - Cancel Invoice Receipt
+    - Record Subsequent Invoice
+    - Cancel Subsequent Invoice
+  price_quantity_change: [Change Price, Change Quantity]
+  unblock: [Remove Payment Block]
+  cancellation:
+    - Cancel Invoice Receipt
+    - Cancel Goods Receipt
+    - Cancel Subsequent Invoice
+    - Delete Purchase Order Item
+  rework:
+    - Change Price
+    - Change Quantity
+    - Change Currency
+    - Change payment term
+    - Change Delivery Indicator
+    - Cancel Invoice Receipt
+    - Cancel Goods Receipt
+    - Cancel Subsequent Invoice
+    - Delete Purchase Order Item
+    - Reactivate Purchase Order Item
+    - Block Purchase Order Item
+    - Set Payment Block
+
+kpis:
+  - id: K01
+    name: Ítems pagados dentro del ciclo objetivo
+    dimension: oportunidad
+    level: ítem
+    definition: >-
+      Porcentaje de ítems de la cohorte madura cuyo primer pago ocurre dentro del plazo de ciclo
+      objetivo de su flujo, contado desde la creación del ítem de la orden.
+    formula: >-
+      ciclo = MIN(ts | Clear Invoice) − MIN(ts | Create Purchase Order Item), en días.
+      K01 = #{ítems de la cohorte con ciclo ≤ plazo(flujo)} / #{ítems de la cohorte}.
+      Cohorte: flujos con factura (excluye consignación), creación ≤ fin del log − plazo(flujo).
+    unit: "%"
+    direction: higher_better
+    target_ref: sla.cycle_share_target
+    parameters: [sla.cycle_days_by_flow]
+    also_report: mediana y percentil 90 del ciclo de los ítems pagados, por flujo
+    frequency: mensual
+    owner: Gerente del CSC (end-to-end, con Compras)
+
+  - id: K02
+    name: Facturas pagadas dentro del ADS
+    dimension: oportunidad
+    level: factura
+    definition: >-
+      Porcentaje de facturas registradas que se liquidan dentro del plazo de pago del ADS, contado
+      desde su registro en el sistema.
+    formula: >-
+      Para cada evento Record Invoice Receipt de un ítem, pago = primer Clear Invoice posterior del
+      mismo ítem. días = pago − registro. K02 = #{facturas de la cohorte con días ≤ 60} /
+      #{facturas de la cohorte}. Cohorte: registro ≤ fin del log − 60 días.
+    unit: "%"
+    direction: higher_better
+    target_ref: sla.invoice_payment_share_target
+    parameters: [sla.invoice_payment_days]
+    also_report: porcentaje dentro de 30 días (plazo supletorio de la Directiva 2011/7/UE)
+    frequency: semanal (operación) y mensual (comité)
+    owner: Líder de Cuentas por Pagar
+
+  - id: K03
+    name: Días de registro a pago (mediana)
+    dimension: oportunidad
+    level: factura
+    definition: Mediana de días entre el registro de la factura y su liquidación, facturas pagadas.
+    formula: MEDIAN(pago − registro) sobre las facturas con pago (misma asociación que K02).
+    unit: días
+    direction: lower_better
+    target_ref: null
+    informative: true
+    frequency: mensual
+    owner: Líder de Cuentas por Pagar
+
+  - id: K04
+    name: Procesamiento sin intervención manual (touchless)
+    dimension: eficiencia
+    level: ítem
+    definition: >-
+      Porcentaje de ítems con al menos una factura registrada en los que ninguna actividad de cuentas
+      por pagar la ejecutó un usuario humano.
+    formula: >-
+      K04 = #{ítems con Record Invoice Receipt y sin eventos de accounts_payable con user humano} /
+      #{ítems con Record Invoice Receipt}.
+    unit: "%"
+    direction: higher_better
+    target_ref: sla.touchless_target
+    frequency: mensual
+    owner: Analista de Transformación
+
+  - id: K05
+    name: Touchless después del registro de la factura
+    dimension: eficiencia
+    level: ítem
+    definition: >-
+      Como K04, pero sin contar el registro de la factura: mide si, una vez registrada, la factura
+      fluye a pago sin que nadie la toque (desbloqueo, cambios, liquidación).
+    formula: >-
+      K05 = #{ítems facturados sin eventos humanos de accounts_payable distintos de Record Invoice
+      Receipt} / #{ítems con Record Invoice Receipt}.
+    unit: "%"
+    direction: higher_better
+    target_ref: sla.touchless_post_registration_target
+    frequency: mensual
+    owner: Analista de Transformación
+
+  - id: K06
+    name: Retrabajo por cambios de precio o cantidad
+    dimension: calidad
+    level: ítem
+    definition: Porcentaje de ítems con al menos un Change Price o Change Quantity.
+    formula: K06 = #{ítems con price_quantity_change} / #{ítems}.
+    unit: "%"
+    direction: lower_better
+    target_ref: sla.price_quantity_change_max
+    frequency: mensual
+    owner: Líder de Compras
+
+  - id: K07
+    name: Desbloqueos de pago manuales
+    dimension: calidad
+    level: ítem
+    definition: >-
+      Porcentaje de ítems en los que una persona tuvo que levantar un bloqueo de pago. Los
+      desbloqueos del proceso batch no cuentan: son el diseño del flujo de factura antes de recepción.
+    formula: K07 = #{ítems con Remove Payment Block hecho por un usuario humano} / #{ítems}.
+    unit: "%"
+    direction: lower_better
+    target_ref: sla.manual_unblock_max
+    frequency: mensual
+    owner: Líder de Cuentas por Pagar
+
+  - id: K08
+    name: Cancelaciones
+    dimension: calidad
+    level: ítem
+    definition: >-
+      Porcentaje de ítems con una factura o recepción cancelada, o con el ítem de la orden borrado.
+    formula: K08 = #{ítems con algún evento de cancellation} / #{ítems}.
+    unit: "%"
+    direction: lower_better
+    target_ref: sla.cancellation_max
+    frequency: mensual
+    owner: Líder de Cuentas por Pagar
+
+  - id: K09
+    name: Primera vez correcta
+    dimension: calidad
+    level: ítem
+    definition: Porcentaje de ítems sin ningún evento de retrabajo (cambios, cancelaciones, bloqueos).
+    formula: K09 = #{ítems sin eventos de rework} / #{ítems}.
+    unit: "%"
+    direction: higher_better
+    target_ref: sla.first_time_right_target
+    frequency: mensual
+    owner: Gerente del CSC
+
+  - id: K10
+    name: Casos fuera de política
+    dimension: cumplimiento
+    level: ítem
+    definition: Porcentaje de ítems que incumplen al menos una regla de política de compras y pagos.
+    formula: >-
+      Reglas: (R1) factura del proveedor fechada antes de la creación del ítem de la orden ("orden a
+      posteriori"): MIN(ts | Vendor creates invoice) < MIN(ts | Create Purchase Order Item), sin
+      contar fechas anómalas; (R2) factura registrada antes de la orden: MIN(ts | Record Invoice
+      Receipt) < MIN(ts | Create Purchase Order Item); (R3) pago sin recepción en flujos 3-way: hay
+      Clear Invoice y no hay Record Goods Receipt; (R4) factura registrada antes de la recepción en
+      el flujo 3-way con factura después de la recepción. K10 = #{ítems con alguna regla} / #{ítems}.
+    unit: "%"
+    direction: lower_better
+    target_ref: sla.out_of_policy_max
+    also_report: porcentaje por regla
+    frequency: mensual
+    owner: Control Interno / Cumplimiento
+
+  - id: K11
+    name: Concentración de la carga de trabajo
+    dimension: eficiencia
+    level: usuario
+    definition: >-
+      Participación del 10 % de usuarios humanos con más eventos en el total de eventos hechos por
+      personas en el periodo.
+    formula: >-
+      Ordenar usuarios humanos por número de eventos en el periodo; K11 = SUM(eventos del decil
+      superior) / SUM(eventos humanos).
+    unit: "%"
+    direction: lower_better
+    target_ref: sla.workload_top10_share_max
+    frequency: mensual
+    owner: Gerente del CSC
+
+  - id: K12
+    name: Productividad por usuario
+    dimension: eficiencia
+    level: usuario
+    definition: >-
+      Eventos e ítems atendidos por usuario humano y mes (mediana y percentil 90), y participación
+      de las actividades batch en el total.
+    formula: >-
+      eventos_usuario_mes = COUNT(eventos humanos) por (usuario, mes); ítems_usuario_mes =
+      COUNT(DISTINCT case_id) por (usuario, mes).
+    unit: eventos por usuario-mes
+    direction: higher_better
+    target_ref: null
+    informative: true
+    frequency: mensual
+    owner: Gerente del CSC

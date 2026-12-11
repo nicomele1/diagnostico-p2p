@@ -1,1 +1,80 @@
-# Supuestos (metas de ADS, costos, automatización). Cada uno: value, unit, source.
+# Supuestos del diagnóstico. Cada uno: value, unit, source.
+# "propuesto" = meta de ADS propuesta en este trabajo (a validar con el dueño del proceso).
+# "ilustrativo" = supuesto sin fuente propia, solo para dimensionar órdenes de magnitud.
+
+log:
+  min_plausible_timestamp:
+    value: "2017-01-01"
+    unit: fecha
+    source: >-
+      decisión propia; los eventos anteriores son fechas de documento mal digitadas por el proveedor
+      (1948, 1993, 2001...). Ver docs/decisions.md
+  end_of_log:
+    value: "2019-01-18"
+    unit: fecha
+    source: último timestamp registrado por el sistema (excluye fechas de documento del proveedor)
+
+# --- Metas de ADS (acuerdos de nivel de servicio) --------------------------------------------
+sla:
+  cycle_days_by_flow:
+    value:
+      "3-way match, invoice before GR": 100
+      "3-way match, invoice after GR": 100
+      "2-way match": 30
+    unit: días desde la creación del ítem de la orden hasta el primer pago (Clear Invoice)
+    source: >-
+      propuesto: percentil 75 observado en 2018 redondeado (≈105, ≈98 y ≈20 días). El ADS pide que el
+      80 % de los ítems lo cumpla, es decir, convertir la cola actual en un compromiso
+  cycle_share_target:
+    value: 0.80
+    unit: fracción de ítems pagados dentro del plazo de ciclo
+    source: propuesto
+  invoice_payment_days:
+    value: 60
+    unit: días desde el registro de la factura hasta su liquidación
+    source: >-
+      Directiva 2011/7/UE sobre morosidad en operaciones comerciales: 60 días es el plazo máximo usual
+      pactado entre empresas (la empresa opera desde los Países Bajos). El plazo supletorio de 30 días
+      se reporta como referencia
+  invoice_payment_share_target:
+    value: 0.90
+    unit: fracción de facturas liquidadas dentro de invoice_payment_days
+    source: propuesto
+  touchless_target:
+    value: 0.20
+    unit: fracción de ítems facturados sin ninguna acción humana en cuentas por pagar
+    source: propuesto como meta de transformación a 12 meses (línea base < 1 %); a validar con el piloto
+  touchless_post_registration_target:
+    value: 0.50
+    unit: fracción de ítems facturados sin acción humana después de registrar la factura
+    source: propuesto (línea base ≈ 13 %)
+  price_quantity_change_max:
+    value: 0.05
+    unit: fracción de ítems con al menos un cambio de precio o cantidad
+    source: propuesto, la mitad de la línea base (≈ 10,6 %)
+  manual_unblock_max:
+    value: 0.05
+    unit: fracción de ítems con un desbloqueo de pago hecho por una persona
+    source: propuesto (línea base ≈ 17 % en 3-way con factura antes de la recepción)
+  cancellation_max:
+    value: 0.04
+    unit: fracción de ítems con cancelación de factura o recepción, o ítem borrado
+    source: propuesto (línea base ≈ 7 %)
+  first_time_right_target:
+    value: 0.90
+    unit: fracción de ítems sin ningún evento de retrabajo
+    source: propuesto (línea base ≈ 83 %)
+  out_of_policy_max:
+    value: 0.02
+    unit: fracción de ítems con al menos una regla de política incumplida
+    source: propuesto; en cumplimiento la tolerancia debe ser baja
+  workload_top10_share_max:
+    value: 0.50
+    unit: participación del 10 % de usuarios humanos con más eventos en el total de eventos humanos
+    source: propuesto como umbral de alerta de concentración (línea base ≈ 80 %)
+  yellow_band:
+    value: 0.10
+    unit: margen relativo del semáforo amarillo alrededor de la meta
+    source: >-
+      propuesto: verde si cumple la meta; amarillo si está a menos del 10 % relativo de la meta;
+      rojo en otro caso

@@ -34,3 +34,17 @@ conserva la posición original (`event_index`) para desempatar eventos con el mi
 `data/sample` tiene hasta 400 casos por flujo de conciliación (2-way, consignación, 3-way con factura
 antes y después de la recepción), elegidos con un hash fijo del id, más 5 casos con fechas anómalas.
 Son casos completos. Sirve para pruebas y CI, no para conclusiones.
+
+## 2026-12-11 — Metas de ADS propuestas, ancladas en la línea base o en una norma
+El log no trae contratos ni plazos de pago. Las metas son propuestas y cada una dice en qué se apoya:
+la Directiva 2011/7/UE (60 días) para el plazo de pago de facturas, el percentil 75 observado para el
+ciclo por flujo y una mejora explícita sobre la línea base para calidad y eficiencia. La línea base se
+midió antes de fijar las metas, para que no fueran ni triviales ni imposibles.
+
+## 2026-12-11 — Definiciones que afectan a varios KPIs
+- Humano / batch / NONE por el prefijo del usuario (`user_`, `batch_`, `NONE`), como indica la
+  descripción oficial del conjunto de datos.
+- Cohorte madura en los KPIs de plazo, para evitar el sesgo por censura a la derecha.
+- Factura ↔ pago: primer `Clear Invoice` posterior del mismo ítem (el log no los enlaza).
+- Los desbloqueos de pago hechos por el proceso batch no son retrabajo: son parte del diseño del flujo
+  de factura antes de la recepción.
