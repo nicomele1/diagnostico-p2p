@@ -13,7 +13,7 @@ import duckdb
 import pandas as pd
 
 from p2p import config
-from p2p.config import ROOT
+from p2p.config import ROOT, write_csv
 from p2p.sqlrender import Renderer, kpi_sql_files
 from p2p.validate import connect
 
@@ -83,7 +83,7 @@ def export(
         con.execute(f"COPY {table} TO '{kpi_dir / f'{table}.parquet'}' (FORMAT parquet)")
     small = {
         "kpi_resumen": "SELECT * FROM kpi_status WHERE cut IN ('total', 'flow') "
-        "ORDER BY kpi_id, cut",
+        "ORDER BY kpi_id, cut, cut_value",
         "kpi_mensual": "SELECT * FROM kpi_status WHERE cut IN ('month', 'month_flow') "
         "ORDER BY kpi_id, month, flow",
         "pareto_incumplimiento": "SELECT * FROM late_invoice_pareto "
@@ -92,7 +92,7 @@ def export(
         "carga_concentracion": "SELECT * FROM workload_concentration ORDER BY period",
     }
     for name, sql in small.items():
-        con.execute(sql).df().to_csv(tables_dir / f"{name}.csv", index=False)
+        write_csv(con.execute(sql).df(), tables_dir / f"{name}.csv")
 
 
 def main() -> None:

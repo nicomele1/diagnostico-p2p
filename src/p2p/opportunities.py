@@ -21,7 +21,7 @@ import pandas as pd
 
 from p2p import config, kpis
 from p2p.charts import BLUE, GRID, INK, MUTED, num, save, setup, titles
-from p2p.config import ROOT
+from p2p.config import ROOT, write_csv
 from p2p.validate import connect
 
 BASE_YEAR = 2018
@@ -392,10 +392,9 @@ def main() -> None:
     ev = evidence(con)
     opps = estimate(ev)
     TABLES_DIR.mkdir(parents=True, exist_ok=True)
-    opps.to_csv(TABLES_DIR / "oportunidades.csv", index=False)
-    pd.Series(ev, name="value").rename_axis("metric").to_csv(
-        TABLES_DIR / "oportunidades_evidencia.csv"
-    )
+    write_csv(opps, TABLES_DIR / "oportunidades.csv")
+    evidence_table = pd.Series(ev, name="value").rename_axis("metric").reset_index()
+    write_csv(evidence_table, TABLES_DIR / "oportunidades_evidencia.csv")
     print("figure:", matrix_figure(opps).relative_to(ROOT))
     pd.set_option("display.width", 220)
     cols = [

@@ -1,312 +1,312 @@
 src,dst,transitions,cases,median_days,p90_days,total_days
-Record Goods Receipt,Record Invoice Receipt,181551,180781,10.238194444444444,44.6125,3494830.1520833448
+Record Goods Receipt,Record Invoice Receipt,181551,180781,10.238194,44.612500,3494830.152083
 ▶,Create Purchase Order Item,178349,178349,,,
 Clear Invoice,■,171907,171907,,,
-Create Purchase Order Item,Record Goods Receipt,143997,143997,9.108333333333333,29.663888888888888,2046325.9784722258
-Record Invoice Receipt,Clear Invoice,125925,125264,37.22430555555555,92.06736111111111,5686157.690972216
-Remove Payment Block,Clear Invoice,47551,47270,27.477777777777778,93.03194444444445,1758037.1812500097
+Create Purchase Order Item,Record Goods Receipt,143997,143997,9.108333,29.663889,2046325.978472
+Record Invoice Receipt,Clear Invoice,125925,125264,37.224306,92.067361,5686157.690972
+Remove Payment Block,Clear Invoice,47551,47270,27.477778,93.031944,1758037.181250
 ▶,Create Purchase Requisition Item,42572,42572,,,
-Create Purchase Requisition Item,Create Purchase Order Item,42115,42115,0.4423611111111111,1.4361111111111111,39140.52013888895
-Record Invoice Receipt,Remove Payment Block,35623,35265,8.502083333333333,61.98374999999999,782851.2868055594
-Create Purchase Order Item,Receive Order Confirmation,30122,30122,0.06180555555555556,0.9554861111111121,15928.205555555538
-Receive Order Confirmation,Record Goods Receipt,28103,28103,5.8180555555555555,19.072222222222223,236868.560416667
+Create Purchase Requisition Item,Create Purchase Order Item,42115,42115,0.442361,1.436111,39140.520139
+Record Invoice Receipt,Remove Payment Block,35623,35265,8.502083,61.983750,782851.286806
+Create Purchase Order Item,Receive Order Confirmation,30122,30122,0.061806,0.955486,15928.205556
+Receive Order Confirmation,Record Goods Receipt,28103,28103,5.818056,19.072222,236868.560417
 Record Invoice Receipt,■,21505,21505,,,
-Record Invoice Receipt,Record Goods Receipt,16644,16578,1.2166666666666666,6.070694444444447,49563.437499999956
-Record Goods Receipt,Remove Payment Block,15447,15422,0.3875,4.133611111111112,48592.28541666663
-Create Purchase Order Item,Record Invoice Receipt,14474,14474,10.10763888888889,28.15625,198718.06249999997
-Record Goods Receipt,Record Goods Receipt,13386,4927,0.001388888888888889,3.110763888888889,16590.04791666657
-Change Quantity,Record Goods Receipt,12594,12268,3.1031250000000004,25.757986111111112,111120.64375000015
-Create Purchase Order Item,Change Quantity,11767,11767,8.197916666666666,51.94027777777778,216698.33055555582
+Record Invoice Receipt,Record Goods Receipt,16644,16578,1.216667,6.070694,49563.437500
+Record Goods Receipt,Remove Payment Block,15447,15422,0.387500,4.133611,48592.285417
+Create Purchase Order Item,Record Invoice Receipt,14474,14474,10.107639,28.156250,198718.062500
+Record Goods Receipt,Record Goods Receipt,13386,4927,0.001389,3.110764,16590.047917
+Change Quantity,Record Goods Receipt,12594,12268,3.103125,25.757986,111120.643750
+Create Purchase Order Item,Change Quantity,11767,11767,8.197917,51.940278,216698.330556
 Delete Purchase Order Item,■,7416,7416,,,
 Record Goods Receipt,■,7330,7330,,,
-Create Purchase Order Item,Delete Purchase Order Item,6264,6264,0.89375,22.16875,56642.315972222255
-Create Purchase Order Item,Change Price,6001,6001,2.0166666666666666,23.806944444444444,49144.28402777785
+Create Purchase Order Item,Delete Purchase Order Item,6264,6264,0.893750,22.168750,56642.315972
+Create Purchase Order Item,Change Price,6001,6001,2.016667,23.806944,49144.284028
 Remove Payment Block,■,5141,5141,,,
-Change Price,Record Goods Receipt,4988,4985,7.805555555555555,32.269444444444446,68961.33333333326
+Change Price,Record Goods Receipt,4988,4985,7.805556,32.269444,68961.333333
 Create Purchase Order Item,■,3727,3727,,,
-Record Invoice Receipt,Record Invoice Receipt,3521,3118,0.24027777777777778,21.028472222222224,26025.111805555567
-Clear Invoice,Record Invoice Receipt,2884,2733,1.9944444444444445,146.87826388888888,107274.39375000008
-Cancel Invoice Receipt,Clear Invoice,2717,2593,0.0006944444444444445,30.021527777777777,20115.186111111216
-Record Invoice Receipt,Cancel Invoice Receipt,2606,2487,13.740972222222222,91.5736111111111,80148.29652777781
-Clear Invoice,Clear Invoice,2527,2419,8.260416666666666,42.06430555555556,49570.777777777796
-Change Quantity,Change Quantity,2292,1597,0.41180555555555554,22.099166666666676,15252.327777777764
-Create Purchase Order Item,Change Approval for Purchase Order,2062,2062,0.31666666666666665,4.907638888888889,4086.133333333333
-Clear Invoice,Cancel Invoice Receipt,1872,1797,90.96597222222222,170.50736111111115,166772.09027777778
-Record Invoice Receipt,Change Price,1795,1794,6.709722222222222,53.70569444444453,32899.73541666666
-Change Price,Remove Payment Block,1687,1683,0.0006944444444444445,0.6440277777777782,2334.6083333333313
-Cancel Invoice Receipt,Record Invoice Receipt,1601,1533,0.004166666666666667,1.8604166666666666,3229.6305555555537
-Release Purchase Order,Change Approval for Purchase Order,1497,948,0.006944444444444444,16.149305555555557,4345.494444444448
-Record Goods Receipt,Change Quantity,1494,1383,1.945138888888889,13.90402777777778,7966.413194444443
-Change Quantity,Record Invoice Receipt,1363,1360,10.223611111111111,48.928888888888885,25543.81597222223
+Record Invoice Receipt,Record Invoice Receipt,3521,3118,0.240278,21.028472,26025.111806
+Clear Invoice,Record Invoice Receipt,2884,2733,1.994444,146.878264,107274.393750
+Cancel Invoice Receipt,Clear Invoice,2717,2593,0.000694,30.021528,20115.186111
+Record Invoice Receipt,Cancel Invoice Receipt,2606,2487,13.740972,91.573611,80148.296528
+Clear Invoice,Clear Invoice,2527,2419,8.260417,42.064306,49570.777778
+Change Quantity,Change Quantity,2292,1597,0.411806,22.099167,15252.327778
+Create Purchase Order Item,Change Approval for Purchase Order,2062,2062,0.316667,4.907639,4086.133333
+Clear Invoice,Cancel Invoice Receipt,1872,1797,90.965972,170.507361,166772.090278
+Record Invoice Receipt,Change Price,1795,1794,6.709722,53.705694,32899.735417
+Change Price,Remove Payment Block,1687,1683,0.000694,0.644028,2334.608333
+Cancel Invoice Receipt,Record Invoice Receipt,1601,1533,0.004167,1.860417,3229.630556
+Release Purchase Order,Change Approval for Purchase Order,1497,948,0.006944,16.149306,4345.494444
+Record Goods Receipt,Change Quantity,1494,1383,1.945139,13.904028,7966.413194
+Change Quantity,Record Invoice Receipt,1363,1360,10.223611,48.928889,25543.815972
 Cancel Invoice Receipt,■,1265,1265,,,
-Change Price,Record Invoice Receipt,1256,1255,15.827083333333333,56.365972222222226,32808.1951388889
-Change Price,Change Quantity,1236,1167,1.0743055555555556,47.87708333333333,17724.488194444435
-Receive Order Confirmation,Delete Purchase Order Item,1190,1190,6.447916666666667,20.06756944444445,10907.452777777778
-Record Goods Receipt,Change Price,1076,1075,11.186111111111112,39.547222222222224,17220.28125000001
-Create Purchase Order Item,Cancel Goods Receipt,940,940,2.4430555555555555,14.284027777777776,5955.861805555558
-Change Quantity,Change Delivery Indicator,883,841,0.0,0.0,1458.7375
-Change Delivery Indicator,Record Invoice Receipt,841,837,13.845138888888888,44.27569444444445,17138.178472222215
-Receive Order Confirmation,Record Invoice Receipt,818,818,8.74861111111111,22.963194444444447,9615.640972222225
+Change Price,Record Invoice Receipt,1256,1255,15.827083,56.365972,32808.195139
+Change Price,Change Quantity,1236,1167,1.074306,47.877083,17724.488194
+Receive Order Confirmation,Delete Purchase Order Item,1190,1190,6.447917,20.067569,10907.452778
+Record Goods Receipt,Change Price,1076,1075,11.186111,39.547222,17220.281250
+Create Purchase Order Item,Cancel Goods Receipt,940,940,2.443056,14.284028,5955.861806
+Change Quantity,Change Delivery Indicator,883,841,0.000000,0.000000,1458.737500
+Change Delivery Indicator,Record Invoice Receipt,841,837,13.845139,44.275694,17138.178472
+Receive Order Confirmation,Record Invoice Receipt,818,818,8.748611,22.963194,9615.640972
 Change Approval for Purchase Order,■,797,797,,,
-Cancel Goods Receipt,Cancel Invoice Receipt,780,780,76.01666666666667,182.59375,78627.06041666665
-Create Purchase Order Item,Release Purchase Order,746,746,4.7243055555555555,4.7243055555555555,2051.969444444445
-Change Approval for Purchase Order,Receive Order Confirmation,715,715,0.034722222222222224,0.09277777777777779,150.54236111111112
-Record Goods Receipt,Cancel Goods Receipt,682,632,0.018055555555555554,6.80125,1845.7840277777773
-Record Invoice Receipt,Change Quantity,680,659,4.137847222222222,27.058541666666667,7669.756944444444
-Change Price,Change Price,679,535,0.9743055555555555,21.802083333333332,6890.991666666663
-Record Goods Receipt,Change Delivery Indicator,670,665,1.2996527777777778,8.137986111111111,2470.654166666667
-Change Approval for Purchase Order,Record Goods Receipt,666,662,30.209722222222222,136.7472222222222,26153.74444444444
-Change Approval for Purchase Order,Release Purchase Order,641,225,4.131944444444445,119.7625,14810.874305555553
-Clear Invoice,Remove Payment Block,634,625,11.98125,48.04430555555556,14665.808333333325
-Cancel Invoice Receipt,Remove Payment Block,595,593,0.43194444444444446,5.138472222222229,2824.334722222221
-Change Delivery Indicator,Record Goods Receipt,550,541,0.1423611111111111,6.027361111111112,1173.865972222222
-Change Quantity,Change Price,546,525,2.100347222222222,13.059722222222224,2946.940277777777
-Record Goods Receipt,Clear Invoice,528,523,34.984722222222224,105.97708333333334,25260.279166666674
-Cancel Goods Receipt,Record Goods Receipt,509,461,0.0020833333333333333,11.848333333333333,1839.3701388888876
-Receive Order Confirmation,Change Quantity,506,506,3.173263888888889,17.430902777777778,3299.041666666666
-Remove Payment Block,Record Goods Receipt,473,471,2.2319444444444443,14.01638888888889,2463.761805555556
-Create Purchase Requisition Item,Release Purchase Requisition,457,457,0.5104166666666666,3.3499999999999996,553.6944444444445
-Release Purchase Requisition,Create Purchase Order Item,457,457,0.0020833333333333333,0.015277777777777776,30.39166666666672
+Cancel Goods Receipt,Cancel Invoice Receipt,780,780,76.016667,182.593750,78627.060417
+Create Purchase Order Item,Release Purchase Order,746,746,4.724306,4.724306,2051.969444
+Change Approval for Purchase Order,Receive Order Confirmation,715,715,0.034722,0.092778,150.542361
+Record Goods Receipt,Cancel Goods Receipt,682,632,0.018056,6.801250,1845.784028
+Record Invoice Receipt,Change Quantity,680,659,4.137847,27.058542,7669.756944
+Change Price,Change Price,679,535,0.974306,21.802083,6890.991667
+Record Goods Receipt,Change Delivery Indicator,670,665,1.299653,8.137986,2470.654167
+Change Approval for Purchase Order,Record Goods Receipt,666,662,30.209722,136.747222,26153.744444
+Change Approval for Purchase Order,Release Purchase Order,641,225,4.131944,119.762500,14810.874306
+Clear Invoice,Remove Payment Block,634,625,11.981250,48.044306,14665.808333
+Cancel Invoice Receipt,Remove Payment Block,595,593,0.431944,5.138472,2824.334722
+Change Delivery Indicator,Record Goods Receipt,550,541,0.142361,6.027361,1173.865972
+Change Quantity,Change Price,546,525,2.100347,13.059722,2946.940278
+Record Goods Receipt,Clear Invoice,528,523,34.984722,105.977083,25260.279167
+Cancel Goods Receipt,Record Goods Receipt,509,461,0.002083,11.848333,1839.370139
+Receive Order Confirmation,Change Quantity,506,506,3.173264,17.430903,3299.041667
+Remove Payment Block,Record Goods Receipt,473,471,2.231944,14.016389,2463.761806
+Create Purchase Requisition Item,Release Purchase Requisition,457,457,0.510417,3.350000,553.694444
+Release Purchase Requisition,Create Purchase Order Item,457,457,0.002083,0.015278,30.391667
 Change Price,■,443,443,,,
-Change Approval for Purchase Order,Change Price,429,422,10.755555555555556,64.13055555555556,11246.788888888874
-Remove Payment Block,Record Invoice Receipt,426,417,6.064583333333333,32.642361111111114,5374.9111111111115
+Change Approval for Purchase Order,Change Price,429,422,10.755556,64.130556,11246.788889
+Remove Payment Block,Record Invoice Receipt,426,417,6.064583,32.642361,5374.911111
 Change Delivery Indicator,■,415,415,,,
 Change Quantity,■,406,406,,,
-Create Purchase Order Item,Change Delivery Indicator,382,382,7.610763888888888,38.04423611111111,5982.761805555554
-Record Goods Receipt,Cancel Invoice Receipt,380,380,40.25555555555556,99.96631944444445,17290.731944444444
-Change Approval for Purchase Order,Change Quantity,377,360,52.84791666666667,91.94152777777778,19443.52361111111
-Remove Payment Block,Cancel Invoice Receipt,376,374,9.23263888888889,63.435069444444444,8346.014583333332
-Reactivate Purchase Order Item,Record Goods Receipt,304,304,0.07569444444444444,19.02576388888889,1926.9597222222224
-Delete Purchase Order Item,Reactivate Purchase Order Item,300,298,0.35208333333333336,14.301041666666682,1581.5888888888887
-Delete Purchase Order Item,Change Approval for Purchase Order,291,291,0.0,0.0,64.17916666666666
-Record Invoice Receipt,Change Delivery Indicator,272,272,5.945833333333333,37.61166666666668,3611.9298611111108
-Create Purchase Order Item,Block Purchase Order Item,264,264,23.089583333333334,77.04791666666667,8305.813194444443
-Record Invoice Receipt,Cancel Subsequent Invoice,253,253,20.955555555555556,64.5375,7271.886111111113
-Change Delivery Indicator,Clear Invoice,245,245,43.85486111111111,77.46972222222222,10863.50347222222
-Create Purchase Order Item,Change Storage Location,245,245,3.9034722222222222,16.483749999999993,1805.8874999999998
-Change Price,Clear Invoice,236,236,37.371180555555554,84.934375,9515.359027777777
-Receive Order Confirmation,Change Price,235,235,4.936111111111111,15.040972222222223,1686.9631944444445
-Change Quantity,Receive Order Confirmation,229,229,0.0625,3.9927777777777793,324.34375
-Change Storage Location,Record Goods Receipt,223,223,2.8743055555555554,14.0475,1365.9847222222222
-Cancel Subsequent Invoice,Clear Invoice,220,216,16.821527777777778,57.178472222222226,5038.517361111111
+Create Purchase Order Item,Change Delivery Indicator,382,382,7.610764,38.044236,5982.761806
+Record Goods Receipt,Cancel Invoice Receipt,380,380,40.255556,99.966319,17290.731944
+Change Approval for Purchase Order,Change Quantity,377,360,52.847917,91.941528,19443.523611
+Remove Payment Block,Cancel Invoice Receipt,376,374,9.232639,63.435069,8346.014583
+Reactivate Purchase Order Item,Record Goods Receipt,304,304,0.075694,19.025764,1926.959722
+Delete Purchase Order Item,Reactivate Purchase Order Item,300,298,0.352083,14.301042,1581.588889
+Delete Purchase Order Item,Change Approval for Purchase Order,291,291,0.000000,0.000000,64.179167
+Record Invoice Receipt,Change Delivery Indicator,272,272,5.945833,37.611667,3611.929861
+Create Purchase Order Item,Block Purchase Order Item,264,264,23.089583,77.047917,8305.813194
+Record Invoice Receipt,Cancel Subsequent Invoice,253,253,20.955556,64.537500,7271.886111
+Change Delivery Indicator,Clear Invoice,245,245,43.854861,77.469722,10863.503472
+Create Purchase Order Item,Change Storage Location,245,245,3.903472,16.483750,1805.887500
+Change Price,Clear Invoice,236,236,37.371181,84.934375,9515.359028
+Receive Order Confirmation,Change Price,235,235,4.936111,15.040972,1686.963194
+Change Quantity,Receive Order Confirmation,229,229,0.062500,3.992778,324.343750
+Change Storage Location,Record Goods Receipt,223,223,2.874306,14.047500,1365.984722
+Cancel Subsequent Invoice,Clear Invoice,220,216,16.821528,57.178472,5038.517361
 Receive Order Confirmation,■,215,215,,,
 Cancel Goods Receipt,■,209,209,,,
-Cancel Subsequent Invoice,Remove Payment Block,203,202,0.32013888888888886,0.6618055555555555,125.5326388888889
-Change Quantity,Delete Purchase Order Item,198,198,3.1482638888888888,27.94326388888889,1948.1270833333328
-Change Approval for Purchase Order,Record Invoice Receipt,190,187,18.897569444444443,49.071527777777774,4978.092361111111
-Receive Order Confirmation,Update Order Confirmation,187,187,2.752083333333333,13.510416666666671,1145.4819444444443
-Change Approval for Purchase Order,Change Approval for Purchase Order,185,97,1.1826388888888888,21.972916666666666,1650.3562499999994
-Remove Payment Block,Remove Payment Block,183,181,4.041666666666667,36.57083333333334,2111.633333333333
+Cancel Subsequent Invoice,Remove Payment Block,203,202,0.320139,0.661806,125.532639
+Change Quantity,Delete Purchase Order Item,198,198,3.148264,27.943264,1948.127083
+Change Approval for Purchase Order,Record Invoice Receipt,190,187,18.897569,49.071528,4978.092361
+Receive Order Confirmation,Update Order Confirmation,187,187,2.752083,13.510417,1145.481944
+Change Approval for Purchase Order,Change Approval for Purchase Order,185,97,1.182639,21.972917,1650.356250
+Remove Payment Block,Remove Payment Block,183,181,4.041667,36.570833,2111.633333
 Block Purchase Order Item,■,167,167,,,
-Update Order Confirmation,Record Goods Receipt,154,154,7.854513888888889,23.736805555555556,1680.9270833333335
-Change Quantity,Clear Invoice,154,153,51.04548611111111,93.31909722222221,7963.077777777777
-Change Quantity,Change Approval for Purchase Order,140,136,0.07083333333333333,3.0819444444444444,208.26249999999993
-Block Purchase Order Item,Reactivate Purchase Order Item,139,131,1.1444444444444444,24.95277777777778,1411.3673611111108
-Change Price,Receive Order Confirmation,138,138,0.9319444444444445,1.038402777777777,126.41805555555555
-Change Approval for Purchase Order,Block Purchase Order Item,136,136,168.68680555555557,168.68819444444443,20352.239583333325
-Block Purchase Order Item,Delete Purchase Order Item,134,134,0.09409722222222222,2.1798611111111112,274.3868055555555
-Change Delivery Indicator,Change Delivery Indicator,132,120,0.10347222222222222,9.733541666666673,392.21388888888885
-Clear Invoice,Record Goods Receipt,129,129,14.113888888888889,54.85347222222222,3632.9006944444436
-Change Delivery Indicator,Change Quantity,127,123,0.059722222222222225,9.577222222222225,386.7090277777778
-Remove Payment Block,Change Quantity,126,125,3.701041666666667,19.063194444444445,884.3263888888889
-Remove Payment Block,Change Price,117,117,5.839583333333334,31.284861111111145,1205.8138888888889
-Clear Invoice,Change Quantity,111,110,14.877777777777778,91.80972222222222,3660.1784722222224
-Clear Invoice,Cancel Subsequent Invoice,107,105,20.90763888888889,73.51555555555555,3075.1736111111113
-Change Delivery Indicator,Remove Payment Block,103,103,2.8472222222222223,67.8234722222222,1941.307638888889
-Change Price,Delete Purchase Order Item,102,102,12.975,107.19652777777777,3491.1458333333335
-Reactivate Purchase Order Item,Change Quantity,100,100,0.0,43.631111111111146,1295.4666666666667
-Record Subsequent Invoice,Clear Invoice,98,96,7.047916666666667,46.27152777777776,1599.3819444444446
-Change Approval for Purchase Order,Clear Invoice,98,98,52.00347222222222,59.10972222222223,4615.352083333333
-Cancel Goods Receipt,Record Invoice Receipt,93,93,8.061111111111112,36.189027777777774,1263.4173611111112
-Change Delivery Indicator,Cancel Invoice Receipt,92,92,20.726041666666667,99.67319444444446,3543.4618055555557
-Change Quantity,Remove Payment Block,92,92,5.35625,45.05944444444446,1697.99375
-Remove Payment Block,Change Delivery Indicator,88,88,5.976388888888889,26.917638888888888,1003.9944444444445
-Cancel Goods Receipt,Change Quantity,87,86,0.90625,42.55486111111118,867.6652777777776
-Change Price,Cancel Invoice Receipt,80,80,5.85,41.87777777777778,1243.286111111111
-Change Price,Cancel Goods Receipt,79,79,0.06180555555555556,15.07847222222222,262.04999999999995
-Change Approval for Purchase Order,Create Purchase Order Item,79,79,13.133333333333333,32.123333333333335,1294.9798611111114
-Change Quantity,Reactivate Purchase Order Item,76,76,0.8520833333333333,4.944444444444445,155.1888888888889
-Block Purchase Order Item,Change Quantity,72,72,0.0,0.0,0.06874999999999999
-Cancel Goods Receipt,Change Delivery Indicator,69,69,1.9145833333333333,20.07694444444445,361.725
-Change Price,Change Approval for Purchase Order,68,58,0.9611111111111111,17.995833333333334,307.71875
+Change Quantity,Clear Invoice,154,153,51.045486,93.319097,7963.077778
+Update Order Confirmation,Record Goods Receipt,154,154,7.854514,23.736806,1680.927083
+Change Quantity,Change Approval for Purchase Order,140,136,0.070833,3.081944,208.262500
+Block Purchase Order Item,Reactivate Purchase Order Item,139,131,1.144444,24.952778,1411.367361
+Change Price,Receive Order Confirmation,138,138,0.931944,1.038403,126.418056
+Change Approval for Purchase Order,Block Purchase Order Item,136,136,168.686806,168.688194,20352.239583
+Block Purchase Order Item,Delete Purchase Order Item,134,134,0.094097,2.179861,274.386806
+Change Delivery Indicator,Change Delivery Indicator,132,120,0.103472,9.733542,392.213889
+Clear Invoice,Record Goods Receipt,129,129,14.113889,54.853472,3632.900694
+Change Delivery Indicator,Change Quantity,127,123,0.059722,9.577222,386.709028
+Remove Payment Block,Change Quantity,126,125,3.701042,19.063194,884.326389
+Remove Payment Block,Change Price,117,117,5.839583,31.284861,1205.813889
+Clear Invoice,Change Quantity,111,110,14.877778,91.809722,3660.178472
+Clear Invoice,Cancel Subsequent Invoice,107,105,20.907639,73.515556,3075.173611
+Change Delivery Indicator,Remove Payment Block,103,103,2.847222,67.823472,1941.307639
+Change Price,Delete Purchase Order Item,102,102,12.975000,107.196528,3491.145833
+Reactivate Purchase Order Item,Change Quantity,100,100,0.000000,43.631111,1295.466667
+Change Approval for Purchase Order,Clear Invoice,98,98,52.003472,59.109722,4615.352083
+Record Subsequent Invoice,Clear Invoice,98,96,7.047917,46.271528,1599.381944
+Cancel Goods Receipt,Record Invoice Receipt,93,93,8.061111,36.189028,1263.417361
+Change Delivery Indicator,Cancel Invoice Receipt,92,92,20.726042,99.673194,3543.461806
+Change Quantity,Remove Payment Block,92,92,5.356250,45.059444,1697.993750
+Remove Payment Block,Change Delivery Indicator,88,88,5.976389,26.917639,1003.994444
+Cancel Goods Receipt,Change Quantity,87,86,0.906250,42.554861,867.665278
+Change Price,Cancel Invoice Receipt,80,80,5.850000,41.877778,1243.286111
+Change Approval for Purchase Order,Create Purchase Order Item,79,79,13.133333,32.123333,1294.979861
+Change Price,Cancel Goods Receipt,79,79,0.061806,15.078472,262.050000
+Change Quantity,Reactivate Purchase Order Item,76,76,0.852083,4.944444,155.188889
+Block Purchase Order Item,Change Quantity,72,72,0.000000,0.000000,0.068750
+Cancel Goods Receipt,Change Delivery Indicator,69,69,1.914583,20.076944,361.725000
+Change Price,Change Approval for Purchase Order,68,58,0.961111,17.995833,307.718750
 ▶,Change Approval for Purchase Order,65,65,,,
-Clear Invoice,Record Subsequent Invoice,62,62,29.304166666666667,94.79645833333333,2605.792361111111
-Clear Invoice,Change Price,58,57,21.3,71.42631944444446,2026.4791666666667
-Record Invoice Receipt,Cancel Goods Receipt,57,57,6.299305555555556,30.817083333333322,746.4527777777777
-Cancel Goods Receipt,Change Price,56,56,0.05416666666666667,13.154166666666667,146.39097222222225
-Record Invoice Receipt,Record Subsequent Invoice,54,54,11.585416666666667,44.982847222222226,959.0125
-Change Approval for Purchase Order,Delete Purchase Order Item,51,51,0.0,242.14375,2463.7347222222224
-Remove Payment Block,Cancel Subsequent Invoice,50,50,0.7284722222222222,19.199375000000003,451.03958333333327
-Release Purchase Order,Change Price,48,37,0.0,1.0923611111111111,60.12916666666667
-Cancel Goods Receipt,Delete Purchase Order Item,48,48,0.003125,3.1810416666666703,64.48055555555557
-Delete Purchase Order Item,Change Quantity,45,45,0.0,0.0,0.0625
-Record Goods Receipt,Release Purchase Order,45,45,4.085416666666666,6.0775,206.38333333333333
-Record Goods Receipt,Receive Order Confirmation,44,44,2.279166666666667,11.007986111111123,166.84930555555556
-Remove Payment Block,Cancel Goods Receipt,44,44,0.9361111111111111,23.126388888888897,401.68680555555557
-Release Purchase Order,Change Quantity,42,42,0.0,0.10548611111111098,9.173611111111112
-Reactivate Purchase Order Item,Record Invoice Receipt,42,42,2.8520833333333333,19.881944444444443,418.9027777777777
-Record Subsequent Invoice,Remove Payment Block,41,40,13.246527777777779,94.9125,1157.773611111111
-Set Payment Block,Clear Invoice,40,38,7.225694444444445,13.820833333333333,353.5
-Record Invoice Receipt,Release Purchase Order,40,39,3.8368055555555554,7.477222222222229,272.37986111111115
-Change Storage Location,Change Storage Location,39,26,0.024305555555555556,4.066805555555555,52.892361111111114
-Record Goods Receipt,Change Approval for Purchase Order,38,37,4.107986111111111,6.545486111111115,144.94722222222222
-Record Invoice Receipt,Set Payment Block,37,37,58.045138888888886,89.07847222222222,1543.6263888888889
-Clear Invoice,Cancel Goods Receipt,36,36,59.337152777777774,92.15277777777777,1888.7666666666667
-Record Invoice Receipt,Change Approval for Purchase Order,36,36,13.293402777777779,20.198958333333334,434.2041666666667
-Cancel Goods Receipt,Cancel Goods Receipt,35,24,0.0006944444444444445,0.15750000000000036,3.140972222222223
-Record Invoice Receipt,Block Purchase Order Item,35,35,84.33194444444445,85.14236111111111,1994.004861111111
-Change Quantity,Release Purchase Order,33,25,0.0,1.0131944444444445,7.177777777777777
-Change Price,Change Storage Location,33,33,0.0,18.10972222222222,135.07083333333333
-Remove Payment Block,Release Purchase Order,31,31,16.293055555555554,18.419444444444444,371.72847222222214
-Clear Invoice,Change Delivery Indicator,30,30,9.129166666666666,47.928472222222226,571.4833333333333
-Change Price,Release Purchase Order,30,28,4.131944444444445,23.493055555555557,252.48125000000005
-Cancel Invoice Receipt,Cancel Invoice Receipt,29,28,0.002777777777777778,43.82111111111111,276.8236111111111
-Reactivate Purchase Order Item,Delete Purchase Order Item,29,29,1.0451388888888888,10.150138888888888,143.71875
-Change Price,Change Currency,29,29,0.0,0.0,0.0
-Change Storage Location,Change Quantity,29,29,2.73125,20.52722222222222,189.00347222222223
-Change Quantity,Cancel Invoice Receipt,28,28,46.264583333333334,168.21708333333333,1907.5111111111112
-Record Goods Receipt,Cancel Subsequent Invoice,27,27,12.76875,48.07361111111111,513.5993055555556
-Change Delivery Indicator,Change Price,27,27,4.885416666666667,26.567777777777778,306.6819444444444
-Change Quantity,Cancel Goods Receipt,26,26,0.12986111111111112,12.299305555555556,89.56319444444445
-Clear Invoice,Delete Purchase Order Item,24,24,1.9944444444444445,178.72694444444437,1060.0944444444444
-Change Quantity,Block Purchase Order Item,23,23,21.263194444444444,21.84861111111111,335.8305555555556
-Delete Purchase Order Item,Change Price,23,23,0.0,0.0,0.0
-Update Order Confirmation,Record Invoice Receipt,23,23,7.2375,20.364444444444445,232.31458333333333
-Record Goods Receipt,Block Purchase Order Item,22,22,5.9625,18.95930555555556,178.22222222222223
+Clear Invoice,Record Subsequent Invoice,62,62,29.304167,94.796458,2605.792361
+Clear Invoice,Change Price,58,57,21.300000,71.426319,2026.479167
+Record Invoice Receipt,Cancel Goods Receipt,57,57,6.299306,30.817083,746.452778
+Cancel Goods Receipt,Change Price,56,56,0.054167,13.154167,146.390972
+Record Invoice Receipt,Record Subsequent Invoice,54,54,11.585417,44.982847,959.012500
+Change Approval for Purchase Order,Delete Purchase Order Item,51,51,0.000000,242.143750,2463.734722
+Remove Payment Block,Cancel Subsequent Invoice,50,50,0.728472,19.199375,451.039583
+Cancel Goods Receipt,Delete Purchase Order Item,48,48,0.003125,3.181042,64.480556
+Release Purchase Order,Change Price,48,37,0.000000,1.092361,60.129167
+Delete Purchase Order Item,Change Quantity,45,45,0.000000,0.000000,0.062500
+Record Goods Receipt,Release Purchase Order,45,45,4.085417,6.077500,206.383333
+Record Goods Receipt,Receive Order Confirmation,44,44,2.279167,11.007986,166.849306
+Remove Payment Block,Cancel Goods Receipt,44,44,0.936111,23.126389,401.686806
+Reactivate Purchase Order Item,Record Invoice Receipt,42,42,2.852083,19.881944,418.902778
+Release Purchase Order,Change Quantity,42,42,0.000000,0.105486,9.173611
+Record Subsequent Invoice,Remove Payment Block,41,40,13.246528,94.912500,1157.773611
+Record Invoice Receipt,Release Purchase Order,40,39,3.836806,7.477222,272.379861
+Set Payment Block,Clear Invoice,40,38,7.225694,13.820833,353.500000
+Change Storage Location,Change Storage Location,39,26,0.024306,4.066806,52.892361
+Record Goods Receipt,Change Approval for Purchase Order,38,37,4.107986,6.545486,144.947222
+Record Invoice Receipt,Set Payment Block,37,37,58.045139,89.078472,1543.626389
+Clear Invoice,Cancel Goods Receipt,36,36,59.337153,92.152778,1888.766667
+Record Invoice Receipt,Change Approval for Purchase Order,36,36,13.293403,20.198958,434.204167
+Cancel Goods Receipt,Cancel Goods Receipt,35,24,0.000694,0.157500,3.140972
+Record Invoice Receipt,Block Purchase Order Item,35,35,84.331944,85.142361,1994.004861
+Change Price,Change Storage Location,33,33,0.000000,18.109722,135.070833
+Change Quantity,Release Purchase Order,33,25,0.000000,1.013194,7.177778
+Remove Payment Block,Release Purchase Order,31,31,16.293056,18.419444,371.728472
+Change Price,Release Purchase Order,30,28,4.131944,23.493056,252.481250
+Clear Invoice,Change Delivery Indicator,30,30,9.129167,47.928472,571.483333
+Cancel Invoice Receipt,Cancel Invoice Receipt,29,28,0.002778,43.821111,276.823611
+Change Price,Change Currency,29,29,0.000000,0.000000,0.000000
+Change Storage Location,Change Quantity,29,29,2.731250,20.527222,189.003472
+Reactivate Purchase Order Item,Delete Purchase Order Item,29,29,1.045139,10.150139,143.718750
+Change Quantity,Cancel Invoice Receipt,28,28,46.264583,168.217083,1907.511111
+Change Delivery Indicator,Change Price,27,27,4.885417,26.567778,306.681944
+Record Goods Receipt,Cancel Subsequent Invoice,27,27,12.768750,48.073611,513.599306
+Change Quantity,Cancel Goods Receipt,26,26,0.129861,12.299306,89.563194
+Clear Invoice,Delete Purchase Order Item,24,24,1.994444,178.726944,1060.094444
+Change Quantity,Block Purchase Order Item,23,23,21.263194,21.848611,335.830556
+Delete Purchase Order Item,Change Price,23,23,0.000000,0.000000,0.000000
+Update Order Confirmation,Record Invoice Receipt,23,23,7.237500,20.364444,232.314583
+Record Goods Receipt,Block Purchase Order Item,22,22,5.962500,18.959306,178.222222
 ▶,Release Purchase Order,22,22,,,
-Record Invoice Receipt,Change Storage Location,21,21,2.40625,6.918055555555555,61.02083333333333
 Cancel Subsequent Invoice,■,21,21,,,
-Change Currency,Record Invoice Receipt,20,20,2.9402777777777778,8.974305555555556,76.81875
+Record Invoice Receipt,Change Storage Location,21,21,2.406250,6.918056,61.020833
+Change Currency,Record Invoice Receipt,20,20,2.940278,8.974306,76.818750
+Change Storage Location,Change Price,19,19,10.942361,26.981250,266.672222
 Change Storage Location,■,19,19,,,
-Change Storage Location,Change Price,19,19,10.942361111111111,26.98125,266.6722222222222
-Cancel Goods Receipt,Clear Invoice,18,18,33.51493055555556,75.36097222222222,714.6298611111112
-Change Price,Change Delivery Indicator,18,17,0.16041666666666668,4.834930555555556,23.479861111111113
-Cancel Goods Receipt,Remove Payment Block,17,17,0.5909722222222222,19.8426388888889,103.53472222222223
-Change Storage Location,Record Invoice Receipt,17,17,14.221527777777778,29.85055555555556,531.2020833333333
-Update Order Confirmation,Change Quantity,17,17,5.104861111111111,10.586805555555555,97.58472222222223
-Delete Purchase Order Item,Release Purchase Order,16,16,1.0847222222222221,119.7625,553.6111111111111
-Change Quantity,Change Storage Location,16,16,2.6104166666666666,16.25138888888889,105.81597222222223
-Change Delivery Indicator,Delete Purchase Order Item,16,16,0.0020833333333333333,3.9854166666666666,16.99236111111111
-Update Order Confirmation,Update Order Confirmation,15,13,0.7131944444444445,6.516805555555556,36.733333333333334
-Remove Payment Block,Record Subsequent Invoice,15,15,23.834722222222222,35.72694444444444,312.69930555555555
-Reactivate Purchase Order Item,Change Price,15,15,0.0,6.3529166666666645,20.742361111111112
-Cancel Invoice Receipt,Change Delivery Indicator,13,13,8.965277777777779,35.73305555555557,193.33472222222224
-Change Storage Location,Delete Purchase Order Item,13,13,1.6520833333333333,41.23180555555557,208.8125
-Remove Payment Block,Set Payment Block,13,13,61.46875,68.46458333333334,610.0520833333334
-Change Quantity,Update Order Confirmation,13,13,0.0,1.5473611111111119,5.423611111111112
-Change Price,Block Purchase Order Item,13,13,40.05277777777778,42.601111111111116,527.0569444444445
-Update Order Confirmation,Delete Purchase Order Item,12,12,5.719444444444445,13.071111111111112,83.36666666666667
-Create Purchase Order Item,Cancel Invoice Receipt,12,12,28.86111111111111,82.12986111111111,467.6673611111112
-Change Approval for Purchase Order,Change Storage Location,11,11,15.06875,26.97013888888889,203.34861111111113
+Cancel Goods Receipt,Clear Invoice,18,18,33.514931,75.360972,714.629861
+Change Price,Change Delivery Indicator,18,17,0.160417,4.834931,23.479861
+Cancel Goods Receipt,Remove Payment Block,17,17,0.590972,19.842639,103.534722
+Change Storage Location,Record Invoice Receipt,17,17,14.221528,29.850556,531.202083
+Update Order Confirmation,Change Quantity,17,17,5.104861,10.586806,97.584722
+Change Delivery Indicator,Delete Purchase Order Item,16,16,0.002083,3.985417,16.992361
+Change Quantity,Change Storage Location,16,16,2.610417,16.251389,105.815972
+Delete Purchase Order Item,Release Purchase Order,16,16,1.084722,119.762500,553.611111
+Reactivate Purchase Order Item,Change Price,15,15,0.000000,6.352917,20.742361
+Remove Payment Block,Record Subsequent Invoice,15,15,23.834722,35.726944,312.699306
+Update Order Confirmation,Update Order Confirmation,15,13,0.713194,6.516806,36.733333
+Cancel Invoice Receipt,Change Delivery Indicator,13,13,8.965278,35.733056,193.334722
+Change Price,Block Purchase Order Item,13,13,40.052778,42.601111,527.056944
+Change Quantity,Update Order Confirmation,13,13,0.000000,1.547361,5.423611
+Change Storage Location,Delete Purchase Order Item,13,13,1.652083,41.231806,208.812500
+Remove Payment Block,Set Payment Block,13,13,61.468750,68.464583,610.052083
+Create Purchase Order Item,Cancel Invoice Receipt,12,12,28.861111,82.129861,467.667361
+Update Order Confirmation,Delete Purchase Order Item,12,12,5.719444,13.071111,83.366667
+Cancel Invoice Receipt,Record Subsequent Invoice,11,11,0.047917,5.834028,14.947917
+Change Approval for Purchase Order,Change Storage Location,11,11,15.068750,26.970139,203.348611
+Change Price,Cancel Subsequent Invoice,11,11,22.201389,27.787500,172.162500
 Reactivate Purchase Order Item,■,11,11,,,
-Change Price,Cancel Subsequent Invoice,11,11,22.20138888888889,27.7875,172.1625
-Record Invoice Receipt,Receive Order Confirmation,11,11,2.95625,12.009027777777778,50.94236111111111
-Receive Order Confirmation,Change Delivery Indicator,11,11,5.448611111111111,18.261805555555554,94.05347222222223
-Cancel Invoice Receipt,Record Subsequent Invoice,11,11,0.04791666666666667,5.834027777777778,14.947916666666666
+Receive Order Confirmation,Change Delivery Indicator,11,11,5.448611,18.261806,94.053472
+Record Invoice Receipt,Receive Order Confirmation,11,11,2.956250,12.009028,50.942361
+Delete Purchase Order Item,Clear Invoice,9,9,22.986806,47.810972,265.638194
+Reactivate Purchase Order Item,Block Purchase Order Item,9,8,7.215278,65.016250,197.059722
 Record Subsequent Invoice,■,9,9,,,
-Reactivate Purchase Order Item,Block Purchase Order Item,9,8,7.215277777777778,65.01625000000001,197.05972222222223
-Release Purchase Order,Delete Purchase Order Item,9,9,0.004861111111111111,1.832638888888889,3.684027777777778
-Set Payment Block,Remove Payment Block,9,9,15.00763888888889,51.34958333333334,216.66805555555555
-Delete Purchase Order Item,Clear Invoice,9,9,22.986805555555556,47.81097222222223,265.6381944444445
-Cancel Subsequent Invoice,Record Invoice Receipt,8,8,17.914583333333333,52.079861111111114,191.05902777777777
-Change Storage Location,Cancel Goods Receipt,8,8,0.4288194444444444,2.1578472222222222,6.607638888888888
-Release Purchase Order,Create Purchase Order Item,8,8,0.059027777777777776,1.569375,4.245833333333334
-Cancel Invoice Receipt,Cancel Goods Receipt,8,8,7.634722222222222,27.64895833333333,101.46458333333334
-Change Delivery Indicator,Cancel Goods Receipt,8,8,0.09618055555555556,19.64409722222221,64.85000000000001
-Cancel Subsequent Invoice,Record Subsequent Invoice,8,8,0.36006944444444444,25.0029861111111,75.89375
-Change Delivery Indicator,Block Purchase Order Item,7,7,2.1881944444444446,24.550694444444446,79.14583333333334
-Change Price,Record Subsequent Invoice,7,7,3.2215277777777778,22.373750000000012,64.1875
-Record Goods Receipt,Update Order Confirmation,7,7,0.24722222222222223,2.022222222222222,5.4944444444444445
-Change Storage Location,Clear Invoice,7,7,48.50694444444444,48.50694444444444,298.0625
-Change Approval for Purchase Order,Reactivate Purchase Order Item,7,7,31.148611111111112,31.14861111111111,218.0402777777778
-Record Goods Receipt,Change Storage Location,7,7,0.19791666666666666,3.351250000000002,8.570138888888888
-Record Invoice Receipt,Update Order Confirmation,6,6,4.917361111111111,37.68159722222222,94.78194444444445
-Delete Purchase Order Item,Change Delivery Indicator,6,6,0.0,0.0006944444444444445,0.001388888888888889
-Record Subsequent Invoice,Cancel Subsequent Invoice,6,6,0.0625,15.030555555555557,30.193055555555556
-Cancel Invoice Receipt,Delete Purchase Order Item,6,6,2.5284722222222222,14.300347222222221,33.68402777777778
-Change Delivery Indicator,Cancel Subsequent Invoice,6,6,15.567013888888889,58.44340277777778,154.8770833333333
-Reactivate Purchase Order Item,Receive Order Confirmation,6,6,0.035069444444444445,0.05243055555555556,0.22222222222222224
-Update Order Confirmation,Clear Invoice,5,5,51.075694444444444,62.359027777777776,274.18402777777777
-Cancel Invoice Receipt,Change Quantity,5,5,6.8875,19.01388888888889,43.81805555555555
-Cancel Invoice Receipt,Record Goods Receipt,5,5,5.94375,24.09513888888889,52.41319444444444
-Change Currency,Record Goods Receipt,5,5,10.82638888888889,21.311388888888892,63.93194444444444
-Change Storage Location,Receive Order Confirmation,5,5,1.0868055555555556,4.237638888888889,9.256944444444446
-Change Final Invoice Indicator,Clear Invoice,4,4,15.98125,15.98125,63.925
-Delete Purchase Order Item,Remove Payment Block,4,4,0.27708333333333335,0.3709027777777778,1.0208333333333333
-Record Goods Receipt,Delete Purchase Order Item,4,4,0.12083333333333333,60.44437500000002,86.5013888888889
-Change Price,Update Order Confirmation,4,4,0.0,0.0,0.0
-Record Invoice Receipt,Change Final Invoice Indicator,4,4,6.9631944444444445,6.963194444444444,27.852777777777778
-Record Subsequent Invoice,Record Subsequent Invoice,4,3,0.001736111111111111,0.6243055555555558,0.8958333333333334
-Receive Order Confirmation,Change Storage Location,4,4,4.351041666666667,11.857291666666669,26.62708333333333
-Remove Payment Block,Delete Purchase Order Item,4,4,7.835763888888889,19.367291666666667,36.668055555555554
-Update Order Confirmation,Change Price,4,4,10.963541666666666,18.94826388888889,49.90902777777778
-Clear Invoice,Change Approval for Purchase Order,3,3,11.840277777777779,11.840277777777779,35.520833333333336
-Clear Invoice,Block Purchase Order Item,3,3,5.055555555555555,6.5472222222222225,16.979861111111113
-Change Approval for Purchase Order,Remove Payment Block,3,3,1.7756944444444445,2.1456944444444446,4.139583333333333
-Receive Order Confirmation,Clear Invoice,3,3,69.05625,76.48402777777778,191.5680555555556
-Cancel Goods Receipt,Change Storage Location,3,3,0.001388888888888889,0.0025,0.004861111111111111
-Record Invoice Receipt,Delete Purchase Order Item,3,3,12.75625,48.11347222222223,74.44097222222223
-Cancel Subsequent Invoice,Record Goods Receipt,3,3,0.2972222222222222,2.176111111111111,3.147222222222222
-Remove Payment Block,Change Approval for Purchase Order,3,3,15.181944444444444,15.181944444444444,45.545833333333334
-Cancel Invoice Receipt,Change Price,3,3,6.176388888888889,6.176944444444444,13.285416666666666
-Change payment term,Record Goods Receipt,3,3,20.972916666666666,57.78569444444445,96.07777777777778
-Release Purchase Order,Clear Invoice,3,3,9.129861111111111,9.129861111111111,27.389583333333334
-Create Purchase Order Item,Change Currency,3,3,0.0,0.0011111111111111111,0.001388888888888889
-Cancel Invoice Receipt,Cancel Subsequent Invoice,3,3,0.3590277777777778,1.0329166666666667,1.5611111111111111
-Change Approval for Purchase Order,Cancel Goods Receipt,3,3,20.863194444444446,62.71375000000001,114.90277777777779
-Change Delivery Indicator,Change Final Invoice Indicator,3,3,0.0,0.0,0.0
-Change Approval for Purchase Order,Cancel Invoice Receipt,2,2,104.08333333333334,165.73166666666668,208.16666666666669
-Create Purchase Order Item,Change payment term,2,2,0.027430555555555555,0.049375,0.05486111111111111
-Change Delivery Indicator,Release Purchase Order,2,2,1.3274305555555554,2.389375,2.654861111111111
-Record Subsequent Invoice,Change Price,2,2,21.444097222222222,37.909375000000004,42.888194444444444
-Update Order Confirmation,■,2,2,,,
-Cancel Subsequent Invoice,Change Price,2,2,27.994444444444444,27.994444444444444,55.98888888888889
-Change Currency,Delete Purchase Order Item,2,2,0.38229166666666664,0.6875694444444445,0.7645833333333333
-Change Price,Change payment term,2,2,0.0,0.0,0.0
-Reactivate Purchase Order Item,Cancel Goods Receipt,2,2,0.05208333333333333,0.06652777777777778,0.10416666666666666
-Record Subsequent Invoice,Cancel Invoice Receipt,2,2,3.3687500000000004,6.061527777777778,6.737500000000001
-Clear Invoice,Change Storage Location,2,2,69.21805555555557,69.22472222222223,138.43611111111113
-Cancel Goods Receipt,Release Purchase Order,2,2,0.06076388888888889,0.09659722222222222,0.12152777777777778
-Change Currency,Create Purchase Order Item,2,2,121.56076388888889,122.67104166666667,243.12152777777777
+Release Purchase Order,Delete Purchase Order Item,9,9,0.004861,1.832639,3.684028
+Set Payment Block,Remove Payment Block,9,9,15.007639,51.349583,216.668056
+Cancel Invoice Receipt,Cancel Goods Receipt,8,8,7.634722,27.648958,101.464583
+Cancel Subsequent Invoice,Record Invoice Receipt,8,8,17.914583,52.079861,191.059028
+Cancel Subsequent Invoice,Record Subsequent Invoice,8,8,0.360069,25.002986,75.893750
+Change Delivery Indicator,Cancel Goods Receipt,8,8,0.096181,19.644097,64.850000
+Change Storage Location,Cancel Goods Receipt,8,8,0.428819,2.157847,6.607639
+Release Purchase Order,Create Purchase Order Item,8,8,0.059028,1.569375,4.245833
+Change Approval for Purchase Order,Reactivate Purchase Order Item,7,7,31.148611,31.148611,218.040278
+Change Delivery Indicator,Block Purchase Order Item,7,7,2.188194,24.550694,79.145833
+Change Price,Record Subsequent Invoice,7,7,3.221528,22.373750,64.187500
+Change Storage Location,Clear Invoice,7,7,48.506944,48.506944,298.062500
+Record Goods Receipt,Change Storage Location,7,7,0.197917,3.351250,8.570139
+Record Goods Receipt,Update Order Confirmation,7,7,0.247222,2.022222,5.494444
+Cancel Invoice Receipt,Delete Purchase Order Item,6,6,2.528472,14.300347,33.684028
+Change Delivery Indicator,Cancel Subsequent Invoice,6,6,15.567014,58.443403,154.877083
+Delete Purchase Order Item,Change Delivery Indicator,6,6,0.000000,0.000694,0.001389
+Reactivate Purchase Order Item,Receive Order Confirmation,6,6,0.035069,0.052431,0.222222
+Record Invoice Receipt,Update Order Confirmation,6,6,4.917361,37.681597,94.781944
+Record Subsequent Invoice,Cancel Subsequent Invoice,6,6,0.062500,15.030556,30.193056
+Cancel Invoice Receipt,Change Quantity,5,5,6.887500,19.013889,43.818056
+Cancel Invoice Receipt,Record Goods Receipt,5,5,5.943750,24.095139,52.413194
+Change Currency,Record Goods Receipt,5,5,10.826389,21.311389,63.931944
+Change Storage Location,Receive Order Confirmation,5,5,1.086806,4.237639,9.256944
+Update Order Confirmation,Clear Invoice,5,5,51.075694,62.359028,274.184028
+Change Final Invoice Indicator,Clear Invoice,4,4,15.981250,15.981250,63.925000
+Change Price,Update Order Confirmation,4,4,0.000000,0.000000,0.000000
+Delete Purchase Order Item,Remove Payment Block,4,4,0.277083,0.370903,1.020833
+Receive Order Confirmation,Change Storage Location,4,4,4.351042,11.857292,26.627083
+Record Goods Receipt,Delete Purchase Order Item,4,4,0.120833,60.444375,86.501389
+Record Invoice Receipt,Change Final Invoice Indicator,4,4,6.963194,6.963194,27.852778
+Record Subsequent Invoice,Record Subsequent Invoice,4,3,0.001736,0.624306,0.895833
+Remove Payment Block,Delete Purchase Order Item,4,4,7.835764,19.367292,36.668056
+Update Order Confirmation,Change Price,4,4,10.963542,18.948264,49.909028
+Cancel Goods Receipt,Change Storage Location,3,3,0.001389,0.002500,0.004861
+Cancel Invoice Receipt,Cancel Subsequent Invoice,3,3,0.359028,1.032917,1.561111
+Cancel Invoice Receipt,Change Price,3,3,6.176389,6.176944,13.285417
+Cancel Subsequent Invoice,Record Goods Receipt,3,3,0.297222,2.176111,3.147222
+Change Approval for Purchase Order,Cancel Goods Receipt,3,3,20.863194,62.713750,114.902778
+Change Approval for Purchase Order,Remove Payment Block,3,3,1.775694,2.145694,4.139583
+Change Delivery Indicator,Change Final Invoice Indicator,3,3,0.000000,0.000000,0.000000
+Change payment term,Record Goods Receipt,3,3,20.972917,57.785694,96.077778
+Clear Invoice,Block Purchase Order Item,3,3,5.055556,6.547222,16.979861
+Clear Invoice,Change Approval for Purchase Order,3,3,11.840278,11.840278,35.520833
+Create Purchase Order Item,Change Currency,3,3,0.000000,0.001111,0.001389
+Receive Order Confirmation,Clear Invoice,3,3,69.056250,76.484028,191.568056
+Record Invoice Receipt,Delete Purchase Order Item,3,3,12.756250,48.113472,74.440972
+Release Purchase Order,Clear Invoice,3,3,9.129861,9.129861,27.389583
+Remove Payment Block,Change Approval for Purchase Order,3,3,15.181944,15.181944,45.545833
+Block Purchase Order Item,Clear Invoice,2,2,51.036111,51.883889,102.072222
+Cancel Goods Receipt,Release Purchase Order,2,2,0.060764,0.096597,0.121528
+Cancel Subsequent Invoice,Cancel Subsequent Invoice,2,2,3.485764,6.272708,6.971528
+Cancel Subsequent Invoice,Change Price,2,2,27.994444,27.994444,55.988889
+Change Approval for Purchase Order,Cancel Invoice Receipt,2,2,104.083333,165.731667,208.166667
+Change Currency,Change Price,2,2,1.603125,2.885069,3.206250
+Change Currency,Create Purchase Order Item,2,2,121.560764,122.671042,243.121528
+Change Currency,Delete Purchase Order Item,2,2,0.382292,0.687569,0.764583
+Change Delivery Indicator,Record Subsequent Invoice,2,2,32.439583,57.627361,64.879167
+Change Delivery Indicator,Release Purchase Order,2,2,1.327431,2.389375,2.654861
 Change Final Invoice Indicator,■,2,2,,,
-Block Purchase Order Item,Clear Invoice,2,2,51.03611111111111,51.88388888888888,102.07222222222222
-Cancel Subsequent Invoice,Cancel Subsequent Invoice,2,2,3.4857638888888887,6.272708333333333,6.971527777777777
-Change Quantity,Cancel Subsequent Invoice,2,2,23.22361111111111,23.22361111111111,46.44722222222222
+Change Price,Change payment term,2,2,0.000000,0.000000,0.000000
+Change Quantity,Cancel Subsequent Invoice,2,2,23.223611,23.223611,46.447222
+Change Storage Location,Change Delivery Indicator,2,2,9.435764,16.956042,18.871528
+Clear Invoice,Change Storage Location,2,2,69.218056,69.224722,138.436111
+Clear Invoice,Set Payment Block,2,2,0.774306,0.774306,1.548611
+Create Purchase Order Item,Change payment term,2,2,0.027431,0.049375,0.054861
+Reactivate Purchase Order Item,Cancel Goods Receipt,2,2,0.052083,0.066528,0.104167
+Reactivate Purchase Order Item,Change Delivery Indicator,2,2,0.000000,0.000000,0.000000
+Record Subsequent Invoice,Cancel Invoice Receipt,2,2,3.368750,6.061528,6.737500
+Record Subsequent Invoice,Change Price,2,2,21.444097,37.909375,42.888194
+Update Order Confirmation,Receive Order Confirmation,2,2,0.517361,0.922361,1.034722
+Update Order Confirmation,■,2,2,,,
 ▶,Change Currency,2,2,,,
-Change Delivery Indicator,Record Subsequent Invoice,2,2,32.43958333333333,57.627361111111114,64.87916666666666
-Reactivate Purchase Order Item,Change Delivery Indicator,2,2,0.0,0.0,0.0
-Change Storage Location,Change Delivery Indicator,2,2,9.43576388888889,16.956041666666668,18.87152777777778
-Update Order Confirmation,Receive Order Confirmation,2,2,0.517361111111111,0.922361111111111,1.034722222222222
-Change Currency,Change Price,2,2,1.6031250000000001,2.8850694444444445,3.2062500000000003
-Clear Invoice,Set Payment Block,2,2,0.7743055555555556,0.7743055555555556,1.5486111111111112
-Remove Payment Block,Change Storage Location,1,1,13.19375,13.19375,13.19375
-Create Purchase Order Item,Change Final Invoice Indicator,1,1,0.0020833333333333333,0.0020833333333333333,0.0020833333333333333
+Cancel Goods Receipt,Block Purchase Order Item,1,1,0.960417,0.960417,0.960417
+Cancel Goods Receipt,Change Approval for Purchase Order,1,1,1.019444,1.019444,1.019444
+Cancel Subsequent Invoice,Cancel Invoice Receipt,1,1,16.196528,16.196528,16.196528
+Change Currency,Change Quantity,1,1,105.236111,105.236111,105.236111
+Change Currency,Change payment term,1,1,0.000000,0.000000,0.000000
 Change Currency,■,1,1,,,
-Release Purchase Order,Remove Payment Block,1,1,0.27291666666666664,0.27291666666666664,0.27291666666666664
-Cancel Goods Receipt,Change Approval for Purchase Order,1,1,1.0194444444444444,1.0194444444444444,1.0194444444444444
-Set Payment Block,Cancel Subsequent Invoice,1,1,14.24375,14.24375,14.24375
-Record Subsequent Invoice,Record Goods Receipt,1,1,9.276388888888889,9.276388888888889,9.276388888888889
-Change Delivery Indicator,Change Storage Location,1,1,0.10069444444444445,0.10069444444444445,0.10069444444444445
-Cancel Subsequent Invoice,Cancel Invoice Receipt,1,1,16.196527777777778,16.196527777777778,16.196527777777778
-Change Final Invoice Indicator,Delete Purchase Order Item,1,1,0.0006944444444444445,0.0006944444444444445,0.0006944444444444445
-Cancel Goods Receipt,Block Purchase Order Item,1,1,0.9604166666666667,0.9604166666666667,0.9604166666666667
-Create Purchase Order Item,Update Order Confirmation,1,1,4.709722222222222,4.709722222222222,4.709722222222222
-Remove Payment Block,Receive Order Confirmation,1,1,0.4326388888888889,0.4326388888888889,0.4326388888888889
-Reactivate Purchase Order Item,Clear Invoice,1,1,7.05625,7.05625,7.05625
-Change Currency,Change payment term,1,1,0.0,0.0,0.0
-Change payment term,Change Price,1,1,0.8423611111111111,0.8423611111111111,0.8423611111111111
-Reactivate Purchase Order Item,Change Storage Location,1,1,0.24930555555555556,0.24930555555555556,0.24930555555555556
-Change Storage Location,Release Purchase Order,1,1,1.2472222222222222,1.2472222222222222,1.2472222222222222
+Change Delivery Indicator,Change Storage Location,1,1,0.100694,0.100694,0.100694
+Change Delivery Indicator,Reactivate Purchase Order Item,1,1,0.000000,0.000000,0.000000
+Change Final Invoice Indicator,Delete Purchase Order Item,1,1,0.000694,0.000694,0.000694
+Change Final Invoice Indicator,Record Goods Receipt,1,1,1.299306,1.299306,1.299306
+Change Storage Location,Block Purchase Order Item,1,1,203.183333,203.183333,203.183333
+Change Storage Location,Release Purchase Order,1,1,1.247222,1.247222,1.247222
+Change Storage Location,Remove Payment Block,1,1,11.209028,11.209028,11.209028
+Change payment term,Change Price,1,1,0.842361,0.842361,0.842361
 Change payment term,■,1,1,,,
-Change Final Invoice Indicator,Record Goods Receipt,1,1,1.2993055555555555,1.2993055555555555,1.2993055555555555
-Change Storage Location,Remove Payment Block,1,1,11.209027777777777,11.209027777777777,11.209027777777777
-Reactivate Purchase Order Item,Remove Payment Block,1,1,43.12847222222222,43.12847222222222,43.12847222222222
-Set Payment Block,Change Price,1,1,0.6291666666666667,0.6291666666666667,0.6291666666666667
+Create Purchase Order Item,Change Final Invoice Indicator,1,1,0.002083,0.002083,0.002083
+Create Purchase Order Item,Update Order Confirmation,1,1,4.709722,4.709722,4.709722
+Delete Purchase Order Item,Delete Purchase Order Item,1,1,6.831944,6.831944,6.831944
+Reactivate Purchase Order Item,Change Storage Location,1,1,0.249306,0.249306,0.249306
+Reactivate Purchase Order Item,Clear Invoice,1,1,7.056250,7.056250,7.056250
+Reactivate Purchase Order Item,Remove Payment Block,1,1,43.128472,43.128472,43.128472
+Receive Order Confirmation,Change Approval for Purchase Order,1,1,5.941667,5.941667,5.941667
+Record Subsequent Invoice,Record Goods Receipt,1,1,9.276389,9.276389,9.276389
+Release Purchase Order,Remove Payment Block,1,1,0.272917,0.272917,0.272917
 Release Purchase Order,■,1,1,,,
-Remove Payment Block,Update Order Confirmation,1,1,3.823611111111111,3.823611111111111,3.823611111111111
-Change Storage Location,Block Purchase Order Item,1,1,203.18333333333334,203.18333333333334,203.18333333333334
-Change Currency,Change Quantity,1,1,105.23611111111111,105.23611111111111,105.23611111111111
-Set Payment Block,Cancel Invoice Receipt,1,1,1.1743055555555555,1.1743055555555555,1.1743055555555555
-Delete Purchase Order Item,Delete Purchase Order Item,1,1,6.831944444444445,6.831944444444445,6.831944444444445
-Receive Order Confirmation,Change Approval for Purchase Order,1,1,5.941666666666666,5.941666666666666,5.941666666666666
-Change Delivery Indicator,Reactivate Purchase Order Item,1,1,0.0,0.0,0.0
+Remove Payment Block,Change Storage Location,1,1,13.193750,13.193750,13.193750
+Remove Payment Block,Receive Order Confirmation,1,1,0.432639,0.432639,0.432639
+Remove Payment Block,Update Order Confirmation,1,1,3.823611,3.823611,3.823611
+Set Payment Block,Cancel Invoice Receipt,1,1,1.174306,1.174306,1.174306
+Set Payment Block,Cancel Subsequent Invoice,1,1,14.243750,14.243750,14.243750
+Set Payment Block,Change Price,1,1,0.629167,0.629167,0.629167

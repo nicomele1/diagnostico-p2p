@@ -1,5 +1,5 @@
 flow,cases,variants,top10_share_cases,variants_for_80pct,singleton_variants
-"3-way match, invoice before GR",221010,5495,0.718763856839057,19,3650
-"3-way match, invoice after GR",15182,3785,0.5194967724937426,749,3303
-Consignment,14498,281,0.8956407780383503,5,164
-2-way match,1044,115,0.7749042145593871,13,59
+"3-way match, invoice before GR",221010,5495,0.718764,19,3650
+"3-way match, invoice after GR",15182,3785,0.519497,749,3303
+Consignment,14498,281,0.895641,5,164
+2-way match,1044,115,0.774904,13,59

@@ -25,7 +25,7 @@ import duckdb
 import pandas as pd
 
 from p2p import config, kpis
-from p2p.config import ROOT
+from p2p.config import ROOT, write_csv
 from p2p.validate import VENDOR_ACTIVITIES, connect
 
 TABLES_DIR = ROOT / "reports" / "tables"
@@ -203,7 +203,7 @@ def dfg(con: duckdb.DuckDBPyConnection, flow: str = MAIN_FLOW) -> pd.DataFrame:
         SELECT src, dst, COUNT(*) AS transitions, COUNT(DISTINCT case_id) AS cases,
                MEDIAN(days) AS median_days, QUANTILE_CONT(days, 0.9) AS p90_days,
                SUM(days) AS total_days
-        FROM pairs GROUP BY src, dst ORDER BY transitions DESC
+        FROM pairs GROUP BY src, dst ORDER BY transitions DESC, src, dst
         """,
         [flow],
     ).df()
@@ -231,7 +231,7 @@ def rework_activities(con: duckdb.DuckDBPyConnection) -> pd.DataFrame:
         FROM events_clean AS e JOIN n ON n.flow = e.flow
         WHERE e.is_anomaly = 0 AND e.activity IN ({acts})
         GROUP BY e.flow, e.activity
-        ORDER BY e.flow, items DESC
+        ORDER BY e.flow, items DESC, e.activity
         """
     ).df()
 
@@ -369,7 +369,8 @@ def conformance(events: pd.DataFrame, flow: str) -> ConformanceResult:
         "model": EXPECTED_MODELS[flow],
     }
     return ConformanceResult(
-        summary, deviations.sort_values("items", ascending=False, ignore_index=True)
+        summary,
+        deviations.sort_values(["items", "deviation"], ascending=[False, True], ignore_index=True),
     )
 
 
@@ -428,16 +429,16 @@ def run(
 def export(res: MiningResults, tables_dir: Path = TABLES_DIR) -> None:
     tables_dir.mkdir(parents=True, exist_ok=True)
     top = res.variants[res.variants["rank"] <= 20]
-    top.to_csv(tables_dir / "variantes_top20.csv", index=False)
-    res.variant_summary.to_csv(tables_dir / "variantes_resumen.csv", index=False)
-    res.dfg.to_csv(tables_dir / "dfg_flujo_principal.csv", index=False)
-    res.bottlenecks.to_csv(tables_dir / "cuellos_de_botella.csv", index=False)
-    res.rework_activities.to_csv(tables_dir / "retrabajo_actividades.csv", index=False)
-    res.rework_cycle.to_csv(tables_dir / "retrabajo_ciclo.csv", index=False)
-    res.conformance.to_csv(tables_dir / "conformidad_resumen.csv", index=False)
-    res.deviations.to_csv(tables_dir / "conformidad_desviaciones.csv", index=False)
+    write_csv(top, tables_dir / "variantes_top20.csv")
+    write_csv(res.variant_summary, tables_dir / "variantes_resumen.csv")
+    write_csv(res.dfg, tables_dir / "dfg_flujo_principal.csv")
+    write_csv(res.bottlenecks, tables_dir / "cuellos_de_botella.csv")
+    write_csv(res.rework_activities, tables_dir / "retrabajo_actividades.csv")
+    write_csv(res.rework_cycle, tables_dir / "retrabajo_ciclo.csv")
+    write_csv(res.conformance, tables_dir / "conformidad_resumen.csv")
+    write_csv(res.deviations, tables_dir / "conformidad_desviaciones.csv")
     if res.dfg_check is not None:
-        res.dfg_check.to_csv(tables_dir / "dfg_validacion_muestra.csv", index=False)
+        write_csv(res.dfg_check, tables_dir / "dfg_validacion_muestra.csv")
 
 
 def main() -> None:

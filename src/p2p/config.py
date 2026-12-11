@@ -9,6 +9,15 @@ from typing import Any
 import yaml
 
 ROOT = Path(__file__).resolve().parents[2]
+# CSV float format: six decimals hide the last-digit noise of parallel sums between runs.
+FLOAT_FORMAT = "%.6f"
+
+
+def write_csv(df, path: Path) -> None:
+    """Versioned CSV output: no index, stable float format."""
+    df.to_csv(path, index=False, float_format=FLOAT_FORMAT)
+
+
 CONFIG_DIR = ROOT / "config"
 KPI_FIELDS = frozenset(
     {

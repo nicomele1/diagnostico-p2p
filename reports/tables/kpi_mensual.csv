@@ -1,548 +1,548 @@
 kpi_id,cut,cut_value,month,flow,numerator,denominator,value,kpi_name,dimension,direction,target,status
-K01,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,7.0,30.0,0.23333333333333334,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",990.0,1571.0,0.6301718650541057,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",11755.0,18325.0,0.6414733969986357,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-01-01,2018-01-01,,12752.0,19926.0,0.6399678811602931,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,6.0,13.0,0.46153846153846156,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",721.0,1274.0,0.5659340659340659,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",12446.0,18358.0,0.6779605621527399,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-02-01,2018-02-01,,13173.0,19645.0,0.6705523033850853,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,12.0,68.0,0.17647058823529413,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",867.0,1370.0,0.6328467153284671,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",13339.0,21915.0,0.6086698608259183,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-03-01,2018-03-01,,14218.0,23353.0,0.6088297006808547,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,9.0,143.0,0.06293706293706294,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",745.0,1207.0,0.6172328086164043,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",12190.0,19754.0,0.617090209577807,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-04-01,2018-04-01,,12944.0,21104.0,0.6133434420015162,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,11.0,27.0,0.4074074074074074,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",882.0,1443.0,0.6112266112266113,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",13053.0,20048.0,0.6510873902633679,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-05-01,2018-05-01,,13946.0,21518.0,0.6481085602751185,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,16.0,27.0,0.5925925925925926,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",812.0,1480.0,0.5486486486486486,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",12630.0,19695.0,0.6412795125666413,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-06-01,2018-06-01,,13458.0,21202.0,0.6347514385435337,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,27.0,32.0,0.84375,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,verde
-K01,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",680.0,1204.0,0.5647840531561462,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",11667.0,18682.0,0.6245048709988223,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-07-01,2018-07-01,,12374.0,19918.0,0.6212471131639723,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,21.0,36.0,0.5833333333333334,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",554.0,1021.0,0.5426052889324192,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",11125.0,18042.0,0.6166167830617448,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-08-01,2018-08-01,,11700.0,19099.0,0.6125975181946699,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,12.0,30.0,0.4,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",452.0,1069.0,0.42282507015902715,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",8999.0,15826.0,0.5686212561607481,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-09-01,2018-09-01,,9463.0,16925.0,0.5591137370753323,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,25.0,125.0,0.2,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",169.0,392.0,0.43112244897959184,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",3576.0,5962.0,0.5997987252599799,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-10-01,2018-10-01,,3770.0,6479.0,0.5818799197407007,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,49.0,91.0,0.5384615384615384,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-11-01,2018-11-01,,49.0,91.0,0.5384615384615384,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,5.0,72.0,0.06944444444444445,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K01,month,2018-12-01,2018-12-01,,5.0,72.0,0.06944444444444445,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.8,rojo
-K02,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,9.0,10.0,0.9,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,verde
-K02,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",184.0,233.0,0.7896995708154506,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",3600.0,6128.0,0.587467362924282,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-01-01,2018-01-01,,3793.0,6371.0,0.595353947574949,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,7.0,11.0,0.6363636363636364,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",709.0,951.0,0.7455310199789695,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",6864.0,13062.0,0.5254937988056959,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-02-01,2018-02-01,,7580.0,14024.0,0.540501996577296,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,15.0,66.0,0.22727272727272727,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",1429.0,1721.0,0.8303312027890761,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",13170.0,21309.0,0.6180487118119105,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-03-01,2018-03-01,,14614.0,23096.0,0.6327502597852442,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,11.0,144.0,0.0763888888888889,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",1113.0,1302.0,0.8548387096774194,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",8642.0,15019.0,0.575404487648978,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-04-01,2018-04-01,,9766.0,16465.0,0.593136957181901,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,13.0,22.0,0.5909090909090909,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",1481.0,1662.0,0.8910950661853189,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",11559.0,18190.0,0.6354590434304563,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-05-01,2018-05-01,,13053.0,19874.0,0.6567877629063098,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,20.0,30.0,0.6666666666666666,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",1138.0,1302.0,0.8740399385560675,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",10971.0,17932.0,0.6118112870845416,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-06-01,2018-06-01,,12129.0,19264.0,0.6296200166112956,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,25.0,35.0,0.7142857142857143,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",1784.0,2008.0,0.8884462151394422,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",13597.0,18936.0,0.71805027460921,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-07-01,2018-07-01,,15406.0,20979.0,0.7343534010200677,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,26.0,38.0,0.6842105263157895,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",1623.0,1872.0,0.8669871794871795,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",12308.0,19912.0,0.6181197267979108,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-08-01,2018-08-01,,13957.0,21822.0,0.6395839061497571,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,20.0,34.0,0.5882352941176471,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",1693.0,1979.0,0.8554825669530066,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",13614.0,19597.0,0.6946981680869521,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-09-01,2018-09-01,,15327.0,21610.0,0.70925497454882,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,28.0,37.0,0.7567567567567568,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",1348.0,1618.0,0.8331273176761433,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",10282.0,16983.0,0.6054289583701349,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-10-01,2018-10-01,,11658.0,18638.0,0.6254962978860392,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,21.0,38.0,0.5526315789473685,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",661.0,773.0,0.8551099611901681,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,amarillo
-K02,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",5117.0,8752.0,0.5846663619744058,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K02,month,2018-11-01,2018-11-01,,5799.0,9563.0,0.6063996653769738,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.9,rojo
-K04,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.0,8.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",40.0,197.0,0.20304568527918782,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,verde
-K04,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",666.0,6013.0,0.11076001995676035,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-01-01,2018-01-01,,706.0,6218.0,0.11354133161788356,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.0,11.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",50.0,668.0,0.0748502994011976,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",1755.0,12846.0,0.13661840261560018,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-02-01,2018-02-01,,1805.0,13525.0,0.133456561922366,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,3.0,66.0,0.045454545454545456,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",14.0,1181.0,0.011854360711261643,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",629.0,20479.0,0.030714390351091362,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-03-01,2018-03-01,,646.0,21726.0,0.0297339593114241,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,6.0,142.0,0.04225352112676056,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",5.0,836.0,0.005980861244019139,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",67.0,14493.0,0.004622921410336024,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-04-01,2018-04-01,,78.0,15471.0,0.005041690905565251,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,0.0,21.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",13.0,1013.0,0.012833168805528134,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",119.0,17621.0,0.006753305714772147,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-05-01,2018-05-01,,132.0,18655.0,0.007075850978290003,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,6.0,30.0,0.2,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,verde
-K04,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",2.0,747.0,0.002677376171352075,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",338.0,17073.0,0.019797340830551163,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-06-01,2018-06-01,,346.0,17850.0,0.01938375350140056,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,2.0,35.0,0.05714285714285714,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",40.0,1145.0,0.034934497816593885,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",398.0,18046.0,0.02205474897484207,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-07-01,2018-07-01,,440.0,19226.0,0.022885675647560597,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,4.0,37.0,0.10810810810810811,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",93.0,1072.0,0.08675373134328358,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",229.0,18711.0,0.012238790016567795,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-08-01,2018-08-01,,326.0,19820.0,0.01644803229061554,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,0.0,32.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",73.0,1234.0,0.05915721231766612,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",241.0,18442.0,0.013067996963452988,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-09-01,2018-09-01,,314.0,19708.0,0.01593261619646844,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.0,37.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",60.0,874.0,0.06864988558352403,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",289.0,16130.0,0.01791692498450093,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-10-01,2018-10-01,,349.0,17041.0,0.020480018778240714,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,0.0,89.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",67.0,635.0,0.10551181102362205,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",453.0,15457.0,0.029307110047227792,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-11-01,2018-11-01,,520.0,16181.0,0.032136456337679996,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,0.0,80.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",43.0,947.0,0.0454065469904963,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",379.0,15395.0,0.02461838259175057,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2018-12-01,2018-12-01,,422.0,16422.0,0.025697235415905493,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,0.0,99.0,0.0,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",42.0,579.0,0.07253886010362694,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",293.0,8858.0,0.03307744411831113,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K04,month,2019-01-01,2019-01-01,,335.0,9536.0,0.03513003355704698,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.2,rojo
-K05,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,6.0,8.0,0.75,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",153.0,197.0,0.7766497461928934,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",4253.0,6013.0,0.707300848162315,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-01-01,2018-01-01,,4412.0,6218.0,0.7095529109038275,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,11.0,11.0,1.0,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",383.0,668.0,0.5733532934131736,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",9231.0,12846.0,0.7185894441849603,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-02-01,2018-02-01,,9625.0,13525.0,0.711645101663586,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,64.0,66.0,0.9696969696969697,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",759.0,1181.0,0.642675698560542,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",14556.0,20479.0,0.7107768934029982,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-03-01,2018-03-01,,15379.0,21726.0,0.7078615483752186,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,138.0,142.0,0.971830985915493,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",579.0,836.0,0.6925837320574163,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",10261.0,14493.0,0.7079969640516112,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-04-01,2018-04-01,,10978.0,15471.0,0.7095856764268632,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,19.0,21.0,0.9047619047619048,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",679.0,1013.0,0.6702862783810464,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",12347.0,17621.0,0.7006980307587538,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-05-01,2018-05-01,,13045.0,18655.0,0.6992763334226749,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,29.0,30.0,0.9666666666666667,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",467.0,747.0,0.6251673360107095,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",12955.0,17073.0,0.7588004451473086,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month,2018-06-01,2018-06-01,,13451.0,17850.0,0.7535574229691877,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,34.0,35.0,0.9714285714285714,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",767.0,1145.0,0.6698689956331878,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",12611.0,18046.0,0.6988252244264657,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-07-01,2018-07-01,,13412.0,19226.0,0.6975970040570061,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,36.0,37.0,0.972972972972973,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",801.0,1072.0,0.7472014925373134,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",12409.0,18711.0,0.6631927743038855,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-08-01,2018-08-01,,13246.0,19820.0,0.6683148335015137,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,26.0,32.0,0.8125,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",832.0,1234.0,0.6742301458670988,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",12571.0,18442.0,0.6816505801973756,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-09-01,2018-09-01,,13429.0,19708.0,0.6813984168865436,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,33.0,37.0,0.8918918918918919,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",604.0,874.0,0.6910755148741419,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",11986.0,16130.0,0.7430874147551146,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month,2018-10-01,2018-10-01,,12623.0,17041.0,0.7407429141482308,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,85.0,89.0,0.9550561797752809,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",421.0,635.0,0.662992125984252,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",10535.0,15457.0,0.681568221517759,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month,2018-11-01,2018-11-01,,11041.0,16181.0,0.6823434892775477,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,79.0,80.0,0.9875,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",678.0,947.0,0.7159450897571278,Touchless después del registro de la factura,eficiencia,higher_better,0.8,rojo
-K05,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",11441.0,15395.0,0.7431633647288081,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month,2018-12-01,2018-12-01,,12198.0,16422.0,0.7427840701497991,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,97.0,99.0,0.9797979797979798,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",443.0,579.0,0.7651122625215889,Touchless después del registro de la factura,eficiencia,higher_better,0.8,amarillo
-K05,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",7495.0,8858.0,0.8461277940844435,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K05,month,2019-01-01,2019-01-01,,8035.0,9536.0,0.8425964765100671,Touchless después del registro de la factura,eficiencia,higher_better,0.8,verde
-K06,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.0,30.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",400.0,1571.0,0.2546148949713558,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",2012.0,18325.0,0.10979536152796726,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,111.0,1325.0,0.08377358490566038,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-01-01,2018-01-01,,2523.0,21251.0,0.11872382476118772,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.0,13.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",158.0,1274.0,0.12401883830455258,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",2326.0,18358.0,0.12670225514761957,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,103.0,1170.0,0.08803418803418804,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-02-01,2018-02-01,,2587.0,20815.0,0.1242853711265914,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,0.0,68.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",214.0,1370.0,0.1562043795620438,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",2597.0,21915.0,0.11850330823636779,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,127.0,1354.0,0.09379615952732644,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-03-01,2018-03-01,,2938.0,24707.0,0.11891366819120087,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,2.0,143.0,0.013986013986013986,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",146.0,1207.0,0.12096106048053024,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",1954.0,19754.0,0.09891667510377646,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,96.0,1285.0,0.07470817120622568,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-04-01,2018-04-01,,2198.0,22389.0,0.09817321005851087,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,2.0,27.0,0.07407407407407407,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",135.0,1443.0,0.09355509355509356,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",2028.0,20048.0,0.10115722266560255,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,101.0,1505.0,0.06710963455149502,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-05-01,2018-05-01,,2266.0,23023.0,0.09842331581462016,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,0.0,27.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",172.0,1480.0,0.11621621621621622,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",1951.0,19695.0,0.09906067529829907,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,92.0,1246.0,0.0738362760834671,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-06-01,2018-06-01,,2215.0,22448.0,0.09867248752672844,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,1.0,32.0,0.03125,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",112.0,1204.0,0.09302325581395349,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",1911.0,18682.0,0.10229097527031367,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,90.0,1210.0,0.0743801652892562,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-07-01,2018-07-01,,2114.0,21128.0,0.10005679666792881,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,1.0,36.0,0.027777777777777776,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",118.0,1021.0,0.11557296767874632,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",2404.0,18042.0,0.13324465136902783,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,110.0,1128.0,0.0975177304964539,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-08-01,2018-08-01,,2633.0,20227.0,0.130172541652247,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,2.0,30.0,0.06666666666666667,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",95.0,1069.0,0.08886810102899906,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",1546.0,15826.0,0.09768734993049412,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,61.0,992.0,0.06149193548387097,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-09-01,2018-09-01,,1704.0,17917.0,0.09510520734497963,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.0,125.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",125.0,1341.0,0.09321401938851603,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",2003.0,19473.0,0.1028603707697838,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,91.0,1110.0,0.08198198198198198,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-10-01,2018-10-01,,2219.0,22049.0,0.10063948478389043,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,0.0,91.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",129.0,1326.0,0.09728506787330317,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",1754.0,18595.0,0.09432643183651519,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,112.0,1207.0,0.0927920463960232,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-11-01,2018-11-01,,1995.0,21219.0,0.0940195108157783,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,2.0,107.0,0.018691588785046728,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",79.0,874.0,0.09038901601830664,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",936.0,12235.0,0.0765018389865141,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,72.0,963.0,0.07476635514018691,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2018-12-01,2018-12-01,,1089.0,14179.0,0.07680372381691233,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,0.0,315.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",0.0,2.0,0.0,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K06,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",7.0,62.0,0.11290322580645161,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,1.0,3.0,0.3333333333333333,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,rojo
-K06,month,2019-01-01,2019-01-01,,8.0,382.0,0.020942408376963352,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.05,verde
-K07,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.0,30.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",238.0,1571.0,0.1514958625079567,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",4102.0,18325.0,0.22384720327421556,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,0.0,1325.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-01-01,2018-01-01,,4340.0,21251.0,0.20422568349724718,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.0,13.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",233.0,1274.0,0.18288854003139718,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",3451.0,18358.0,0.18798344046192395,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,0.0,1170.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-02-01,2018-02-01,,3684.0,20815.0,0.17698774921931298,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,0.0,68.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",180.0,1370.0,0.13138686131386862,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",4774.0,21915.0,0.21784166096281085,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,0.0,1354.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-03-01,2018-03-01,,4954.0,24707.0,0.20050997692961509,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,0.0,143.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",199.0,1207.0,0.16487158243579123,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",3742.0,19754.0,0.1894299888630151,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,0.0,1285.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-04-01,2018-04-01,,3941.0,22389.0,0.17602394032783955,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,0.0,27.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",171.0,1443.0,0.11850311850311851,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",3065.0,20048.0,0.1528830806065443,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,0.0,1505.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-05-01,2018-05-01,,3236.0,23023.0,0.1405550970768362,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,0.0,27.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",235.0,1480.0,0.15878378378378377,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",3254.0,19695.0,0.16521959888296522,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,0.0,1246.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-06-01,2018-06-01,,3489.0,22448.0,0.15542587312900927,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,0.0,32.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",176.0,1204.0,0.1461794019933555,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",3801.0,18682.0,0.20345787388930522,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,0.0,1210.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-07-01,2018-07-01,,3977.0,21128.0,0.18823362362741386,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,0.0,36.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",139.0,1021.0,0.13614103819784526,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",3639.0,18042.0,0.20169604256734286,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,0.0,1128.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-08-01,2018-08-01,,3778.0,20227.0,0.1867800464725367,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,1.0,30.0,0.03333333333333333,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",144.0,1069.0,0.13470533208606175,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",2895.0,15826.0,0.18292682926829268,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,0.0,992.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-09-01,2018-09-01,,3040.0,17917.0,0.16967126193001061,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.0,125.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",174.0,1341.0,0.1297539149888143,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",3118.0,19473.0,0.16011913932111127,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,0.0,1110.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-10-01,2018-10-01,,3292.0,22049.0,0.1493038233026441,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,0.0,91.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",131.0,1326.0,0.09879336349924585,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",2517.0,18595.0,0.13535896746437215,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,0.0,1207.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-11-01,2018-11-01,,2648.0,21219.0,0.1247938168622461,Desbloqueos de pago manuales,calidad,lower_better,0.05,rojo
-K07,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,0.0,107.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",5.0,874.0,0.005720823798627002,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",231.0,12235.0,0.018880261544748672,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,0.0,963.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2018-12-01,2018-12-01,,236.0,14179.0,0.016644333168770717,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,0.0,315.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",0.0,2.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",0.0,62.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,0.0,3.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K07,month,2019-01-01,2019-01-01,,0.0,382.0,0.0,Desbloqueos de pago manuales,calidad,lower_better,0.05,verde
-K08,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,2.0,30.0,0.06666666666666667,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",195.0,1571.0,0.12412476129853596,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",1554.0,18325.0,0.08480218281036835,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,50.0,1325.0,0.03773584905660377,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month,2018-01-01,2018-01-01,,1801.0,21251.0,0.0847489529904475,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.0,13.0,0.0,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",114.0,1274.0,0.08948194662480377,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",1417.0,18358.0,0.07718705741366162,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,68.0,1170.0,0.05811965811965812,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month,2018-02-01,2018-02-01,,1599.0,20815.0,0.0768196012490992,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,2.0,68.0,0.029411764705882353,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",92.0,1370.0,0.06715328467153285,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",1930.0,21915.0,0.08806753365274926,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,71.0,1354.0,0.05243722304283604,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month,2018-03-01,2018-03-01,,2095.0,24707.0,0.08479378313838183,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,2.0,143.0,0.013986013986013986,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",103.0,1207.0,0.08533554266777134,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",1849.0,19754.0,0.09360129594006278,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,56.0,1285.0,0.04357976653696498,Cancelaciones,calidad,lower_better,0.04,amarillo
-K08,month,2018-04-01,2018-04-01,,2010.0,22389.0,0.08977622939836527,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,2.0,27.0,0.07407407407407407,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",98.0,1443.0,0.06791406791406791,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",1481.0,20048.0,0.07387270550678372,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,52.0,1505.0,0.0345514950166113,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month,2018-05-01,2018-05-01,,1633.0,23023.0,0.07092907092907093,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,0.0,27.0,0.0,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",125.0,1480.0,0.08445945945945946,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",1287.0,19695.0,0.06534653465346535,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,42.0,1246.0,0.033707865168539325,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month,2018-06-01,2018-06-01,,1454.0,22448.0,0.06477191732002852,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,0.0,32.0,0.0,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",118.0,1204.0,0.09800664451827243,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",1168.0,18682.0,0.06252007279734503,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,43.0,1210.0,0.03553719008264463,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month,2018-07-01,2018-07-01,,1329.0,21128.0,0.06290230973116244,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,1.0,36.0,0.027777777777777776,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",44.0,1021.0,0.043095004897159644,Cancelaciones,calidad,lower_better,0.04,amarillo
-K08,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",903.0,18042.0,0.05004988360492185,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,53.0,1128.0,0.04698581560283688,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month,2018-08-01,2018-08-01,,1001.0,20227.0,0.04948830770751965,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,2.0,30.0,0.06666666666666667,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",92.0,1069.0,0.08606173994387278,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",1036.0,15826.0,0.06546189814229748,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,48.0,992.0,0.04838709677419355,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month,2018-09-01,2018-09-01,,1178.0,17917.0,0.06574761399787911,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.0,125.0,0.0,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",99.0,1341.0,0.0738255033557047,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",1135.0,19473.0,0.058285831664355775,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,41.0,1110.0,0.036936936936936934,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month,2018-10-01,2018-10-01,,1275.0,22049.0,0.05782575173477255,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,2.0,91.0,0.02197802197802198,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",113.0,1326.0,0.08521870286576169,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",933.0,18595.0,0.0501747781661737,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,86.0,1207.0,0.07125103562551781,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month,2018-11-01,2018-11-01,,1134.0,21219.0,0.05344266930581083,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,2.0,107.0,0.018691588785046728,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",80.0,874.0,0.09153318077803203,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",474.0,12235.0,0.03874131589701676,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,11.0,963.0,0.01142263759086189,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month,2018-12-01,2018-12-01,,567.0,14179.0,0.039988715706326255,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,2.0,315.0,0.006349206349206349,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",0.0,2.0,0.0,Cancelaciones,calidad,lower_better,0.04,verde
-K08,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",5.0,62.0,0.08064516129032258,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,1.0,3.0,0.3333333333333333,Cancelaciones,calidad,lower_better,0.04,rojo
-K08,month,2019-01-01,2019-01-01,,8.0,382.0,0.020942408376963352,Cancelaciones,calidad,lower_better,0.04,verde
-K09,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,28.0,30.0,0.9333333333333333,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",1014.0,1571.0,0.645448758752387,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",14905.0,18325.0,0.8133697135061392,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,1158.0,1325.0,0.8739622641509434,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-01-01,2018-01-01,,17105.0,21251.0,0.804903298668298,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,13.0,13.0,1.0,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",999.0,1274.0,0.7841444270015698,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",14760.0,18358.0,0.8040091513236736,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,988.0,1170.0,0.8444444444444444,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-02-01,2018-02-01,,16760.0,20815.0,0.8051885659380255,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,66.0,68.0,0.9705882352941176,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",1084.0,1370.0,0.7912408759124088,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",17423.0,21915.0,0.79502623773671,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,1145.0,1354.0,0.845642540620384,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-03-01,2018-03-01,,19718.0,24707.0,0.7980734204881208,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,139.0,143.0,0.972027972027972,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",972.0,1207.0,0.8053024026512013,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",16075.0,19754.0,0.8137592386352132,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,1129.0,1285.0,0.8785992217898833,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-04-01,2018-04-01,,18315.0,22389.0,0.8180356425030149,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,23.0,27.0,0.8518518518518519,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",1206.0,1443.0,0.8357588357588358,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",16621.0,20048.0,0.8290602553870711,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,1337.0,1505.0,0.8883720930232558,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-05-01,2018-05-01,,19187.0,23023.0,0.8333840072970508,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,27.0,27.0,1.0,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",1184.0,1480.0,0.8,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",16499.0,19695.0,0.8377253109926377,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,1103.0,1246.0,0.8852327447833066,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-06-01,2018-06-01,,18813.0,22448.0,0.8380702066999287,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,31.0,32.0,0.96875,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",986.0,1204.0,0.8189368770764119,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",15611.0,18682.0,0.8356171716090355,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,1068.0,1210.0,0.8826446280991735,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-07-01,2018-07-01,,17696.0,21128.0,0.8375615297235895,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,35.0,36.0,0.9722222222222222,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",862.0,1021.0,0.8442703232125367,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",14763.0,18042.0,0.8182573994013967,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,958.0,1128.0,0.849290780141844,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-08-01,2018-08-01,,16618.0,20227.0,0.8215751223612003,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,22.0,30.0,0.7333333333333333,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",898.0,1069.0,0.8400374181478016,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",13297.0,15826.0,0.8401996714267661,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,873.0,992.0,0.8800403225806451,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-09-01,2018-09-01,,15090.0,17917.0,0.8422168889881119,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,124.0,125.0,0.992,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",1118.0,1341.0,0.8337061894108874,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",16380.0,19473.0,0.8411646895701741,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,962.0,1110.0,0.8666666666666667,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-10-01,2018-10-01,,18584.0,22049.0,0.8428500158737358,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,84.0,91.0,0.9230769230769231,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",1083.0,1326.0,0.8167420814479638,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",15945.0,18595.0,0.8574885721968271,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,997.0,1207.0,0.8260149130074566,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-11-01,2018-11-01,,18109.0,21219.0,0.8534332437909421,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,104.0,107.0,0.9719626168224299,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",716.0,874.0,0.8192219679633868,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",10848.0,12235.0,0.8866366979975481,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,848.0,963.0,0.8805815160955348,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month,2018-12-01,2018-12-01,,12516.0,14179.0,0.8827138726285352,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,312.0,315.0,0.9904761904761905,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",2.0,2.0,1.0,Primera vez correcta,calidad,higher_better,0.9,verde
-K09,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",51.0,62.0,0.8225806451612904,Primera vez correcta,calidad,higher_better,0.9,amarillo
-K09,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,1.0,3.0,0.3333333333333333,Primera vez correcta,calidad,higher_better,0.9,rojo
-K09,month,2019-01-01,2019-01-01,,366.0,382.0,0.9581151832460733,Primera vez correcta,calidad,higher_better,0.9,verde
-K10,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,7.0,30.0,0.23333333333333334,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",40.0,1571.0,0.025461489497135583,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",267.0,18325.0,0.014570259208731241,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,0.0,1325.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-01-01,2018-01-01,,314.0,21251.0,0.014775775257634936,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,8.0,13.0,0.6153846153846154,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",32.0,1274.0,0.02511773940345369,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",332.0,18358.0,0.018084758688310273,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,0.0,1170.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-02-01,2018-02-01,,372.0,20815.0,0.017871727119865483,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,62.0,68.0,0.9117647058823529,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",31.0,1370.0,0.022627737226277374,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",331.0,21915.0,0.015103810175678758,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,0.0,1354.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-03-01,2018-03-01,,424.0,24707.0,0.017161128425142672,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,141.0,143.0,0.986013986013986,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",32.0,1207.0,0.026512013256006627,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",308.0,19754.0,0.01559177888022679,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,0.0,1285.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-04-01,2018-04-01,,481.0,22389.0,0.021483764348564027,Casos fuera de política,cumplimiento,lower_better,0.02,amarillo
-K10,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,21.0,27.0,0.7777777777777778,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",39.0,1443.0,0.02702702702702703,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",325.0,20048.0,0.016211093375897843,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,0.0,1505.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-05-01,2018-05-01,,385.0,23023.0,0.016722408026755852,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,25.0,27.0,0.9259259259259259,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",32.0,1480.0,0.021621621621621623,Casos fuera de política,cumplimiento,lower_better,0.02,amarillo
-K10,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",342.0,19695.0,0.017364813404417364,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,0.0,1246.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-06-01,2018-06-01,,399.0,22448.0,0.0177744119743407,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,31.0,32.0,0.96875,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",33.0,1204.0,0.027408637873754152,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",243.0,18682.0,0.013007172679584627,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,0.0,1210.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-07-01,2018-07-01,,307.0,21128.0,0.01453048087845513,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,27.0,36.0,0.75,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",20.0,1021.0,0.019588638589618023,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",267.0,18042.0,0.014798802793481875,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,0.0,1128.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-08-01,2018-08-01,,314.0,20227.0,0.015523804815345824,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,22.0,30.0,0.7333333333333333,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",17.0,1069.0,0.015902712815715623,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",240.0,15826.0,0.015164918488563123,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,0.0,992.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-09-01,2018-09-01,,279.0,17917.0,0.015571803315287158,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,32.0,125.0,0.256,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",31.0,1341.0,0.023117076808351976,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",253.0,19473.0,0.01299234837980794,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,0.0,1110.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-10-01,2018-10-01,,316.0,22049.0,0.014331715724069119,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,74.0,91.0,0.8131868131868132,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",29.0,1326.0,0.021870286576168928,Casos fuera de política,cumplimiento,lower_better,0.02,amarillo
-K10,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",235.0,18595.0,0.012637805861790804,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,0.0,1207.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-11-01,2018-11-01,,338.0,21219.0,0.015929120128187,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,64.0,107.0,0.5981308411214953,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",12.0,874.0,0.013729977116704805,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",53.0,12235.0,0.004331834899877401,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,0.0,963.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2018-12-01,2018-12-01,,129.0,14179.0,0.00909796177445518,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,91.0,315.0,0.28888888888888886,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K10,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",0.0,2.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",1.0,62.0,0.016129032258064516,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,0.0,3.0,0.0,Casos fuera de política,cumplimiento,lower_better,0.02,verde
-K10,month,2019-01-01,2019-01-01,,92.0,382.0,0.24083769633507854,Casos fuera de política,cumplimiento,lower_better,0.02,rojo
-K11,month,2017-02-01,2017-02-01,,2.0,2.0,1.0,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2017-12-01,2017-12-01,,4.0,5.0,0.8,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-01-01,2018-01-01,,23565.0,41370.0,0.5696156635242929,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-02-01,2018-02-01,,34680.0,58264.0,0.5952217492791432,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-03-01,2018-03-01,,50061.0,79695.0,0.6281573498964803,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-04-01,2018-04-01,,43654.0,68444.0,0.6378060896499328,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-05-01,2018-05-01,,49560.0,73841.0,0.671171842201487,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-06-01,2018-06-01,,44698.0,70521.0,0.6338253853462089,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-07-01,2018-07-01,,46456.0,72036.0,0.6448997723360542,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-08-01,2018-08-01,,47330.0,70532.0,0.6710429308682584,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-09-01,2018-09-01,,55497.0,76205.0,0.7282593005708287,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-10-01,2018-10-01,,55952.0,81121.0,0.6897350870921216,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-11-01,2018-11-01,,54623.0,78562.0,0.6952852524121076,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2018-12-01,2018-12-01,,45668.0,61178.0,0.7464774919088562,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K11,month,2019-01-01,2019-01-01,,16904.0,22418.0,0.7540369346061201,Concentración de la carga de trabajo,eficiencia,lower_better,0.5,rojo
-K12,month,2017-02-01,2017-02-01,,,1.0,2.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2017-12-01,2017-12-01,,,2.0,2.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-01-01,2018-01-01,,,243.0,37.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-02-01,2018-02-01,,,255.0,57.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-03-01,2018-03-01,,,265.0,58.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-04-01,2018-04-01,,,266.0,57.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-05-01,2018-05-01,,,282.0,49.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-06-01,2018-06-01,,,260.0,55.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-07-01,2018-07-01,,,285.0,47.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-08-01,2018-08-01,,,264.0,44.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-09-01,2018-09-01,,,395.0,22.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-10-01,2018-10-01,,,390.0,31.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-11-01,2018-11-01,,,364.0,25.0,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2018-12-01,2018-12-01,,,352.0,18.5,Productividad por usuario,eficiencia,higher_better,,
-K12,month,2019-01-01,2019-01-01,,,174.0,14.0,Productividad por usuario,eficiencia,higher_better,,
+K01,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,7.000000,30.000000,0.233333,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",990.000000,1571.000000,0.630172,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",11755.000000,18325.000000,0.641473,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-01-01,2018-01-01,,12752.000000,19926.000000,0.639968,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,6.000000,13.000000,0.461538,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",721.000000,1274.000000,0.565934,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",12446.000000,18358.000000,0.677961,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-02-01,2018-02-01,,13173.000000,19645.000000,0.670552,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,12.000000,68.000000,0.176471,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",867.000000,1370.000000,0.632847,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",13339.000000,21915.000000,0.608670,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-03-01,2018-03-01,,14218.000000,23353.000000,0.608830,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,9.000000,143.000000,0.062937,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",745.000000,1207.000000,0.617233,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",12190.000000,19754.000000,0.617090,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-04-01,2018-04-01,,12944.000000,21104.000000,0.613343,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,11.000000,27.000000,0.407407,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",882.000000,1443.000000,0.611227,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",13053.000000,20048.000000,0.651087,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-05-01,2018-05-01,,13946.000000,21518.000000,0.648109,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,16.000000,27.000000,0.592593,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",812.000000,1480.000000,0.548649,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",12630.000000,19695.000000,0.641280,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-06-01,2018-06-01,,13458.000000,21202.000000,0.634751,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,27.000000,32.000000,0.843750,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,verde
+K01,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",680.000000,1204.000000,0.564784,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",11667.000000,18682.000000,0.624505,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-07-01,2018-07-01,,12374.000000,19918.000000,0.621247,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,21.000000,36.000000,0.583333,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",554.000000,1021.000000,0.542605,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",11125.000000,18042.000000,0.616617,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-08-01,2018-08-01,,11700.000000,19099.000000,0.612598,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,12.000000,30.000000,0.400000,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",452.000000,1069.000000,0.422825,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",8999.000000,15826.000000,0.568621,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-09-01,2018-09-01,,9463.000000,16925.000000,0.559114,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,25.000000,125.000000,0.200000,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",169.000000,392.000000,0.431122,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",3576.000000,5962.000000,0.599799,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-10-01,2018-10-01,,3770.000000,6479.000000,0.581880,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,49.000000,91.000000,0.538462,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-11-01,2018-11-01,,49.000000,91.000000,0.538462,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,5.000000,72.000000,0.069444,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K01,month,2018-12-01,2018-12-01,,5.000000,72.000000,0.069444,Ítems pagados dentro del ciclo objetivo,oportunidad,higher_better,0.800000,rojo
+K02,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,9.000000,10.000000,0.900000,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,verde
+K02,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",184.000000,233.000000,0.789700,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",3600.000000,6128.000000,0.587467,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-01-01,2018-01-01,,3793.000000,6371.000000,0.595354,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,7.000000,11.000000,0.636364,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",709.000000,951.000000,0.745531,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",6864.000000,13062.000000,0.525494,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-02-01,2018-02-01,,7580.000000,14024.000000,0.540502,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,15.000000,66.000000,0.227273,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",1429.000000,1721.000000,0.830331,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",13170.000000,21309.000000,0.618049,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-03-01,2018-03-01,,14614.000000,23096.000000,0.632750,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,11.000000,144.000000,0.076389,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",1113.000000,1302.000000,0.854839,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",8642.000000,15019.000000,0.575404,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-04-01,2018-04-01,,9766.000000,16465.000000,0.593137,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,13.000000,22.000000,0.590909,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",1481.000000,1662.000000,0.891095,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",11559.000000,18190.000000,0.635459,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-05-01,2018-05-01,,13053.000000,19874.000000,0.656788,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,20.000000,30.000000,0.666667,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",1138.000000,1302.000000,0.874040,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",10971.000000,17932.000000,0.611811,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-06-01,2018-06-01,,12129.000000,19264.000000,0.629620,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,25.000000,35.000000,0.714286,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",1784.000000,2008.000000,0.888446,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",13597.000000,18936.000000,0.718050,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-07-01,2018-07-01,,15406.000000,20979.000000,0.734353,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,26.000000,38.000000,0.684211,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",1623.000000,1872.000000,0.866987,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",12308.000000,19912.000000,0.618120,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-08-01,2018-08-01,,13957.000000,21822.000000,0.639584,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,20.000000,34.000000,0.588235,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",1693.000000,1979.000000,0.855483,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",13614.000000,19597.000000,0.694698,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-09-01,2018-09-01,,15327.000000,21610.000000,0.709255,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,28.000000,37.000000,0.756757,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",1348.000000,1618.000000,0.833127,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",10282.000000,16983.000000,0.605429,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-10-01,2018-10-01,,11658.000000,18638.000000,0.625496,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,21.000000,38.000000,0.552632,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",661.000000,773.000000,0.855110,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,amarillo
+K02,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",5117.000000,8752.000000,0.584666,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K02,month,2018-11-01,2018-11-01,,5799.000000,9563.000000,0.606400,Facturas pagadas dentro del ADS,oportunidad,higher_better,0.900000,rojo
+K04,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.000000,8.000000,0.000000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",40.000000,197.000000,0.203046,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,verde
+K04,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",666.000000,6013.000000,0.110760,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-01-01,2018-01-01,,706.000000,6218.000000,0.113541,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.000000,11.000000,0.000000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",50.000000,668.000000,0.074850,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",1755.000000,12846.000000,0.136618,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-02-01,2018-02-01,,1805.000000,13525.000000,0.133457,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,3.000000,66.000000,0.045455,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",14.000000,1181.000000,0.011854,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",629.000000,20479.000000,0.030714,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-03-01,2018-03-01,,646.000000,21726.000000,0.029734,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,6.000000,142.000000,0.042254,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",5.000000,836.000000,0.005981,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",67.000000,14493.000000,0.004623,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-04-01,2018-04-01,,78.000000,15471.000000,0.005042,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,0.000000,21.000000,0.000000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",13.000000,1013.000000,0.012833,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",119.000000,17621.000000,0.006753,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-05-01,2018-05-01,,132.000000,18655.000000,0.007076,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,6.000000,30.000000,0.200000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,verde
+K04,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",2.000000,747.000000,0.002677,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",338.000000,17073.000000,0.019797,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-06-01,2018-06-01,,346.000000,17850.000000,0.019384,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,2.000000,35.000000,0.057143,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",40.000000,1145.000000,0.034934,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",398.000000,18046.000000,0.022055,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-07-01,2018-07-01,,440.000000,19226.000000,0.022886,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,4.000000,37.000000,0.108108,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",93.000000,1072.000000,0.086754,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",229.000000,18711.000000,0.012239,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-08-01,2018-08-01,,326.000000,19820.000000,0.016448,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,0.000000,32.000000,0.000000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",73.000000,1234.000000,0.059157,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",241.000000,18442.000000,0.013068,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-09-01,2018-09-01,,314.000000,19708.000000,0.015933,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.000000,37.000000,0.000000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",60.000000,874.000000,0.068650,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",289.000000,16130.000000,0.017917,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-10-01,2018-10-01,,349.000000,17041.000000,0.020480,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,0.000000,89.000000,0.000000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",67.000000,635.000000,0.105512,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",453.000000,15457.000000,0.029307,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-11-01,2018-11-01,,520.000000,16181.000000,0.032136,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,0.000000,80.000000,0.000000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",43.000000,947.000000,0.045407,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",379.000000,15395.000000,0.024618,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2018-12-01,2018-12-01,,422.000000,16422.000000,0.025697,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,0.000000,99.000000,0.000000,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",42.000000,579.000000,0.072539,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",293.000000,8858.000000,0.033077,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K04,month,2019-01-01,2019-01-01,,335.000000,9536.000000,0.035130,Procesamiento sin intervención manual (touchless),eficiencia,higher_better,0.200000,rojo
+K05,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,6.000000,8.000000,0.750000,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",153.000000,197.000000,0.776650,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",4253.000000,6013.000000,0.707301,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-01-01,2018-01-01,,4412.000000,6218.000000,0.709553,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,11.000000,11.000000,1.000000,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",383.000000,668.000000,0.573353,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",9231.000000,12846.000000,0.718589,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-02-01,2018-02-01,,9625.000000,13525.000000,0.711645,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,64.000000,66.000000,0.969697,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",759.000000,1181.000000,0.642676,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",14556.000000,20479.000000,0.710777,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-03-01,2018-03-01,,15379.000000,21726.000000,0.707862,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,138.000000,142.000000,0.971831,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",579.000000,836.000000,0.692584,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",10261.000000,14493.000000,0.707997,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-04-01,2018-04-01,,10978.000000,15471.000000,0.709586,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,19.000000,21.000000,0.904762,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",679.000000,1013.000000,0.670286,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",12347.000000,17621.000000,0.700698,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-05-01,2018-05-01,,13045.000000,18655.000000,0.699276,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,29.000000,30.000000,0.966667,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",467.000000,747.000000,0.625167,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",12955.000000,17073.000000,0.758800,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month,2018-06-01,2018-06-01,,13451.000000,17850.000000,0.753557,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,34.000000,35.000000,0.971429,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",767.000000,1145.000000,0.669869,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",12611.000000,18046.000000,0.698825,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-07-01,2018-07-01,,13412.000000,19226.000000,0.697597,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,36.000000,37.000000,0.972973,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",801.000000,1072.000000,0.747201,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",12409.000000,18711.000000,0.663193,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-08-01,2018-08-01,,13246.000000,19820.000000,0.668315,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,26.000000,32.000000,0.812500,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",832.000000,1234.000000,0.674230,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",12571.000000,18442.000000,0.681651,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-09-01,2018-09-01,,13429.000000,19708.000000,0.681398,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,33.000000,37.000000,0.891892,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",604.000000,874.000000,0.691076,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",11986.000000,16130.000000,0.743087,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month,2018-10-01,2018-10-01,,12623.000000,17041.000000,0.740743,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,85.000000,89.000000,0.955056,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",421.000000,635.000000,0.662992,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",10535.000000,15457.000000,0.681568,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month,2018-11-01,2018-11-01,,11041.000000,16181.000000,0.682343,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,79.000000,80.000000,0.987500,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",678.000000,947.000000,0.715945,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,rojo
+K05,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",11441.000000,15395.000000,0.743163,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month,2018-12-01,2018-12-01,,12198.000000,16422.000000,0.742784,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,97.000000,99.000000,0.979798,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",443.000000,579.000000,0.765112,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,amarillo
+K05,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",7495.000000,8858.000000,0.846128,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K05,month,2019-01-01,2019-01-01,,8035.000000,9536.000000,0.842596,Touchless después del registro de la factura,eficiencia,higher_better,0.800000,verde
+K06,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.000000,30.000000,0.000000,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",400.000000,1571.000000,0.254615,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",2012.000000,18325.000000,0.109795,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,111.000000,1325.000000,0.083774,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-01-01,2018-01-01,,2523.000000,21251.000000,0.118724,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.000000,13.000000,0.000000,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",158.000000,1274.000000,0.124019,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",2326.000000,18358.000000,0.126702,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,103.000000,1170.000000,0.088034,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-02-01,2018-02-01,,2587.000000,20815.000000,0.124285,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,0.000000,68.000000,0.000000,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",214.000000,1370.000000,0.156204,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",2597.000000,21915.000000,0.118503,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,127.000000,1354.000000,0.093796,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-03-01,2018-03-01,,2938.000000,24707.000000,0.118914,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,2.000000,143.000000,0.013986,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",146.000000,1207.000000,0.120961,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",1954.000000,19754.000000,0.098917,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,96.000000,1285.000000,0.074708,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-04-01,2018-04-01,,2198.000000,22389.000000,0.098173,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,2.000000,27.000000,0.074074,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",135.000000,1443.000000,0.093555,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",2028.000000,20048.000000,0.101157,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,101.000000,1505.000000,0.067110,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-05-01,2018-05-01,,2266.000000,23023.000000,0.098423,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,0.000000,27.000000,0.000000,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",172.000000,1480.000000,0.116216,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",1951.000000,19695.000000,0.099061,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,92.000000,1246.000000,0.073836,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-06-01,2018-06-01,,2215.000000,22448.000000,0.098672,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,1.000000,32.000000,0.031250,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",112.000000,1204.000000,0.093023,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",1911.000000,18682.000000,0.102291,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,90.000000,1210.000000,0.074380,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-07-01,2018-07-01,,2114.000000,21128.000000,0.100057,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,1.000000,36.000000,0.027778,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",118.000000,1021.000000,0.115573,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",2404.000000,18042.000000,0.133245,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,110.000000,1128.000000,0.097518,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-08-01,2018-08-01,,2633.000000,20227.000000,0.130173,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,2.000000,30.000000,0.066667,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",95.000000,1069.000000,0.088868,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",1546.000000,15826.000000,0.097687,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,61.000000,992.000000,0.061492,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-09-01,2018-09-01,,1704.000000,17917.000000,0.095105,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.000000,125.000000,0.000000,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",125.000000,1341.000000,0.093214,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",2003.000000,19473.000000,0.102860,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,91.000000,1110.000000,0.081982,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-10-01,2018-10-01,,2219.000000,22049.000000,0.100639,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,0.000000,91.000000,0.000000,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",129.000000,1326.000000,0.097285,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",1754.000000,18595.000000,0.094326,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,112.000000,1207.000000,0.092792,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-11-01,2018-11-01,,1995.000000,21219.000000,0.094020,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,2.000000,107.000000,0.018692,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",79.000000,874.000000,0.090389,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",936.000000,12235.000000,0.076502,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,72.000000,963.000000,0.074766,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2018-12-01,2018-12-01,,1089.000000,14179.000000,0.076804,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,0.000000,315.000000,0.000000,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",0.000000,2.000000,0.000000,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K06,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",7.000000,62.000000,0.112903,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,1.000000,3.000000,0.333333,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,rojo
+K06,month,2019-01-01,2019-01-01,,8.000000,382.000000,0.020942,Retrabajo por cambios de precio o cantidad,calidad,lower_better,0.050000,verde
+K07,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,0.000000,30.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",238.000000,1571.000000,0.151496,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",4102.000000,18325.000000,0.223847,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,0.000000,1325.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-01-01,2018-01-01,,4340.000000,21251.000000,0.204226,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.000000,13.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",233.000000,1274.000000,0.182889,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",3451.000000,18358.000000,0.187983,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,0.000000,1170.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-02-01,2018-02-01,,3684.000000,20815.000000,0.176988,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,0.000000,68.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",180.000000,1370.000000,0.131387,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",4774.000000,21915.000000,0.217842,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,0.000000,1354.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-03-01,2018-03-01,,4954.000000,24707.000000,0.200510,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,0.000000,143.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",199.000000,1207.000000,0.164872,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",3742.000000,19754.000000,0.189430,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,0.000000,1285.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-04-01,2018-04-01,,3941.000000,22389.000000,0.176024,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,0.000000,27.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",171.000000,1443.000000,0.118503,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",3065.000000,20048.000000,0.152883,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,0.000000,1505.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-05-01,2018-05-01,,3236.000000,23023.000000,0.140555,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,0.000000,27.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",235.000000,1480.000000,0.158784,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",3254.000000,19695.000000,0.165220,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,0.000000,1246.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-06-01,2018-06-01,,3489.000000,22448.000000,0.155426,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,0.000000,32.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",176.000000,1204.000000,0.146179,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",3801.000000,18682.000000,0.203458,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,0.000000,1210.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-07-01,2018-07-01,,3977.000000,21128.000000,0.188234,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,0.000000,36.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",139.000000,1021.000000,0.136141,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",3639.000000,18042.000000,0.201696,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,0.000000,1128.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-08-01,2018-08-01,,3778.000000,20227.000000,0.186780,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,1.000000,30.000000,0.033333,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",144.000000,1069.000000,0.134705,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",2895.000000,15826.000000,0.182927,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,0.000000,992.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-09-01,2018-09-01,,3040.000000,17917.000000,0.169671,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.000000,125.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",174.000000,1341.000000,0.129754,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",3118.000000,19473.000000,0.160119,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,0.000000,1110.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-10-01,2018-10-01,,3292.000000,22049.000000,0.149304,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,0.000000,91.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",131.000000,1326.000000,0.098793,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",2517.000000,18595.000000,0.135359,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,0.000000,1207.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-11-01,2018-11-01,,2648.000000,21219.000000,0.124794,Desbloqueos de pago manuales,calidad,lower_better,0.050000,rojo
+K07,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,0.000000,107.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",5.000000,874.000000,0.005721,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",231.000000,12235.000000,0.018880,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,0.000000,963.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2018-12-01,2018-12-01,,236.000000,14179.000000,0.016644,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,0.000000,315.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",0.000000,2.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",0.000000,62.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,0.000000,3.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K07,month,2019-01-01,2019-01-01,,0.000000,382.000000,0.000000,Desbloqueos de pago manuales,calidad,lower_better,0.050000,verde
+K08,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,2.000000,30.000000,0.066667,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",195.000000,1571.000000,0.124125,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",1554.000000,18325.000000,0.084802,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,50.000000,1325.000000,0.037736,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month,2018-01-01,2018-01-01,,1801.000000,21251.000000,0.084749,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,0.000000,13.000000,0.000000,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",114.000000,1274.000000,0.089482,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",1417.000000,18358.000000,0.077187,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,68.000000,1170.000000,0.058120,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month,2018-02-01,2018-02-01,,1599.000000,20815.000000,0.076820,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,2.000000,68.000000,0.029412,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",92.000000,1370.000000,0.067153,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",1930.000000,21915.000000,0.088068,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,71.000000,1354.000000,0.052437,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month,2018-03-01,2018-03-01,,2095.000000,24707.000000,0.084794,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,2.000000,143.000000,0.013986,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",103.000000,1207.000000,0.085336,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",1849.000000,19754.000000,0.093601,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,56.000000,1285.000000,0.043580,Cancelaciones,calidad,lower_better,0.040000,amarillo
+K08,month,2018-04-01,2018-04-01,,2010.000000,22389.000000,0.089776,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,2.000000,27.000000,0.074074,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",98.000000,1443.000000,0.067914,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",1481.000000,20048.000000,0.073873,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,52.000000,1505.000000,0.034551,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month,2018-05-01,2018-05-01,,1633.000000,23023.000000,0.070929,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,0.000000,27.000000,0.000000,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",125.000000,1480.000000,0.084459,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",1287.000000,19695.000000,0.065347,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,42.000000,1246.000000,0.033708,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month,2018-06-01,2018-06-01,,1454.000000,22448.000000,0.064772,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,0.000000,32.000000,0.000000,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",118.000000,1204.000000,0.098007,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",1168.000000,18682.000000,0.062520,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,43.000000,1210.000000,0.035537,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month,2018-07-01,2018-07-01,,1329.000000,21128.000000,0.062902,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,1.000000,36.000000,0.027778,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",44.000000,1021.000000,0.043095,Cancelaciones,calidad,lower_better,0.040000,amarillo
+K08,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",903.000000,18042.000000,0.050050,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,53.000000,1128.000000,0.046986,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month,2018-08-01,2018-08-01,,1001.000000,20227.000000,0.049488,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,2.000000,30.000000,0.066667,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",92.000000,1069.000000,0.086062,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",1036.000000,15826.000000,0.065462,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,48.000000,992.000000,0.048387,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month,2018-09-01,2018-09-01,,1178.000000,17917.000000,0.065748,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,0.000000,125.000000,0.000000,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",99.000000,1341.000000,0.073826,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",1135.000000,19473.000000,0.058286,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,41.000000,1110.000000,0.036937,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month,2018-10-01,2018-10-01,,1275.000000,22049.000000,0.057826,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,2.000000,91.000000,0.021978,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",113.000000,1326.000000,0.085219,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",933.000000,18595.000000,0.050175,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,86.000000,1207.000000,0.071251,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month,2018-11-01,2018-11-01,,1134.000000,21219.000000,0.053443,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,2.000000,107.000000,0.018692,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",80.000000,874.000000,0.091533,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",474.000000,12235.000000,0.038741,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,11.000000,963.000000,0.011423,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month,2018-12-01,2018-12-01,,567.000000,14179.000000,0.039989,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,2.000000,315.000000,0.006349,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",0.000000,2.000000,0.000000,Cancelaciones,calidad,lower_better,0.040000,verde
+K08,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",5.000000,62.000000,0.080645,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,1.000000,3.000000,0.333333,Cancelaciones,calidad,lower_better,0.040000,rojo
+K08,month,2019-01-01,2019-01-01,,8.000000,382.000000,0.020942,Cancelaciones,calidad,lower_better,0.040000,verde
+K09,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,28.000000,30.000000,0.933333,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",1014.000000,1571.000000,0.645449,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",14905.000000,18325.000000,0.813370,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,1158.000000,1325.000000,0.873962,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-01-01,2018-01-01,,17105.000000,21251.000000,0.804903,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,13.000000,13.000000,1.000000,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",999.000000,1274.000000,0.784144,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",14760.000000,18358.000000,0.804009,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,988.000000,1170.000000,0.844444,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-02-01,2018-02-01,,16760.000000,20815.000000,0.805189,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,66.000000,68.000000,0.970588,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",1084.000000,1370.000000,0.791241,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",17423.000000,21915.000000,0.795026,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,1145.000000,1354.000000,0.845643,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-03-01,2018-03-01,,19718.000000,24707.000000,0.798073,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,139.000000,143.000000,0.972028,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",972.000000,1207.000000,0.805302,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",16075.000000,19754.000000,0.813759,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,1129.000000,1285.000000,0.878599,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-04-01,2018-04-01,,18315.000000,22389.000000,0.818036,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,23.000000,27.000000,0.851852,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",1206.000000,1443.000000,0.835759,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",16621.000000,20048.000000,0.829060,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,1337.000000,1505.000000,0.888372,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-05-01,2018-05-01,,19187.000000,23023.000000,0.833384,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,27.000000,27.000000,1.000000,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",1184.000000,1480.000000,0.800000,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",16499.000000,19695.000000,0.837725,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,1103.000000,1246.000000,0.885233,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-06-01,2018-06-01,,18813.000000,22448.000000,0.838070,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,31.000000,32.000000,0.968750,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",986.000000,1204.000000,0.818937,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",15611.000000,18682.000000,0.835617,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,1068.000000,1210.000000,0.882645,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-07-01,2018-07-01,,17696.000000,21128.000000,0.837562,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,35.000000,36.000000,0.972222,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",862.000000,1021.000000,0.844270,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",14763.000000,18042.000000,0.818257,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,958.000000,1128.000000,0.849291,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-08-01,2018-08-01,,16618.000000,20227.000000,0.821575,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,22.000000,30.000000,0.733333,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",898.000000,1069.000000,0.840037,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",13297.000000,15826.000000,0.840200,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,873.000000,992.000000,0.880040,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-09-01,2018-09-01,,15090.000000,17917.000000,0.842217,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,124.000000,125.000000,0.992000,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",1118.000000,1341.000000,0.833706,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",16380.000000,19473.000000,0.841165,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,962.000000,1110.000000,0.866667,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-10-01,2018-10-01,,18584.000000,22049.000000,0.842850,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,84.000000,91.000000,0.923077,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",1083.000000,1326.000000,0.816742,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",15945.000000,18595.000000,0.857489,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,997.000000,1207.000000,0.826015,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-11-01,2018-11-01,,18109.000000,21219.000000,0.853433,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,104.000000,107.000000,0.971963,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",716.000000,874.000000,0.819222,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",10848.000000,12235.000000,0.886637,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,848.000000,963.000000,0.880582,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month,2018-12-01,2018-12-01,,12516.000000,14179.000000,0.882714,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,312.000000,315.000000,0.990476,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",2.000000,2.000000,1.000000,Primera vez correcta,calidad,higher_better,0.900000,verde
+K09,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",51.000000,62.000000,0.822581,Primera vez correcta,calidad,higher_better,0.900000,amarillo
+K09,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,1.000000,3.000000,0.333333,Primera vez correcta,calidad,higher_better,0.900000,rojo
+K09,month,2019-01-01,2019-01-01,,366.000000,382.000000,0.958115,Primera vez correcta,calidad,higher_better,0.900000,verde
+K10,month_flow,2018-01-01 | 2-way match,2018-01-01,2-way match,7.000000,30.000000,0.233333,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-01-01 | 3-way match, invoice after GR",2018-01-01,"3-way match, invoice after GR",40.000000,1571.000000,0.025461,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-01-01 | 3-way match, invoice before GR",2018-01-01,"3-way match, invoice before GR",267.000000,18325.000000,0.014570,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-01-01 | Consignment,2018-01-01,Consignment,0.000000,1325.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-01-01,2018-01-01,,314.000000,21251.000000,0.014776,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-02-01 | 2-way match,2018-02-01,2-way match,8.000000,13.000000,0.615385,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-02-01 | 3-way match, invoice after GR",2018-02-01,"3-way match, invoice after GR",32.000000,1274.000000,0.025118,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-02-01 | 3-way match, invoice before GR",2018-02-01,"3-way match, invoice before GR",332.000000,18358.000000,0.018085,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-02-01 | Consignment,2018-02-01,Consignment,0.000000,1170.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-02-01,2018-02-01,,372.000000,20815.000000,0.017872,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-03-01 | 2-way match,2018-03-01,2-way match,62.000000,68.000000,0.911765,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-03-01 | 3-way match, invoice after GR",2018-03-01,"3-way match, invoice after GR",31.000000,1370.000000,0.022628,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-03-01 | 3-way match, invoice before GR",2018-03-01,"3-way match, invoice before GR",331.000000,21915.000000,0.015104,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-03-01 | Consignment,2018-03-01,Consignment,0.000000,1354.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-03-01,2018-03-01,,424.000000,24707.000000,0.017161,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-04-01 | 2-way match,2018-04-01,2-way match,141.000000,143.000000,0.986014,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-04-01 | 3-way match, invoice after GR",2018-04-01,"3-way match, invoice after GR",32.000000,1207.000000,0.026512,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-04-01 | 3-way match, invoice before GR",2018-04-01,"3-way match, invoice before GR",308.000000,19754.000000,0.015592,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-04-01 | Consignment,2018-04-01,Consignment,0.000000,1285.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-04-01,2018-04-01,,481.000000,22389.000000,0.021484,Casos fuera de política,cumplimiento,lower_better,0.020000,amarillo
+K10,month_flow,2018-05-01 | 2-way match,2018-05-01,2-way match,21.000000,27.000000,0.777778,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-05-01 | 3-way match, invoice after GR",2018-05-01,"3-way match, invoice after GR",39.000000,1443.000000,0.027027,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-05-01 | 3-way match, invoice before GR",2018-05-01,"3-way match, invoice before GR",325.000000,20048.000000,0.016211,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-05-01 | Consignment,2018-05-01,Consignment,0.000000,1505.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-05-01,2018-05-01,,385.000000,23023.000000,0.016722,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-06-01 | 2-way match,2018-06-01,2-way match,25.000000,27.000000,0.925926,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-06-01 | 3-way match, invoice after GR",2018-06-01,"3-way match, invoice after GR",32.000000,1480.000000,0.021622,Casos fuera de política,cumplimiento,lower_better,0.020000,amarillo
+K10,month_flow,"2018-06-01 | 3-way match, invoice before GR",2018-06-01,"3-way match, invoice before GR",342.000000,19695.000000,0.017365,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-06-01 | Consignment,2018-06-01,Consignment,0.000000,1246.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-06-01,2018-06-01,,399.000000,22448.000000,0.017774,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-07-01 | 2-way match,2018-07-01,2-way match,31.000000,32.000000,0.968750,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-07-01 | 3-way match, invoice after GR",2018-07-01,"3-way match, invoice after GR",33.000000,1204.000000,0.027409,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-07-01 | 3-way match, invoice before GR",2018-07-01,"3-way match, invoice before GR",243.000000,18682.000000,0.013007,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-07-01 | Consignment,2018-07-01,Consignment,0.000000,1210.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-07-01,2018-07-01,,307.000000,21128.000000,0.014530,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-08-01 | 2-way match,2018-08-01,2-way match,27.000000,36.000000,0.750000,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-08-01 | 3-way match, invoice after GR",2018-08-01,"3-way match, invoice after GR",20.000000,1021.000000,0.019589,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,"2018-08-01 | 3-way match, invoice before GR",2018-08-01,"3-way match, invoice before GR",267.000000,18042.000000,0.014799,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-08-01 | Consignment,2018-08-01,Consignment,0.000000,1128.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-08-01,2018-08-01,,314.000000,20227.000000,0.015524,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-09-01 | 2-way match,2018-09-01,2-way match,22.000000,30.000000,0.733333,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-09-01 | 3-way match, invoice after GR",2018-09-01,"3-way match, invoice after GR",17.000000,1069.000000,0.015903,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,"2018-09-01 | 3-way match, invoice before GR",2018-09-01,"3-way match, invoice before GR",240.000000,15826.000000,0.015165,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-09-01 | Consignment,2018-09-01,Consignment,0.000000,992.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-09-01,2018-09-01,,279.000000,17917.000000,0.015572,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-10-01 | 2-way match,2018-10-01,2-way match,32.000000,125.000000,0.256000,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-10-01 | 3-way match, invoice after GR",2018-10-01,"3-way match, invoice after GR",31.000000,1341.000000,0.023117,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-10-01 | 3-way match, invoice before GR",2018-10-01,"3-way match, invoice before GR",253.000000,19473.000000,0.012992,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-10-01 | Consignment,2018-10-01,Consignment,0.000000,1110.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-10-01,2018-10-01,,316.000000,22049.000000,0.014332,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-11-01 | 2-way match,2018-11-01,2-way match,74.000000,91.000000,0.813187,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-11-01 | 3-way match, invoice after GR",2018-11-01,"3-way match, invoice after GR",29.000000,1326.000000,0.021870,Casos fuera de política,cumplimiento,lower_better,0.020000,amarillo
+K10,month_flow,"2018-11-01 | 3-way match, invoice before GR",2018-11-01,"3-way match, invoice before GR",235.000000,18595.000000,0.012638,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-11-01 | Consignment,2018-11-01,Consignment,0.000000,1207.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-11-01,2018-11-01,,338.000000,21219.000000,0.015929,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-12-01 | 2-way match,2018-12-01,2-way match,64.000000,107.000000,0.598131,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2018-12-01 | 3-way match, invoice after GR",2018-12-01,"3-way match, invoice after GR",12.000000,874.000000,0.013730,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,"2018-12-01 | 3-way match, invoice before GR",2018-12-01,"3-way match, invoice before GR",53.000000,12235.000000,0.004332,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2018-12-01 | Consignment,2018-12-01,Consignment,0.000000,963.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2018-12-01,2018-12-01,,129.000000,14179.000000,0.009098,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2019-01-01 | 2-way match,2019-01-01,2-way match,91.000000,315.000000,0.288889,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K10,month_flow,"2019-01-01 | 3-way match, invoice after GR",2019-01-01,"3-way match, invoice after GR",0.000000,2.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,"2019-01-01 | 3-way match, invoice before GR",2019-01-01,"3-way match, invoice before GR",1.000000,62.000000,0.016129,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month_flow,2019-01-01 | Consignment,2019-01-01,Consignment,0.000000,3.000000,0.000000,Casos fuera de política,cumplimiento,lower_better,0.020000,verde
+K10,month,2019-01-01,2019-01-01,,92.000000,382.000000,0.240838,Casos fuera de política,cumplimiento,lower_better,0.020000,rojo
+K11,month,2017-02-01,2017-02-01,,2.000000,2.000000,1.000000,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2017-12-01,2017-12-01,,4.000000,5.000000,0.800000,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-01-01,2018-01-01,,23565.000000,41370.000000,0.569616,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-02-01,2018-02-01,,34680.000000,58264.000000,0.595222,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-03-01,2018-03-01,,50061.000000,79695.000000,0.628157,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-04-01,2018-04-01,,43654.000000,68444.000000,0.637806,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-05-01,2018-05-01,,49560.000000,73841.000000,0.671172,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-06-01,2018-06-01,,44698.000000,70521.000000,0.633825,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-07-01,2018-07-01,,46456.000000,72036.000000,0.644900,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-08-01,2018-08-01,,47330.000000,70532.000000,0.671043,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-09-01,2018-09-01,,55497.000000,76205.000000,0.728259,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-10-01,2018-10-01,,55952.000000,81121.000000,0.689735,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-11-01,2018-11-01,,54623.000000,78562.000000,0.695285,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2018-12-01,2018-12-01,,45668.000000,61178.000000,0.746477,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K11,month,2019-01-01,2019-01-01,,16904.000000,22418.000000,0.754037,Concentración de la carga de trabajo,eficiencia,lower_better,0.500000,rojo
+K12,month,2017-02-01,2017-02-01,,,1.000000,2.000000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2017-12-01,2017-12-01,,,2.000000,2.500000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-01-01,2018-01-01,,,243.000000,37.000000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-02-01,2018-02-01,,,255.000000,57.000000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-03-01,2018-03-01,,,265.000000,58.000000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-04-01,2018-04-01,,,266.000000,57.500000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-05-01,2018-05-01,,,282.000000,49.500000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-06-01,2018-06-01,,,260.000000,55.500000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-07-01,2018-07-01,,,285.000000,47.000000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-08-01,2018-08-01,,,264.000000,44.500000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-09-01,2018-09-01,,,395.000000,22.000000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-10-01,2018-10-01,,,390.000000,31.500000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-11-01,2018-11-01,,,364.000000,25.000000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2018-12-01,2018-12-01,,,352.000000,18.500000,Productividad por usuario,eficiencia,higher_better,,
+K12,month,2019-01-01,2019-01-01,,,174.000000,14.000000,Productividad por usuario,eficiencia,higher_better,,
