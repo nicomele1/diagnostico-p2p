@@ -1,0 +1,28 @@
+flow_cut,late_cause,invoices,share,cumulative_share,rank_in_flow
+2-way match,Pendiente de pago,264,0.9777777777777777,0.9777777777777777,1
+2-way match,Espera sin actividad (plazo o corrida de pago),4,0.014814814814814815,0.9925925925925926,2
+2-way match,Otra actividad intermedia,2,0.007407407407407408,1.0,3
+"3-way match, invoice after GR",Espera sin actividad (plazo o corrida de pago),1192,0.5279007971656333,0.5279007971656333,1
+"3-way match, invoice after GR",Pendiente de pago,438,0.19397697077059345,0.7218777679362267,2
+"3-way match, invoice after GR",Desbloqueo manual del pago,351,0.15544729849424269,0.8773250664304695,3
+"3-way match, invoice after GR",Espera de la recepción de mercancía,85,0.037643932683790966,0.9149689991142604,4
+"3-way match, invoice after GR",Factura cancelada y registrada de nuevo,74,0.03277236492471213,0.9477413640389726,5
+"3-way match, invoice after GR",Otra actividad intermedia,62,0.02745792736935341,0.975199291408326,6
+"3-way match, invoice after GR",Cambio de precio o cantidad,30,0.013286093888396812,0.9884853852967228,7
+"3-way match, invoice after GR",Bloqueo liberado por proceso automático,26,0.011514614703277236,1.0,8
+"3-way match, invoice before GR",Espera sin actividad (plazo o corrida de pago),36583,0.5534828128782378,0.5534828128782378,1
+"3-way match, invoice before GR",Desbloqueo manual del pago,11471,0.17355059307673687,0.7270334059549746,2
+"3-way match, invoice before GR",Espera de la recepción de mercancía,6845,0.10356148632292424,0.8305948922778988,3
+"3-way match, invoice before GR",Pendiente de pago,6440,0.09743403534253207,0.9280289276204309,4
+"3-way match, invoice before GR",Cambio de precio o cantidad,1361,0.02059126119583636,0.9486201888162672,5
+"3-way match, invoice before GR",Bloqueo liberado por proceso automático,1208,0.018276446381021546,0.9668966351972887,6
+"3-way match, invoice before GR",Otra actividad intermedia,1096,0.016581941418542724,0.9834785766158315,7
+"3-way match, invoice before GR",Factura cancelada y registrada de nuevo,1092,0.016521423384168482,1.0,8
+Total,Espera sin actividad (plazo o corrida de pago),37779,0.5505216833760783,0.5505216833760783,1
+Total,Desbloqueo manual del pago,11822,0.17227209139659594,0.7227937747726743,2
+Total,Pendiente de pago,7142,0.10407437631149452,0.8268681510841688,3
+Total,Espera de la recepción de mercancía,6930,0.1009850781067848,0.9278532291909536,4
+Total,Cambio de precio o cantidad,1391,0.020269876428071813,0.9481231056190255,5
+Total,Bloqueo liberado por proceso automático,1234,0.01798204709722546,0.9661051527162509,6
+Total,Factura cancelada y registrada de nuevo,1166,0.016991140125903473,0.9830962928421544,7
+Total,Otra actividad intermedia,1160,0.01690370715784565,1.0,8

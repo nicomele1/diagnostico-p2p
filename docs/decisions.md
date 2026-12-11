@@ -48,3 +48,36 @@ midió antes de fijar las metas, para que no fueran ni triviales ni imposibles.
 - Factura ↔ pago: primer `Clear Invoice` posterior del mismo ítem (el log no los enlaza).
 - Los desbloqueos de pago hechos por el proceso batch no son retrabajo: son parte del diseño del flujo
   de factura antes de la recepción.
+
+## 2026-12-11 — SQL portable con un renderizador mínimo
+Los KPIs viven en `sql/NN_*.sql` y se escriben una sola vez para DuckDB (local) y BigQuery (nube).
+Las diferencias de dialecto (diferencia de días, truncar a mes, mediana, tipos, nombres de tabla) se
+expresan con macros `{{ ... }}` que `src/p2p/sqlrender.py` traduce. Se eligió esto en lugar de dbt o
+sqlglot para no sumar dependencias en un equipo con poco disco. Las macros no se anidan; los
+argumentos pueden ser nombres de supuestos (`'log.end_of_log'`), que se resuelven desde
+`config/assumptions.yaml`. En BigQuery la mediana es aproximada (`APPROX_QUANTILES`); en DuckDB es
+exacta. Una prueba verifica que el SQL de BigQuery no conserve macros ni funciones propias de DuckDB.
+
+## 2026-12-11 — Causa principal de las facturas pagadas fuera del ADS
+Cada factura fuera del ADS (o sin pagar al cierre del log) recibe una sola causa, la primera que se
+cumple en este orden, según los eventos del ítem entre el registro y el pago:
+1. Pendiente de pago (no hay `Clear Invoice` posterior).
+2. Factura cancelada y registrada de nuevo.
+3. Cambio de precio o cantidad.
+4. Espera de la recepción de mercancía.
+5. Desbloqueo manual del pago.
+6. Bloqueo liberado por proceso automático.
+7. Otra actividad intermedia.
+8. Espera sin actividad (plazo o corrida de pago).
+
+La última categoría se creó después de mirar los datos: en la primera versión el 59 % de los
+incumplimientos quedaba como "sin causa registrada". El 94 % de ellos no tiene ningún evento entre
+el registro y el pago, y en todos la recepción de mercancía ya existía al registrar. Es decir, la
+factura estaba lista y simplemente esperó: el log no permite distinguir entre un plazo de pago
+pactado mayor a 60 días y una corrida de pago lenta (no trae condiciones de pago ni fechas de
+vencimiento). Se deja explícito como límite del análisis.
+
+## 2026-12-11 — Facturas 2-way sin pago
+En el flujo 2-way hay 695 registros de factura y solo 307 pagos (`Clear Invoice`) en el log. Las
+facturas sin pago dominan su Pareto ("Pendiente de pago"). No se corrige: es lo que muestra el log y
+el flujo tiene solo 1.044 ítems (0,4 %).
