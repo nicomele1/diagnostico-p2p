@@ -189,3 +189,13 @@ Las demás metas no cambian.
 - **Looker Studio no es código**: `looker/BUILD.md` es la especificación para reconstruir el tablero
   (fuentes, campos calculados, gráficos y colores). Las razones se re-agregan como
   `SUM(numerador) / SUM(denominador)` para que los filtros den el valor correcto.
+
+## 2026-12-11 — Informe
+- `README.md` es el informe ejecutivo: respuesta corta primero, método y limitaciones al final. Sus
+  tablas de KPIs y oportunidades se regeneran con `make report` entre marcadores HTML, y una prueba
+  falla si quedaron desactualizadas o si algún documento enlaza un archivo inexistente.
+- El enlace al tablero de Looker Studio queda como "pendiente": se publica a mano (ver
+  `looker/BUILD.md`).
+- `docs/memo.md` (una página, gerencia del CSC) y `docs/action_plan.md` (3 iniciativas) usan los
+  mismos números que `docs/oportunidades.md`; los hitos del plan salen de `config/action_plan.yaml`,
+  que también alimenta el Excel.
